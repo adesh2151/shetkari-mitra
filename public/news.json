@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-ae6963e72f",
+    "id": "news-0a2702cfa4",
     "category": "news",
-    "title": "Farmer Producer Companies: सक्षम करा शेतकरी उत्पादक कंपन्या...",
+    "title": "Rahul Gandhi On Sharad Pawar: 'इंडिया' आघाडीत शरद पवारांचं स्थान कायम; राहुल गांधींची प्रतिक्रिया",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/strengthen-farmer-producer-companies-capital-active-members-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/rahul-gandhi-on-sharad-pawar-india-alliance-delimitation-bill-ddb79",
     "isNew": true
   },
   {
-    "id": "news-4ff3106d82",
+    "id": "news-6d3fce0814",
     "category": "news",
-    "title": "Well Repair Fund: शेतकऱ्यांना दिलासा; १९ हजार विहिरींच्या दुरुस्तीसाठी २९ कोटी ८४ लाख निधी वितरित",
+    "title": "Crop Insurance Rejected :विमा कंपन्यांची मनमानी! कोणतेही कारण न देता शेकडो शेतकऱ्यांचे पीकविमा अर्ज नामंजूर",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/well-repair-fund-maharashtra-farmers-29-crore-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/hundreds-of-crop-insurance-applications-rejected-without-valid-reasons-farmers-outraged-aak11",
     "isNew": true
   },
   {
-    "id": "news-8d603512d7",
+    "id": "news-27ba4ac72c",
     "category": "news",
-    "title": "Fresh Fruits Packaging Technology: फ्रेश कट उत्पादनासाठी पॅकेजिंग तंत्रज्ञान",
+    "title": "Satara Rabi Sowing : शेतकऱ्यांची चिंता वाढली; सातारा जिल्ह्यात रब्बी हंगामातील पेरण्या अजूनही संथ गतीने सुरू",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/fresh-cut-produce-modified-atmosphere-packaging-technology-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/rabi-sowing-pace-remains-sluggish-in-satara-district-farmers-concerned-aak11",
     "isNew": true
   },
   {
-    "id": "news-aef2fc7db3",
+    "id": "news-14525f6932",
     "category": "news",
-    "title": "Agricultural Robotics: शेतीमध्ये रोबोटिक्स, स्वयंचलित यंत्रणा",
+    "title": "Ahilyanagar Sugarcane Price : ऊस उत्पादक शेतकऱ्यांना मोठा दिलासा! अहिल्यानगरमध्ये ३४५० रुपये ऊसदराचा फॉर्म्यूला मान्य",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/agricultural-robotics-automation-farming-labour-shortage-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/latest-update-on-sugarcane-rate-and-crushing-season-in-ahilyanagar-maharashtra-aak11",
     "isNew": true
   },
   {
-    "id": "news-79849a59e2",
+    "id": "news-24e66adb5c",
     "category": "news",
-    "title": "Poha Manufacturing Business: संत्रा पट्ट्यात उच्चशिक्षित दांपत्याचा पोहे निर्मिती उद्योग",
+    "title": "Bhojapur Dam : शेतकऱ्यांसाठी मोठी खुशखबर! भोजापूरच्या पूरचारीला आता बंदिस्त पाइपलाइन; पाण्याची गळती थांबणार!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/educated-couple-poha-manufacturing-business-orange-belt-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/latest-news-on-bhojapur-dam-canal-modernization-and-water-conservation-project-aak11",
+    "isNew": true
+  },
+  {
+    "id": "news-669050aa10",
+    "category": "news",
+    "title": "Sugarcane Weight Fraud : ऊस काटामारीतून शेतकऱ्यांची २६०० कोटींची लूट; एकरी २५ हजारांचे नुकसान",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-sugarcane-weight-fraud-farmers-loss-2600-crore-3",
+    "isNew": true
+  },
+  {
+    "id": "news-8e025227cd",
+    "category": "news",
+    "title": "Fertilizer Price : भारतातील खतांच्या किंमतीवर अमेरिकाचा का प्रभाव पडू शकतो?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/us-impact-on-india-fertilizer-prices-global-fertilizer-market",
+    "isNew": true
+  },
+  {
+    "id": "news-d717bd1cfc",
+    "category": "news",
+    "title": "Soybean Turmeric Chikoo Rate: सोयाबीन, चिकूच्या दरात चढ-उतार, हळद दर टिकून, भेंडी आवक स्थिर तर मेथी बाजारात नरमाई",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/soybean-turmeric-chikoo-rates-maharashtra-market-update",
+    "isNew": true
+  },
+  {
+    "id": "news-f0a892473a",
+    "category": "news",
+    "title": "Rain Update : राज्यात तापमानात चढ-उतार; थंडी कमीच",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-reduces-daytime-heat-rises",
     "isNew": true
   },
   {
@@ -141,7 +173,7 @@
     "title": "Rabi Water Management: पिकाला संवेदनशील अवस्थेत पाणी देणे महत्त्वाचे का असते?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/rabi-water-management-critical-irrigation-stages",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-84622414c6",
@@ -157,38 +189,6 @@
     "title": "Cotton Ginger Jowar Rate: कापसाच्या दरात चढ-उतार; आल्यासह डाळिंबाच्या दरात घसरण, ज्वारीचे दर स्थिर तर फ्लॉवरच्या दरात नरमाई",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/cotton-ginger-jowar-pomegranate-market-rates-maharashtra",
-    "isNew": false
-  },
-  {
-    "id": "news-69131cade2",
-    "category": "news",
-    "title": "Rain Update : विदर्भात किमान तापमानात घट; राज्यात काही भागात हलक्या सरी शक्य",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-rain-update-marathwada-south-central-weather-forecast",
-    "isNew": false
-  },
-  {
-    "id": "news-0fcc059ea2",
-    "category": "news",
-    "title": "Onion Herbicide: उत्पादन वाढीसाठी कांद्याची आंतरमशागत महत्त्वाची कशी?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/onion-herbicide-weed-management-higher-yield",
-    "isNew": false
-  },
-  {
-    "id": "news-4ee5ddb6ba",
-    "category": "news",
-    "title": "Soybean Stock Limit: सोयाबीन, मक्यावर स्टॉक लिमिट लावणे शक्य आहे का? पोल्ट्री उद्योगाची मागणी",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-maize-stock-limit-poultry-industry-demand",
-    "isNew": false
-  },
-  {
-    "id": "news-822276d766",
-    "category": "news",
-    "title": "Kharif Producation : देशात कोणत्या पिकांचं उत्पादन घटण्याचा केंद्र सरकारचा अंदाज?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/kharif-crop-production-estimate-india-2026",
     "isNew": false
   }
 ]
