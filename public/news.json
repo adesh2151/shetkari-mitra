@@ -96,43 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-0a2702cfa4",
+    "id": "news-7481b6f2fa",
     "category": "news",
-    "title": "Rahul Gandhi On Sharad Pawar: 'इंडिया' आघाडीत शरद पवारांचं स्थान कायम; राहुल गांधींची प्रतिक्रिया",
+    "title": "Maharashtra Fisheries Business: मत्स्य व्यवसायिकांनी डिजिटल नोंदणी करावी; सरकारकडून आवाहन",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/rahul-gandhi-on-sharad-pawar-india-alliance-delimitation-bill-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/shaktipeeth-highway-farmers-protest-kisan-sabha-warning-rat16-2",
     "isNew": true
   },
   {
-    "id": "news-6d3fce0814",
+    "id": "news-eacc6c2588",
     "category": "news",
-    "title": "Crop Insurance Rejected :विमा कंपन्यांची मनमानी! कोणतेही कारण न देता शेकडो शेतकऱ्यांचे पीकविमा अर्ज नामंजूर",
+    "title": "Shaktipeeth Highway Oppose: शक्तिपीठ महामार्गाला विरोध करणाऱ्या शेतकऱ्यांवरील गुन्हे मागे घ्या; किसान सभेचा सरकारला इशारा!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/hundreds-of-crop-insurance-applications-rejected-without-valid-reasons-farmers-outraged-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/shaktipeeth-highway-farmers-protest-kisan-sabha-warning-rat16",
     "isNew": true
   },
   {
-    "id": "news-27ba4ac72c",
+    "id": "news-b1dad25bd5",
     "category": "news",
-    "title": "Satara Rabi Sowing : शेतकऱ्यांची चिंता वाढली; सातारा जिल्ह्यात रब्बी हंगामातील पेरण्या अजूनही संथ गतीने सुरू",
+    "title": "Pigeon Pea Plume Moth: तुरीवरील पिसारी पतंगाचे व्यवस्थापन",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/rabi-sowing-pace-remains-sluggish-in-satara-district-farmers-concerned-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/plume-moth-management-in-pigeon-pea-rat16",
     "isNew": true
   },
   {
-    "id": "news-14525f6932",
+    "id": "news-b272748053",
     "category": "news",
-    "title": "Ahilyanagar Sugarcane Price : ऊस उत्पादक शेतकऱ्यांना मोठा दिलासा! अहिल्यानगरमध्ये ३४५० रुपये ऊसदराचा फॉर्म्यूला मान्य",
+    "title": "Inspirational Farming Journey: शेती मला आनंद देते, म्हणूनच मी शेतीत आहे",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/latest-update-on-sugarcane-rate-and-crushing-season-in-ahilyanagar-maharashtra-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/88-year-old-madhukardada-surve-farming-passion-solapur-abhi47",
     "isNew": true
   },
   {
-    "id": "news-24e66adb5c",
+    "id": "news-338e055dba",
     "category": "news",
-    "title": "Bhojapur Dam : शेतकऱ्यांसाठी मोठी खुशखबर! भोजापूरच्या पूरचारीला आता बंदिस्त पाइपलाइन; पाण्याची गळती थांबणार!",
+    "title": "The Silent Stories: विसरू नको श्रीरामा!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/latest-news-on-bhojapur-dam-canal-modernization-and-water-conservation-project-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/visaru-nako-shrirama-silent-sacrifice-family-responsibility-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-c4783f45f2",
+    "category": "news",
+    "title": "Rain Pipe Irrigation: रेन पाइप सिंचन कोणत्या पिकांसाठी वापरता येते?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/rain-pipe-irrigation-suitable-crops-benefits",
     "isNew": true
   },
   {
@@ -141,7 +149,7 @@
     "title": "Sugarcane Weight Fraud : ऊस काटामारीतून शेतकऱ्यांची २६०० कोटींची लूट; एकरी २५ हजारांचे नुकसान",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-sugarcane-weight-fraud-farmers-loss-2600-crore-3",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-8e025227cd",
@@ -149,7 +157,7 @@
     "title": "Fertilizer Price : भारतातील खतांच्या किंमतीवर अमेरिकाचा का प्रभाव पडू शकतो?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/us-impact-on-india-fertilizer-prices-global-fertilizer-market",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-d717bd1cfc",
@@ -157,7 +165,7 @@
     "title": "Soybean Turmeric Chikoo Rate: सोयाबीन, चिकूच्या दरात चढ-उतार, हळद दर टिकून, भेंडी आवक स्थिर तर मेथी बाजारात नरमाई",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/soybean-turmeric-chikoo-rates-maharashtra-market-update",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-f0a892473a",
@@ -165,7 +173,7 @@
     "title": "Rain Update : राज्यात तापमानात चढ-उतार; थंडी कमीच",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-reduces-daytime-heat-rises",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-8319f22eb6",
@@ -181,14 +189,6 @@
     "title": "El Nino 2027 : एल निनोच्या प्रभावामुळे तापमानात आणखी वाढ होणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/el-nino-2027-global-temperature-rise-climate-impact",
-    "isNew": false
-  },
-  {
-    "id": "news-cfca325c22",
-    "category": "news",
-    "title": "Cotton Ginger Jowar Rate: कापसाच्या दरात चढ-उतार; आल्यासह डाळिंबाच्या दरात घसरण, ज्वारीचे दर स्थिर तर फ्लॉवरच्या दरात नरमाई",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/cotton-ginger-jowar-pomegranate-market-rates-maharashtra",
     "isNew": false
   }
 ]
