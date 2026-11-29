@@ -96,43 +96,67 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-7481b6f2fa",
+    "id": "news-5217897351",
     "category": "news",
-    "title": "Maharashtra Fisheries Business: मत्स्य व्यवसायिकांनी डिजिटल नोंदणी करावी; सरकारकडून आवाहन",
+    "title": "Ahilyanagar Sugarcane Price : अहिल्यानगरच्या ऊस उत्पादक शेतकऱ्यांच्या पदरी निराशा? ऊस दराबाबत शेतकरी नेत्यांनी व्यक्त केली खंत!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/shaktipeeth-highway-farmers-protest-kisan-sabha-warning-rat16-2",
+    "link": "https://agrowon.esakal.com/agro-special/sugarcane-farmers-are-disappointed-with-current-rates-in-maharashtra-aak11",
     "isNew": true
   },
   {
-    "id": "news-eacc6c2588",
+    "id": "news-34ed1fd793",
     "category": "news",
-    "title": "Shaktipeeth Highway Oppose: शक्तिपीठ महामार्गाला विरोध करणाऱ्या शेतकऱ्यांवरील गुन्हे मागे घ्या; किसान सभेचा सरकारला इशारा!",
+    "title": "Yavatmal Fodder Cultivation : पशुधनाच्या चाऱ्याचा प्रश्न मिटणार; यवतमाळ जिल्ह्यात ११०० हेक्टर क्षेत्रावर चारा लागवडीची विशेष मोहीम!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/shaktipeeth-highway-farmers-protest-kisan-sabha-warning-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/fodder-cultivation-planned-on-1100-hectares-in-yavatmal-district-aak11",
     "isNew": true
   },
   {
-    "id": "news-b1dad25bd5",
+    "id": "news-9b129e981f",
     "category": "news",
-    "title": "Pigeon Pea Plume Moth: तुरीवरील पिसारी पतंगाचे व्यवस्थापन",
+    "title": "Mahila Bachat Gat Registration : महिलांना स्वतःच्या पायावर उभे राहण्याची सुवर्णसंधी! राज्यात 'बचत गट नोंदणीचा विशेष पंधरवडा' जाहीर!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/plume-moth-management-in-pigeon-pea-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/special-fortnight-drive-for-women-self-help-group-registration-in-maharashtra-aak11",
     "isNew": true
   },
   {
-    "id": "news-b272748053",
+    "id": "news-bb96f5c606",
     "category": "news",
-    "title": "Inspirational Farming Journey: शेती मला आनंद देते, म्हणूनच मी शेतीत आहे",
+    "title": "Jaltara Project  : लातूर जिल्हा होणार पाणीदार! भूजल पातळी वाढवण्यासाठी प्रत्येक गावात होणार तब्बल एक हजार 'जलतारा'!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/88-year-old-madhukardada-surve-farming-passion-solapur-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/jaltara-project-is-helping-boost-groundwater-levels-in-latur-district-aak11",
     "isNew": true
   },
   {
-    "id": "news-338e055dba",
+    "id": "news-fa9fabbdb5",
     "category": "news",
-    "title": "The Silent Stories: विसरू नको श्रीरामा!",
+    "title": "Ladki Bahin Yojana: लाडकी बहीण योजनेचे ६०० रुपये वाढणार? उदय सामंतांनी दिलं महत्त्वाचं आश्वासन!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/visaru-nako-shrirama-silent-sacrifice-family-responsibility-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/ladki-bahin-yojana-600-rupees-increase-2100-uday-samant-rat16",
+    "isNew": true
+  },
+  {
+    "id": "news-f952921f2e",
+    "category": "news",
+    "title": "Sugarcane katamari : एफआरपीतील वाढीपेक्षा ऊस उत्पादकांची काटामारीतून लूट जास्त",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/sugarcane-farmers-frp-hike-kaimari-deductions-rat16",
+    "isNew": true
+  },
+  {
+    "id": "news-8d8b4b5296",
+    "category": "news",
+    "title": "Kata Mari Roko :  ऊस काटामारीची लूट शेतकऱ्यांनी किती काळ खपवून घ्यायची?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/kata-mari-roko-sugarcane-weight-fraud-farmers",
+    "isNew": true
+  },
+  {
+    "id": "news-86e1c241d9",
+    "category": "news",
+    "title": "Maharashtra Drought : १९७२ पेक्षाही यंदाचा दुष्काळ भयंकर?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-drought-2026-1972-drought-latur-nitur-village",
     "isNew": true
   },
   {
@@ -141,14 +165,14 @@
     "title": "Rain Pipe Irrigation: रेन पाइप सिंचन कोणत्या पिकांसाठी वापरता येते?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/rain-pipe-irrigation-suitable-crops-benefits",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-669050aa10",
     "category": "news",
     "title": "Sugarcane Weight Fraud : ऊस काटामारीतून शेतकऱ्यांची २६०० कोटींची लूट; एकरी २५ हजारांचे नुकसान",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-sugarcane-weight-fraud-farmers-loss-2600-crore-3",
+    "link": "https://agrowon.esakal.com/video/maharashtra-sugarcane-weight-fraud-farmers-loss-2600-crore",
     "isNew": false
   },
   {
@@ -165,30 +189,6 @@
     "title": "Soybean Turmeric Chikoo Rate: सोयाबीन, चिकूच्या दरात चढ-उतार, हळद दर टिकून, भेंडी आवक स्थिर तर मेथी बाजारात नरमाई",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/soybean-turmeric-chikoo-rates-maharashtra-market-update",
-    "isNew": false
-  },
-  {
-    "id": "news-f0a892473a",
-    "category": "news",
-    "title": "Rain Update : राज्यात तापमानात चढ-उतार; थंडी कमीच",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-reduces-daytime-heat-rises",
-    "isNew": false
-  },
-  {
-    "id": "news-8319f22eb6",
-    "category": "news",
-    "title": "Rabi Water Management: पिकाला संवेदनशील अवस्थेत पाणी देणे महत्त्वाचे का असते?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/rabi-water-management-critical-irrigation-stages",
-    "isNew": false
-  },
-  {
-    "id": "news-84622414c6",
-    "category": "news",
-    "title": "El Nino 2027 : एल निनोच्या प्रभावामुळे तापमानात आणखी वाढ होणार?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/el-nino-2027-global-temperature-rise-climate-impact",
     "isNew": false
   }
 ]
