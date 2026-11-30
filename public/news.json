@@ -96,43 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-5217897351",
+    "id": "news-e69b50784c",
     "category": "news",
-    "title": "Ahilyanagar Sugarcane Price : अहिल्यानगरच्या ऊस उत्पादक शेतकऱ्यांच्या पदरी निराशा? ऊस दराबाबत शेतकरी नेत्यांनी व्यक्त केली खंत!",
+    "title": "Maharashtra Weather Update: राज्यात किमान तापमानातील घट कायम; उकाड्यात वाढ",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/sugarcane-farmers-are-disappointed-with-current-rates-in-maharashtra-aak11",
+    "link": "https://agrowon.esakal.com/weather-news/maharashtra-minimum-temperature-drop-rising-heat-weather-update-rat16",
     "isNew": true
   },
   {
-    "id": "news-34ed1fd793",
+    "id": "news-ec83120ddf",
     "category": "news",
-    "title": "Yavatmal Fodder Cultivation : पशुधनाच्या चाऱ्याचा प्रश्न मिटणार; यवतमाळ जिल्ह्यात ११०० हेक्टर क्षेत्रावर चारा लागवडीची विशेष मोहीम!",
+    "title": "Rabi Sowing Update: परभणी जिल्ह्यात रब्बीची १ लाख हेक्टरवर पेरणी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/fodder-cultivation-planned-on-1100-hectares-in-yavatmal-district-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/parbhani-rabi-sowing-2026-chickpea-cultivation-abhi47",
     "isNew": true
   },
   {
-    "id": "news-9b129e981f",
+    "id": "news-3b05e999fb",
     "category": "news",
-    "title": "Mahila Bachat Gat Registration : महिलांना स्वतःच्या पायावर उभे राहण्याची सुवर्णसंधी! राज्यात 'बचत गट नोंदणीचा विशेष पंधरवडा' जाहीर!",
+    "title": "Delimitation Bill: महिला आरक्षणाच्या आडून मतदारसंघ पुनर्रचनेचा डाव, काँग्रेसच्या गौरव गोगोईंचा सरकारवर आरोप",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/special-fortnight-drive-for-women-self-help-group-registration-in-maharashtra-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/delimitation-bill-special-parliament-session-gaurav-gogoi-lok-sabha-debates-ddb79",
     "isNew": true
   },
   {
-    "id": "news-bb96f5c606",
+    "id": "news-fb31ffa69f",
     "category": "news",
-    "title": "Jaltara Project  : लातूर जिल्हा होणार पाणीदार! भूजल पातळी वाढवण्यासाठी प्रत्येक गावात होणार तब्बल एक हजार 'जलतारा'!",
+    "title": "Tanker Water Supply: जिंतूर, मानवत तालुक्यांमध्ये ९ टँकरद्वारे पाणीपुरवठा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/jaltara-project-is-helping-boost-groundwater-levels-in-latur-district-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/parbhani-water-shortage-9-tankers-jintur-manwath-abhi47",
     "isNew": true
   },
   {
-    "id": "news-fa9fabbdb5",
+    "id": "news-14336d73e2",
     "category": "news",
-    "title": "Ladki Bahin Yojana: लाडकी बहीण योजनेचे ६०० रुपये वाढणार? उदय सामंतांनी दिलं महत्त्वाचं आश्वासन!",
+    "title": "Marathwada Irrigation Capacit: केवळ साडेसहा लाख हेक्टर क्षेत्र मराठवाड्यात सिंचनाखाली",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/ladki-bahin-yojana-600-rupees-increase-2100-uday-samant-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/marathwada-irrigation-area-water-user-associations-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-92c0fef26d",
+    "category": "news",
+    "title": "Winter Banana Care: हिवाळ्यात केळीचे उत्पादन टिकवण्यासाठी काय करावे?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/winter-banana-care-tips-maintain-banana-production",
     "isNew": true
   },
   {
@@ -141,7 +149,7 @@
     "title": "Sugarcane katamari : एफआरपीतील वाढीपेक्षा ऊस उत्पादकांची काटामारीतून लूट जास्त",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/sugarcane-farmers-frp-hike-kaimari-deductions-rat16",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-8d8b4b5296",
@@ -149,7 +157,7 @@
     "title": "Kata Mari Roko :  ऊस काटामारीची लूट शेतकऱ्यांनी किती काळ खपवून घ्यायची?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/kata-mari-roko-sugarcane-weight-fraud-farmers",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-86e1c241d9",
@@ -157,7 +165,7 @@
     "title": "Maharashtra Drought : १९७२ पेक्षाही यंदाचा दुष्काळ भयंकर?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-2026-1972-drought-latur-nitur-village",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-c4783f45f2",
@@ -181,14 +189,6 @@
     "title": "Fertilizer Price : भारतातील खतांच्या किंमतीवर अमेरिकाचा का प्रभाव पडू शकतो?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/us-impact-on-india-fertilizer-prices-global-fertilizer-market",
-    "isNew": false
-  },
-  {
-    "id": "news-d717bd1cfc",
-    "category": "news",
-    "title": "Soybean Turmeric Chikoo Rate: सोयाबीन, चिकूच्या दरात चढ-उतार, हळद दर टिकून, भेंडी आवक स्थिर तर मेथी बाजारात नरमाई",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-turmeric-chikoo-rates-maharashtra-market-update",
     "isNew": false
   }
 ]
