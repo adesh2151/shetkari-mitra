@@ -96,43 +96,83 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-4b5b2e6d92",
+    "id": "news-dfe5981ea7",
     "category": "news",
-    "title": "Agriculture University Vacancies: कृषी विद्यापीठांची अवस्था बिकट! चारही विद्यापीठांत ७० टक्क्यांहून अधिक पदे रिक्त",
+    "title": "Land Survey Oppose: ‘शक्तिपीठ’च्या मोजणीला राधानगरीत तीव्र विरोध",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/maharashtra-agricultural-universities-over-70-percent-vacancies-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/shaktipeeth-highway-land-survey-farmers-protest-radhanagari-rat16",
     "isNew": true
   },
   {
-    "id": "news-43bcdaf86a",
+    "id": "news-653d496b54",
     "category": "news",
-    "title": "Sheep Farming: दुष्काळात मेंढीपालनातून उत्पन्न मिळवण्यासाठी ३ गोष्टी ठेवा लक्षात",
+    "title": "Classical Marathi Language Center: अभिजात मराठी भाषा अध्ययन केंद्राचे काम सुरू; दोन महिन्यांत आदर्श आराखडा तयार होणार",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/animal-care/animal-diseases/drought-management-tips-small-scale-sheep-farmers-ssp-25",
+    "link": "https://agrowon.esakal.com/agro-special/classical-marathi-language-excellence-centre-rat16",
     "isNew": true
   },
   {
-    "id": "news-8f6a91716b",
+    "id": "news-39195b641b",
     "category": "news",
-    "title": "Irrigation Well Subsidy: नवीन सिंचन विहीर खोदायची आहे? शेतकऱ्यांना मिळू शकते चार लाखांपर्यंत मदत",
+    "title": "Pune District Development: पुणे जिल्हा उद्योग, तंत्रज्ञाननिर्मिती, कृषी निर्यातीत अग्रगण्य बनेल: उपमुख्यमंत्री पवार",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/new-irrigation-well-subsidy-up-to-four-lakh-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/pune-industrial-agriculture-export-cargo-hub-development-rat16",
     "isNew": true
   },
   {
-    "id": "news-9a94346984",
+    "id": "news-86b75101de",
     "category": "news",
-    "title": "Agricultural Issues: शेतीप्रश्नांचा सर्वांगिण अभ्यास गरजेचा; डॉ. पराग काळकर यांचे प्रतिपादन",
+    "title": "Poultry Farming: नव्याने कुक्कुटपालन सुरु करताना नियोजन कसे करावे?",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/comprehensive-study-agriculture-issues-youth-farming-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/how-to-start-small-poultry-farm-proper-management-ssp-25",
     "isNew": true
   },
   {
-    "id": "news-b4f8b5adf6",
+    "id": "news-2aee4959d5",
     "category": "news",
-    "title": "Edible Oil Import Bill: खाद्यतेल आयातीचा खर्च  दोन लाख कोटी रुपयांवर; आयात खर्चात २४ टक्क्यांची वाढ",
+    "title": "Jalyukt Shivar 3: सत्तर लाख हेक्टरवर ‘जलयुक्त शिवार-३’; १९ हजार ६०० कोटी निधीची गरज",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/market-intelligence/india-edible-oil-import-cost-crosses-two-lakh-crore-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/jalyukt-shivar-3-70-lakh-hectares-19600-crore-funding-rat16",
+    "isNew": true
+  },
+  {
+    "id": "news-6396de826a",
+    "category": "news",
+    "title": "Sugar Industry Crisis: साखरेची एमएसपी ७ वर्षांपासून स्थिर; साखर कारखाने अडचणीत का?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/sugar-industry-crisis-sugar-msp-ethanol-policy-maharashtra",
+    "isNew": true
+  },
+  {
+    "id": "news-28a81ee628",
+    "category": "news",
+    "title": "Cold Wave Maharashtra : डिसेंबर महिन्यात पावसाचा अंदाज काय देण्यात आला आहे?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-cold-wave-december-weather-rainfall-forecast",
+    "isNew": true
+  },
+  {
+    "id": "news-fe0784426f",
+    "category": "news",
+    "title": "Soybean Turmeric Rate: सोयाबीनच्या आणि डाळींब दरात चढ-उतार, ज्वारीच्या आवकेत बदल, हळदीचे दर टिकून तर  टोमॅटोच्या दरात बदल",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/soybean-turmeric-jowar-tomato-pomegranate-market-rates-today",
+    "isNew": true
+  },
+  {
+    "id": "news-449e4ee991",
+    "category": "news",
+    "title": "Weather Update : राज्यात किमान तापमानात घट शक्य; थंडी वाढणार?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-minimum-temperature-drop-cold-forecast",
+    "isNew": true
+  },
+  {
+    "id": "news-94cb7e6646",
+    "category": "news",
+    "title": "Goat Kid Care: थंडीत करडांचा मृत्यूदर ६० टक्क्यांपर्यंत! मरतुक रोखण्यासाठी काय करावे?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/goat-kid-care-winter-mortality-prevention-tips",
     "isNew": true
   },
   {
@@ -141,7 +181,7 @@
     "title": "Sugar industry issues: सरकारी धोरणामुळे कारखान्यांबरोबरच शेतकरी संकटात",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/sugar-industry-crisis-government-policies-farmers",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-69f4676d9b",
@@ -149,46 +189,6 @@
     "title": "Rabbi Sowing : रब्बी हंगामातील संकटासाठी कोणत्या उपाययोजना राबवणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/rabi-sowing-crisis-government-measures-maharashtra",
-    "isNew": true
-  },
-  {
-    "id": "news-b0509b0107",
-    "category": "news",
-    "title": "Harbhara Onion Rate: हरभरा-काकडीच्या दरात चढ-उतार, कांदा दरात बदल, शेपूच्या आवकेत चढ-उतार तर बोर नरमले",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/harbhara-onion-cucumber-ber-market-rates-today",
-    "isNew": true
-  },
-  {
-    "id": "news-051d538250",
-    "category": "news",
-    "title": "Weather Update : विदर्भात किमान तापमानात घट",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-vidarbha-minimum-temperature-drop",
-    "isNew": true
-  },
-  {
-    "id": "news-92c0fef26d",
-    "category": "news",
-    "title": "Winter Banana Care: हिवाळ्यात केळीचे उत्पादन टिकवण्यासाठी काय करावे?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/winter-banana-care-tips-maintain-banana-production",
-    "isNew": false
-  },
-  {
-    "id": "news-f952921f2e",
-    "category": "news",
-    "title": "Sugarcane katamari : एफआरपीतील वाढीपेक्षा ऊस उत्पादकांची काटामारीतून लूट जास्त",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/sugarcane-farmers-frp-hike-kaimari-deductions-rat16",
-    "isNew": false
-  },
-  {
-    "id": "news-8d8b4b5296",
-    "category": "news",
-    "title": "Kata Mari Roko :  ऊस काटामारीची लूट शेतकऱ्यांनी किती काळ खपवून घ्यायची?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/kata-mari-roko-sugarcane-weight-fraud-farmers",
     "isNew": false
   }
 ]
