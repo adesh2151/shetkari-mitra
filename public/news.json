@@ -96,43 +96,83 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-dfe5981ea7",
+    "id": "news-0a57d27d19",
     "category": "news",
-    "title": "Land Survey Oppose: ‘शक्तिपीठ’च्या मोजणीला राधानगरीत तीव्र विरोध",
+    "title": "Khandkari Farmers: 'त्या' खंडकरी शेतकऱ्यांना मिळणार हक्काची जमीन, फडणवीस सरकारचा निर्णय, अध्यादेश जारी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/shaktipeeth-highway-land-survey-farmers-protest-radhanagari-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/khandkari-farmers-land-return-ahilyanagar-haregaon-maharashtra-ordinance-ddb79",
     "isNew": true
   },
   {
-    "id": "news-653d496b54",
+    "id": "news-ead323ac87",
     "category": "news",
-    "title": "Classical Marathi Language Center: अभिजात मराठी भाषा अध्ययन केंद्राचे काम सुरू; दोन महिन्यांत आदर्श आराखडा तयार होणार",
+    "title": "Tur Crop Farmers : कोरडवाहू तूर उत्पादक शेतकरी संकटात! पावसाचा ताण आणि कीड-रोगांमुळे पिकाची स्थिती बनतेय बिकट",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/classical-marathi-language-excellence-centre-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/rainfed-tur-crop-condition-worsens-in-maharashtra-due-to-moisture-stress-aak11",
     "isNew": true
   },
   {
-    "id": "news-39195b641b",
+    "id": "news-78108de1fa",
     "category": "news",
-    "title": "Pune District Development: पुणे जिल्हा उद्योग, तंत्रज्ञाननिर्मिती, कृषी निर्यातीत अग्रगण्य बनेल: उपमुख्यमंत्री पवार",
+    "title": "Chakur Farm Theft: शेतातील साहित्य चोरट्यांच्या निशाण्यावर; चाकूर तालुक्यातील स्थिती, नागरी भागातही वाढत्या चोऱ्या",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/pune-industrial-agriculture-export-cargo-hub-development-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/chakur-latur-farm-solar-cable-borewell-wire-thefts-rise-rural-urban-areas",
     "isNew": true
   },
   {
-    "id": "news-86b75101de",
+    "id": "news-57b1c2cbd4",
     "category": "news",
-    "title": "Poultry Farming: नव्याने कुक्कुटपालन सुरु करताना नियोजन कसे करावे?",
+    "title": "Grape Crop Disease Management: ‘झीरो रेसिड्यू’ साठी भुरी, मिलीबग नियंत्रणाची रणनीती",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/how-to-start-small-poultry-farm-proper-management-ssp-25",
+    "link": "https://agrowon.esakal.com/agro-special/zero-residue-powdery-mildew-mealybug-control-grapes-abhi47",
     "isNew": true
   },
   {
-    "id": "news-2aee4959d5",
+    "id": "news-329fd25e1c",
     "category": "news",
-    "title": "Jalyukt Shivar 3: सत्तर लाख हेक्टरवर ‘जलयुक्त शिवार-३’; १९ हजार ६०० कोटी निधीची गरज",
+    "title": "Natural Farming : रासायनिक खतांचा खर्च वाचणार! बुलडाण्यातील ९६ शेतकऱ्यांना मिळाले नैसर्गिक शेतीचे आधुनिक प्रशिक्षण",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/jalyukt-shivar-3-70-lakh-hectares-19600-crore-funding-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/government-natural-farming-training-programs-for-farmers-in-maharashtra-aak11",
+    "isNew": true
+  },
+  {
+    "id": "news-0b4e5293fb",
+    "category": "news",
+    "title": "Poultry Farming: नव्याने कुक्कुटपालन करणाऱ्या शेतकऱ्यांनी नियोजन कसे करावे?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/poultry-farming-planning-guide-for-beginners",
+    "isNew": true
+  },
+  {
+    "id": "news-0b10cb2fe1",
+    "category": "news",
+    "title": "Drought In Maharashtra : राज्य सरकारने चारा छावण्यासाठी कोणत्या अटी-निकष लावले?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-drought-fodder-camp-rules-eligibility",
+    "isNew": true
+  },
+  {
+    "id": "news-b94f1a3b92",
+    "category": "news",
+    "title": "Cotton Maize Rate: कापसाच्या दरात किंचीत घसरण, मक्याच्या आवकेत घट; कोबी दरात स्थिरता, ढोबळी मिरचीचे भाव कोसळले, संत्र्याला बाजारात बदल",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/cotton-maize-rate-today-maharashtra-market-update",
+    "isNew": true
+  },
+  {
+    "id": "news-f97d6cb3f1",
+    "category": "news",
+    "title": "Weather Update : राज्यात किमान तापमानात घट; गारठा वाढला",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-minimum-temperature-drop",
+    "isNew": true
+  },
+  {
+    "id": "news-f3d96da74b",
+    "category": "news",
+    "title": "Sheep Farming Business: दुष्काळी परिस्थितीत मेंढीपालनाचा जोडधंदा फायदेशीर ठरेल?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/sheep-farming-business-drought-lamb-care",
     "isNew": true
   },
   {
@@ -141,7 +181,7 @@
     "title": "Sugar Industry Crisis: साखरेची एमएसपी ७ वर्षांपासून स्थिर; साखर कारखाने अडचणीत का?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/sugar-industry-crisis-sugar-msp-ethanol-policy-maharashtra",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-28a81ee628",
@@ -149,46 +189,6 @@
     "title": "Cold Wave Maharashtra : डिसेंबर महिन्यात पावसाचा अंदाज काय देण्यात आला आहे?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-cold-wave-december-weather-rainfall-forecast",
-    "isNew": true
-  },
-  {
-    "id": "news-fe0784426f",
-    "category": "news",
-    "title": "Soybean Turmeric Rate: सोयाबीनच्या आणि डाळींब दरात चढ-उतार, ज्वारीच्या आवकेत बदल, हळदीचे दर टिकून तर  टोमॅटोच्या दरात बदल",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-turmeric-jowar-tomato-pomegranate-market-rates-today",
-    "isNew": true
-  },
-  {
-    "id": "news-449e4ee991",
-    "category": "news",
-    "title": "Weather Update : राज्यात किमान तापमानात घट शक्य; थंडी वाढणार?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-minimum-temperature-drop-cold-forecast",
-    "isNew": true
-  },
-  {
-    "id": "news-94cb7e6646",
-    "category": "news",
-    "title": "Goat Kid Care: थंडीत करडांचा मृत्यूदर ६० टक्क्यांपर्यंत! मरतुक रोखण्यासाठी काय करावे?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/goat-kid-care-winter-mortality-prevention-tips",
-    "isNew": true
-  },
-  {
-    "id": "news-931e04273f",
-    "category": "news",
-    "title": "Sugar industry issues: सरकारी धोरणामुळे कारखान्यांबरोबरच शेतकरी संकटात",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/sugar-industry-crisis-government-policies-farmers",
-    "isNew": false
-  },
-  {
-    "id": "news-69f4676d9b",
-    "category": "news",
-    "title": "Rabbi Sowing : रब्बी हंगामातील संकटासाठी कोणत्या उपाययोजना राबवणार?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/rabi-sowing-crisis-government-measures-maharashtra",
     "isNew": false
   }
 ]
