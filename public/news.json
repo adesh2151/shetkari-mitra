@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-2e39a16bf6",
+    "id": "news-9b6f40ea2d",
     "category": "news",
-    "title": "Paddy Procurement: धान विक्रीनंतर ४८ तासांच्या आत चुकारे देण्याचे उद्दिष्ट, ५८ हजार शेतकऱ्यांच्या खात्यात ५०३ कोटी जमा",
+    "title": "First Cattle Fodder Camp: सोलापूर जिल्ह्यात पहिली चारा छावणी आठवडाभरात सुरू होणार",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/paddy-procurement-farmers-payment-503-crore-maharashtra-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/first-fodder-camp-solapur-district-drought-relief-abhi47",
     "isNew": true
   },
   {
-    "id": "news-65874bd879",
+    "id": "news-6a8b6d9a3d",
     "category": "news",
-    "title": "Farmers Drought Relief: मराठवाड्यातील ३४.९३ लाख शेतकऱ्यांना १,७४६ कोटींची अग्रिम मदत",
+    "title": "Young Farmer Dies: विहिरीत पडून युवा शेतकऱ्याचा मृत्यू",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/marathwada-farmers-drought-relief-1746-crore-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/farmer-dies-after-falling-into-well-baglan-nashik-abhi47",
     "isNew": true
   },
   {
-    "id": "news-48a0aeaed2",
+    "id": "news-f2153eb713",
     "category": "news",
-    "title": "Pumped Storage Projects: पर्यावरणासाठी पंप स्टोअरेज प्रकल्प धोकादायक : शिंदे",
+    "title": "Student Attendance Verification: विद्यार्थी गैरहजर असलेल्या शाळांत पुन्हा पटपडताळणी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/sayaji-shinde-opposes-pumped-storage-projects-sahyadri-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/ahilyanagar-115-schools-student-attendance-reverification-abhi47",
     "isNew": true
   },
   {
-    "id": "news-6f447799c3",
+    "id": "news-1ee04d8dce",
     "category": "news",
-    "title": "Rohit Pawar Resignation: ...तर आमदारकीचाही राजीनामा देईन : रोहित पवार",
+    "title": "Modern Agriculture: आधुनिक तंत्रज्ञानातून शेतीला नवी दिशा; खत व्यवस्थापनातून उत्पादकता वाढवा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/rohit-pawar-14-demands-mla-resignation-ncp-sp-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/modern-agriculture-technology-soil-water-testing-fertiliser-management-abhi47",
     "isNew": true
   },
   {
-    "id": "news-6901c39cc2",
+    "id": "news-f709efd829",
     "category": "news",
-    "title": "Loan Interest Subsidy: नियमित कर्ज परतफेड करणाऱ्या शेतकऱ्यांना व्याज सवलत; १३९ कोटी निधी वितरीत",
+    "title": "MGNREGA Scheme: सिंचन विहिरींची कामे रखडली; दोन वर्षांपासून प्रतीक्षा देयकेही अडकली",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/loan-interest-subsidy-maharashtra-farmers139-crore-fund-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/mgnrega-irrigation-well-works-pending-payments-ghatanji-yavatmal-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-6d83745652",
+    "category": "news",
+    "title": "Cotton Rate: आयात कापूस महागल्याने देशातील बाजारात कापसाचा भाव वाढणार का ?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/cotton-rate-imported-cotton-price-indian-market",
+    "isNew": true
+  },
+  {
+    "id": "news-3680eed539",
+    "category": "news",
+    "title": "Katamari Sugarcane : ऊस उत्पादक शेतकऱ्यांनी का उभारला खाजगी वजन काटा?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/sugarcane-katamari-private-weighbridge-shirol-ground-report",
+    "isNew": true
+  },
+  {
+    "id": "news-9d5f8a6510",
+    "category": "news",
+    "title": "Cotton Wheat Rate: कापसाचे दर टिकून, गहू दरात चढ-उतार; मेथीच्या आवकेत चढ-उतार, मोसंबीचे दर कायम, हिरव्या मिरचीच्या बाजारात चढ-उतार",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/cotton-wheat-rate-maharashtra-methi-mosambi-green-chilli-market-update",
+    "isNew": true
+  },
+  {
+    "id": "news-6e51ba3d04",
+    "category": "news",
+    "title": "Weather Update : तापमानात चढ-उतार सुरु; मराठवाड्यात अंशत: ढगाळ हवामानाचा अंदाज",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-temperature-fluctuation-marathwada-cloudy-weather",
     "isNew": true
   },
   {
@@ -141,7 +173,7 @@
     "title": "Chana Wilt Disease: हरभरावरील मर रोगामुळे मोठ्या नुकसानाची शक्यता, काय करावे उपाय?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/chana-wilt-disease-control-management",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-f178a06334",
@@ -149,7 +181,7 @@
     "title": "Soybean Market : सोयाबीनचे दर पुन्हा ८ हजारांवर जाणार? कापसातही तेजीचे संकेत",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/soybean-cotton-gold-silver-market-price-forecast",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-95a703cd5d",
@@ -157,38 +189,6 @@
     "title": "Drought In Marathwada : मराठवाड्यासाठी राज्याच्या कोणत्या भागांतून पाणी येणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/drought-in-marathwada-water-crisis-river-linking-pradeep-purandare",
-    "isNew": true
-  },
-  {
-    "id": "news-6a7a713589",
-    "category": "news",
-    "title": "Soybean,Carrot Rate: सोयाबीन दरात कायम, तूरीचे दर टिकून , वांग्याच्या बाजारात चढ-उतार, गाजराच्या आवकेत चढ-उतार, पेरूच्या बाजारात नरमाई",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-tur-brinjal-carrot-guava-market-rates-today",
-    "isNew": true
-  },
-  {
-    "id": "news-d703473204",
-    "category": "news",
-    "title": "Rain Update : राज्यात तापमानात चढ-उतार सुरूच; अंशत: ढगाळ वातावरणासह हलक्या सरींचा अंदाज",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-temperature-fluctuation-light-rain-forecast",
-    "isNew": true
-  },
-  {
-    "id": "news-0b4e5293fb",
-    "category": "news",
-    "title": "Poultry Farming: नव्याने कुक्कुटपालन करणाऱ्या शेतकऱ्यांनी नियोजन कसे करावे?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/poultry-farming-planning-guide-for-beginners",
-    "isNew": false
-  },
-  {
-    "id": "news-0b10cb2fe1",
-    "category": "news",
-    "title": "Drought In Maharashtra : राज्य सरकारने चारा छावण्यासाठी कोणत्या अटी-निकष लावले?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-drought-fodder-camp-rules-eligibility",
     "isNew": false
   }
 ]
