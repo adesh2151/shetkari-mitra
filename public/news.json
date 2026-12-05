@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-e63ffa4fa0",
+    "id": "news-43b15a7037",
     "category": "news",
-    "title": "Devendra Fadnavis: 'एनडीआरएफ'ची मदत लवकरच शेतकऱ्यांना देऊ- मुख्यमंत्री फडणवीस",
+    "title": "PoCRA Farmer Subsidy : बळीराजाला मोठा आर्थिक दिलासा! ‘पोकरा’ योजनेतून १,६१५ शेतकऱ्यांच्या खात्यात ४.७४ कोटींचे अनुदान जमा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/devendra-fadnavis-ndrf-relief-farmers-maharashtra-drought-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/1615-farmers-receive-rs-474-crore-subsidy-under-pocra-scheme-aak11",
     "isNew": true
   },
   {
-    "id": "news-67eaa6a15f",
+    "id": "news-c9ae0a3335",
     "category": "news",
-    "title": "Additional Fund Demand: रब्बीसाठी १४.१७ कोटींच्या अतिरिक्त निधीची मागणी",
+    "title": "Natural Farming : महिला शेतकऱ्यांच्या सक्षमीकरणासाठी मोठे पाऊल; बोरगावमध्ये नैसर्गिक शेतीचे धडे",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/marathwada-rabi-fodder-cultivation-14-17-crore-fund-demand-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/natural-farming-workshop-for-women-farmers-in-borgaon-aak11",
     "isNew": true
   },
   {
-    "id": "news-2bf4d1de80",
+    "id": "news-b8a40baeaa",
     "category": "news",
-    "title": "Soil Compaction: माती घट्ट झाल्याने उत्पादनात ३० टक्क्यांपर्यंत घट, जाणून घ्या माती घट्ट् होण्याची कारणे आणि उपाय!",
+    "title": "Kukadi Water : पिके वाचवण्यासाठी शेतकरी रस्त्यावर; कुकडीच्या पाण्यासाठी प्रशासनाविरोधात ठिय्या",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/soil-compaction-causes-effects-ways-improve-structure-ssp-25",
+    "link": "https://agrowon.esakal.com/agro-special/farmers-agitation-over-irrigation-water-shortage-in-kukadi-command-area-aak11",
     "isNew": true
   },
   {
-    "id": "news-73378bf5f1",
+    "id": "news-ba817fa934",
     "category": "news",
-    "title": "Chana Rabi Sowing 2027 : देशात हरभरा पेरणी क्षेत्रात २० टक्क्यांनी घट; मध्य प्रदेश, उत्तर प्रदेशात मात्र वाढ",
+    "title": "Water Shortage : संगमनेरमध्ये पाणीबाणी! तीव्र पाणीटंचाईमुळे नागरिक त्रस्त, प्रशासनाविरोधात संतापाची लाट",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/market-intelligence/chana-sowing-2027-indias-gram-acreage-drops-20-mp-and-up-see-growth-ds98",
+    "link": "https://agrowon.esakal.com/agro-special/sangamner-citizens-demand-regular-water-supply-from-administration-aak11",
     "isNew": true
   },
   {
-    "id": "news-a54267b653",
+    "id": "news-23a139cf54",
     "category": "news",
-    "title": "Marathwada Rabi Sowing: मराठवाड्यात रब्बी पेरा ६.१८ लाख हेक्टरवर",
+    "title": "Dairy Farmers Incentive: शेतकऱ्यांसाठी दूध पिशवीत ५० मिलीलीटर दुधाची कपात; प्रोत्साहन अनुदान देणार",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/marathwada-rabi-sowing-6-18-lakh-hectares-beed-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/dairy-farmers-incentive-milma-milk-packet-50-ml-reduction-kerala-ddb79",
+    "isNew": true
+  },
+  {
+    "id": "news-4d4360985c",
+    "category": "news",
+    "title": "Maize Rate: मक्याच्या भावातील तेजीचे गणित पुढील काळात कसे राहील?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maize-rate-price-rally-future-market-outlook",
+    "isNew": true
+  },
+  {
+    "id": "news-a7edfffe43",
+    "category": "news",
+    "title": "Katamari Roko : पंचगंगा कारखाना ऊस काटामारीला ब्रेक कसा लावतो?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/panchganga-sugar-factory-sugarcane-weight-fraud-prevention",
+    "isNew": true
+  },
+  {
+    "id": "news-a29f527504",
+    "category": "news",
+    "title": "Harbhara Halad Kanda Rate: हरभऱ्याला चांगला भाव, हळदीचे दर तेजी; कांद्याच्या दरात चढ-उतार, पेरु दरात सुधारणा, कोथिंबिरीचे दर स्थिर",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/harbhara-halad-kanda-market-rates-today-maharashtra",
+    "isNew": true
+  },
+  {
+    "id": "news-b340a990c0",
+    "category": "news",
+    "title": "Weather Update : कडाक्याच्या थंडीची प्रतीक्षा कायम; तापमानात चढ-उतार",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-wave-temperature-fluctuation",
     "isNew": true
   },
   {
@@ -141,7 +173,7 @@
     "title": "Organic Carbon: कमी पाण्याच्या परिस्थितीत सेंद्रिय कर्ब कसा वाढवावा?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/increase-soil-organic-carbon-with-less-water",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-6d83745652",
@@ -157,38 +189,6 @@
     "title": "Katamari Sugarcane : ऊस उत्पादक शेतकऱ्यांनी का उभारला खाजगी वजन काटा?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/sugarcane-katamari-private-weighbridge-shirol-ground-report",
-    "isNew": false
-  },
-  {
-    "id": "news-9d5f8a6510",
-    "category": "news",
-    "title": "Cotton Wheat Rate: कापसाचे दर टिकून, गहू दरात चढ-उतार; मेथीच्या आवकेत चढ-उतार, मोसंबीचे दर कायम, हिरव्या मिरचीच्या बाजारात चढ-उतार",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/cotton-wheat-rate-maharashtra-methi-mosambi-green-chilli-market-update",
-    "isNew": false
-  },
-  {
-    "id": "news-6e51ba3d04",
-    "category": "news",
-    "title": "Weather Update : तापमानात चढ-उतार सुरु; मराठवाड्यात अंशत: ढगाळ हवामानाचा अंदाज",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-temperature-fluctuation-marathwada-cloudy-weather",
-    "isNew": false
-  },
-  {
-    "id": "news-3f775687bc",
-    "category": "news",
-    "title": "Chana Wilt Disease: हरभरावरील मर रोगामुळे मोठ्या नुकसानाची शक्यता, काय करावे उपाय?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/chana-wilt-disease-control-management",
-    "isNew": false
-  },
-  {
-    "id": "news-f178a06334",
-    "category": "news",
-    "title": "Soybean Market : सोयाबीनचे दर पुन्हा ८ हजारांवर जाणार? कापसातही तेजीचे संकेत",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-cotton-gold-silver-market-price-forecast",
     "isNew": false
   }
 ]
