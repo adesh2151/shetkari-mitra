@@ -96,43 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-43b15a7037",
+    "id": "news-7cc25aa983",
     "category": "news",
-    "title": "PoCRA Farmer Subsidy : बळीराजाला मोठा आर्थिक दिलासा! ‘पोकरा’ योजनेतून १,६१५ शेतकऱ्यांच्या खात्यात ४.७४ कोटींचे अनुदान जमा",
+    "title": "Interview With Pradeep Purandare: दुष्काळ म्हणतो- मी येणार, मी येणार...!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/1615-farmers-receive-rs-474-crore-subsidy-under-pocra-scheme-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/maharashtra-drought-water-planning-irrigation-management-abhi47",
     "isNew": true
   },
   {
-    "id": "news-c9ae0a3335",
+    "id": "news-c374c9975b",
     "category": "news",
-    "title": "Natural Farming : महिला शेतकऱ्यांच्या सक्षमीकरणासाठी मोठे पाऊल; बोरगावमध्ये नैसर्गिक शेतीचे धडे",
+    "title": "Desert Ecosystem: मरुभूमी सृष्टी व्यवस्थेचे विश्व",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/natural-farming-workshop-for-women-farmers-in-borgaon-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/desert-ecosystem-conservation-india-abhi47",
     "isNew": true
   },
   {
-    "id": "news-b8a40baeaa",
+    "id": "news-c8f379142e",
     "category": "news",
-    "title": "Kukadi Water : पिके वाचवण्यासाठी शेतकरी रस्त्यावर; कुकडीच्या पाण्यासाठी प्रशासनाविरोधात ठिय्या",
+    "title": "Soil Fertility: जमिनीची सुपीकता जपण्याचे उपाय",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/farmers-agitation-over-irrigation-water-shortage-in-kukadi-command-area-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/effective-ways-to-maintain-soil-fertility-rat16",
     "isNew": true
   },
   {
-    "id": "news-ba817fa934",
+    "id": "news-0fc75a7bec",
     "category": "news",
-    "title": "Water Shortage : संगमनेरमध्ये पाणीबाणी! तीव्र पाणीटंचाईमुळे नागरिक त्रस्त, प्रशासनाविरोधात संतापाची लाट",
+    "title": "Agriculture Processing Business: सोनाबाईंचे कृषी प्रक्रियेत ‘डिजिटल’ पाऊल",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/sangamner-citizens-demand-regular-water-supply-from-administration-aak11",
+    "link": "https://agrowon.esakal.com/yashogatha/sonabai-dalvi-woman-farmer-agricultural-processing-satara-rat16",
     "isNew": true
   },
   {
-    "id": "news-23a139cf54",
+    "id": "news-0c58fcd9b5",
     "category": "news",
-    "title": "Dairy Farmers Incentive: शेतकऱ्यांसाठी दूध पिशवीत ५० मिलीलीटर दुधाची कपात; प्रोत्साहन अनुदान देणार",
+    "title": "Turmeric Farming: जमीन सुपीकतेसह हळद प्रक्रियेत रुपालीताईंचा पुढाकार",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/dairy-farmers-incentive-milma-milk-packet-50-ml-reduction-kerala-ddb79",
+    "link": "https://agrowon.esakal.com/yashogatha/rupali-patil-women-farmer-turmeric-processing-jalgaon-rat16",
+    "isNew": true
+  },
+  {
+    "id": "news-a60421952f",
+    "category": "news",
+    "title": "Turmeric Farming: हळद उत्पादन वाढवण्यासाठी कोणत्या उपाययोजना कराव्यात?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/turmeric-farming-tips-to-increase-turmeric-yield",
     "isNew": true
   },
   {
@@ -141,7 +149,7 @@
     "title": "Maize Rate: मक्याच्या भावातील तेजीचे गणित पुढील काळात कसे राहील?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maize-rate-price-rally-future-market-outlook",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-a7edfffe43",
@@ -149,7 +157,7 @@
     "title": "Katamari Roko : पंचगंगा कारखाना ऊस काटामारीला ब्रेक कसा लावतो?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/panchganga-sugar-factory-sugarcane-weight-fraud-prevention",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-a29f527504",
@@ -157,7 +165,7 @@
     "title": "Harbhara Halad Kanda Rate: हरभऱ्याला चांगला भाव, हळदीचे दर तेजी; कांद्याच्या दरात चढ-उतार, पेरु दरात सुधारणा, कोथिंबिरीचे दर स्थिर",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/harbhara-halad-kanda-market-rates-today-maharashtra",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-b340a990c0",
@@ -165,7 +173,7 @@
     "title": "Weather Update : कडाक्याच्या थंडीची प्रतीक्षा कायम; तापमानात चढ-उतार",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-wave-temperature-fluctuation",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-983d37feb7",
@@ -181,14 +189,6 @@
     "title": "Cotton Rate: आयात कापूस महागल्याने देशातील बाजारात कापसाचा भाव वाढणार का ?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/cotton-rate-imported-cotton-price-indian-market",
-    "isNew": false
-  },
-  {
-    "id": "news-3680eed539",
-    "category": "news",
-    "title": "Katamari Sugarcane : ऊस उत्पादक शेतकऱ्यांनी का उभारला खाजगी वजन काटा?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/sugarcane-katamari-private-weighbridge-shirol-ground-report",
     "isNew": false
   }
 ]
