@@ -96,43 +96,59 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-7cc25aa983",
+    "id": "news-574d050a31",
     "category": "news",
-    "title": "Interview With Pradeep Purandare: दुष्काळ म्हणतो- मी येणार, मी येणार...!",
+    "title": "Water Management : पाण्याचे काटेकोर नियोजन करा; मुख्यमंत्र्यांचे प्रधान सचिव श्रीकर परदेशी यांचे प्रशासनाला स्पष्ट निर्देश",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/maharashtra-drought-water-planning-irrigation-management-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/cm-principal-secretary-shrikhar-pardeshi-water-management-directives-aak11",
     "isNew": true
   },
   {
-    "id": "news-c374c9975b",
+    "id": "news-6f4d79b53a",
     "category": "news",
-    "title": "Desert Ecosystem: मरुभूमी सृष्टी व्यवस्थेचे विश्व",
+    "title": "Maharashtra Revenue : नाशिक महसूल विभागाला १५ दिवसांचा अल्टिमेटम! प्रलंबित प्रकरणे तात्काळ मार्गी लावा : अपर मुख्य सचिव विकास खारगे",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/desert-ecosystem-conservation-india-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/directives-on-panand-roads-and-encroachment-regularization-by-vikas-kharge-aak11",
     "isNew": true
   },
   {
-    "id": "news-c8f379142e",
+    "id": "news-842a9cf085",
     "category": "news",
-    "title": "Soil Fertility: जमिनीची सुपीकता जपण्याचे उपाय",
+    "title": "Water Conservation : संभाव्य पाणीटंचाईवर मात करण्यासाठी पाण्याचा काटकसरीने वापर करा; आमदार हेमंत ओगले यांचा महत्त्वाचा सल्ला",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/effective-ways-to-maintain-soil-fertility-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/water-conservation-and-scarcity-prevention-measures-in-shrirampur-ahilyanagar-aak11",
     "isNew": true
   },
   {
-    "id": "news-0fc75a7bec",
+    "id": "news-2372b49e7e",
     "category": "news",
-    "title": "Agriculture Processing Business: सोनाबाईंचे कृषी प्रक्रियेत ‘डिजिटल’ पाऊल",
+    "title": "Takli Dolhari Dam : अडाण नदीचे पाणी शेतात कधी पोहोचणार? यवतमाळमधील टाकळी-डोल्हारी धरण प्रकल्प १८ वर्षांपासून अपूर्णच",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/sonabai-dalvi-woman-farmer-agricultural-processing-satara-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/impact-of-delayed-adan-river-dam-on-5000-hectares-of-farmland-in-darwha-ner-aak11",
     "isNew": true
   },
   {
-    "id": "news-0c58fcd9b5",
+    "id": "news-dff04d7545",
     "category": "news",
-    "title": "Turmeric Farming: जमीन सुपीकतेसह हळद प्रक्रियेत रुपालीताईंचा पुढाकार",
+    "title": "Water Rights for Farmers : शेतकऱ्यांच्या पाणी हक्कासाठी कायद्यात काय तरतूद?",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/rupali-patil-women-farmer-turmeric-processing-jalgaon-rat16",
+    "link": "https://agrowon.esakal.com/video/farmer-water-rights-maharashtra-irrigation-law",
+    "isNew": true
+  },
+  {
+    "id": "news-17e7ce9582",
+    "category": "news",
+    "title": "Maharashtra Water Dispute : पश्चिमेकडचं पाणी मराठवाड्याला मिळणार का?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-water-dispute-western-water-diversion-marathwada",
+    "isNew": true
+  },
+  {
+    "id": "news-97cd873177",
+    "category": "news",
+    "title": "Drought Crisis : प्रशासनाच्या दुर्लक्षामुळे मसलगा धरण कोरडंठाक; धरणात पाण्याऐवजी काटेरी गवत!",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/masalga-dam-water-crisis-latur-drought",
     "isNew": true
   },
   {
@@ -141,7 +157,7 @@
     "title": "Turmeric Farming: हळद उत्पादन वाढवण्यासाठी कोणत्या उपाययोजना कराव्यात?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/turmeric-farming-tips-to-increase-turmeric-yield",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-4d4360985c",
@@ -173,22 +189,6 @@
     "title": "Weather Update : कडाक्याच्या थंडीची प्रतीक्षा कायम; तापमानात चढ-उतार",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-wave-temperature-fluctuation",
-    "isNew": false
-  },
-  {
-    "id": "news-983d37feb7",
-    "category": "news",
-    "title": "Organic Carbon: कमी पाण्याच्या परिस्थितीत सेंद्रिय कर्ब कसा वाढवावा?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/increase-soil-organic-carbon-with-less-water",
-    "isNew": false
-  },
-  {
-    "id": "news-6d83745652",
-    "category": "news",
-    "title": "Cotton Rate: आयात कापूस महागल्याने देशातील बाजारात कापसाचा भाव वाढणार का ?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/cotton-rate-imported-cotton-price-indian-market",
     "isNew": false
   }
 ]
