@@ -96,35 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-574d050a31",
+    "id": "news-09686abbec",
     "category": "news",
-    "title": "Water Management : पाण्याचे काटेकोर नियोजन करा; मुख्यमंत्र्यांचे प्रधान सचिव श्रीकर परदेशी यांचे प्रशासनाला स्पष्ट निर्देश",
+    "title": "Amla Processing Training: आवळा प्रक्रिया प्रशिक्षणात उद्योग उभारणीचा संदेश",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/cm-principal-secretary-shrikhar-pardeshi-water-management-directives-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/amla-processing-industry-training-kharpudi-jalna-abhi47",
     "isNew": true
   },
   {
-    "id": "news-6f4d79b53a",
+    "id": "news-05f768a813",
     "category": "news",
-    "title": "Maharashtra Revenue : नाशिक महसूल विभागाला १५ दिवसांचा अल्टिमेटम! प्रलंबित प्रकरणे तात्काळ मार्गी लावा : अपर मुख्य सचिव विकास खारगे",
+    "title": "Delimitation Bill: डिलिमिटेशन विधेयकाचा ठराव सुनेत्रा पवार यांनी विधानसभेत मांडला",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/directives-on-panand-roads-and-encroachment-regularization-by-vikas-kharge-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/delimitation-bill-maharashtra-assembly-winter-session-sunetra-pawar-ddb79",
     "isNew": true
   },
   {
-    "id": "news-842a9cf085",
+    "id": "news-312a0514aa",
     "category": "news",
-    "title": "Water Conservation : संभाव्य पाणीटंचाईवर मात करण्यासाठी पाण्याचा काटकसरीने वापर करा; आमदार हेमंत ओगले यांचा महत्त्वाचा सल्ला",
+    "title": "Soil Compaction: जमिनीची नैसर्गिक रचना टिकवणे गरजेचे",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/water-conservation-and-scarcity-prevention-measures-in-shrirampur-ahilyanagar-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/soil-compaction-effects-on-crop-growth-and-management-rat16",
     "isNew": true
   },
   {
-    "id": "news-2372b49e7e",
+    "id": "news-00e4518418",
     "category": "news",
-    "title": "Takli Dolhari Dam : अडाण नदीचे पाणी शेतात कधी पोहोचणार? यवतमाळमधील टाकळी-डोल्हारी धरण प्रकल्प १८ वर्षांपासून अपूर्णच",
+    "title": "Wheat Weed Management: गहू पिकातील तण व्यवस्थापन",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/impact-of-delayed-adan-river-dam-on-5000-hectares-of-farmland-in-darwha-ner-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/joint-family-farming-success-tarachand-navale-abhi47-2",
+    "isNew": true
+  },
+  {
+    "id": "news-24dd812cfb",
+    "category": "news",
+    "title": "Farmer Joint Family Success Story: एकत्र कुटुंबाच्या बळावर शेतीतून साधली प्रगती",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/agro-special/joint-family-farming-success-tarachand-navale-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-10498a2c08",
+    "category": "news",
+    "title": "Ratoon Cotton: दुष्काळी परिस्थितीत फरदड कपाशीचे पीक घ्यावे की नाही?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/ratoon-cotton-farming-drought-conditions",
     "isNew": true
   },
   {
@@ -133,7 +149,7 @@
     "title": "Water Rights for Farmers : शेतकऱ्यांच्या पाणी हक्कासाठी कायद्यात काय तरतूद?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/farmer-water-rights-maharashtra-irrigation-law",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-17e7ce9582",
@@ -141,7 +157,7 @@
     "title": "Maharashtra Water Dispute : पश्चिमेकडचं पाणी मराठवाड्याला मिळणार का?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-water-dispute-western-water-diversion-marathwada",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-97cd873177",
@@ -149,7 +165,7 @@
     "title": "Drought Crisis : प्रशासनाच्या दुर्लक्षामुळे मसलगा धरण कोरडंठाक; धरणात पाण्याऐवजी काटेरी गवत!",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/masalga-dam-water-crisis-latur-drought",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-a60421952f",
@@ -173,22 +189,6 @@
     "title": "Katamari Roko : पंचगंगा कारखाना ऊस काटामारीला ब्रेक कसा लावतो?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/panchganga-sugar-factory-sugarcane-weight-fraud-prevention",
-    "isNew": false
-  },
-  {
-    "id": "news-a29f527504",
-    "category": "news",
-    "title": "Harbhara Halad Kanda Rate: हरभऱ्याला चांगला भाव, हळदीचे दर तेजी; कांद्याच्या दरात चढ-उतार, पेरु दरात सुधारणा, कोथिंबिरीचे दर स्थिर",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/harbhara-halad-kanda-market-rates-today-maharashtra",
-    "isNew": false
-  },
-  {
-    "id": "news-b340a990c0",
-    "category": "news",
-    "title": "Weather Update : कडाक्याच्या थंडीची प्रतीक्षा कायम; तापमानात चढ-उतार",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-wave-temperature-fluctuation",
     "isNew": false
   }
 ]
