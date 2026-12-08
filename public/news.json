@@ -96,43 +96,91 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-619263f1f2",
+    "id": "news-4b2c2117ce",
     "category": "news",
-    "title": "Indrayani Rice Adulteration: इंद्रायणी तांदूळ भेसळीत मोठे रॅकेट राजू शेट्टी यांचा आरोप; भेसळखोरांवर कारवाईची मागणी",
+    "title": "Crop Insurance Claims: पीक विम्याचे दावे प्रलंबित का? कृषिमंत्र्यांनी सांगितली कारणे",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/indrayani-rice-adulteration-racket-raju-shetti-allegation-action-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/crop-insurance-pending-claims-payment-delay-reasons-ddb79",
     "isNew": true
   },
   {
-    "id": "news-032165dbc4",
+    "id": "news-490b8c343e",
     "category": "news",
-    "title": "Drought Declaration: कोल्हापूर, रायगडमधील सहा तालुक्यांत दुष्काळ जाहीर",
+    "title": "Water Storage : राज्याची चिंता वाढली! धरणांच्या एकूण जलसाठ्यात तब्बल नऊ टक्क्यांची घट; पाणीटंचाईचे सावट गडद",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/maharashtra-drought-six-new-talukas-310-drought-affected-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/reasons-behind-9-percent-decline-in-reservoir-water-stock-during-rabi-season-aak11",
     "isNew": true
   },
   {
-    "id": "news-0e160776a3",
+    "id": "news-850b1c733c",
     "category": "news",
-    "title": "Maharashtra Drought Relief: दुष्काळग्रस्तांना वाढीव दराने मदत; राज्य सरकारकडून ‘एनडीआरएफ’च्या सुधारित निकषांना मान्यता",
+    "title": "Ahilyanagar Load Shedding : वीजपुरवठ्याबाबत अहिल्यानगर जिल्ह्यावर मोठा अन्याय! अघोषित भारनियमनामुळे शेतकरी आणि नागरिक संतापले",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/maharashtra-drought-relief-revised-ndrf-norms-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/injustice-to-ahilyanagar-district-in-electricity-supply-and-load-shedding-schedule-aak11",
     "isNew": true
   },
   {
-    "id": "news-edc9c1a681",
+    "id": "news-7d19457368",
     "category": "news",
-    "title": "Maharashtra Drought Relief: दुष्काळ निवारणासाठी १५ हजार कोटींची तरतूद; अधिवेशनात मांडल्या ९१ हजार कोटींच्या पुरवणी मागण्या",
+    "title": "Livestock Care : दुष्काळात मुक्या जनावरांना आधार! चारा छावण्या सुरू करताना सेवाभावी संस्थांना मिळणार प्राधान्य",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/farmers-protest-against-midc-land-acquisition-rat16-2",
+    "link": "https://agrowon.esakal.com/agro-special/charitable-organizations-and-ngos-to-get-priority-in-setting-up-cattle-camps-in-maharashtra-aak11",
     "isNew": true
   },
   {
-    "id": "news-50aa0ff695",
+    "id": "news-ad1745889f",
     "category": "news",
-    "title": "Maharshtra Weather: उत्तरेकडील थंड वाऱ्यांचा अभाव; तापमानात चढ-उतार",
+    "title": "Fertilizer Sales Update: रब्बी हंगामात अवघ्या ३,१०४ टन खतांची विक्री",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/maharashtra-cold-northern-winds-temperature-fluctuations-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/parbhani-rabi-fertilizer-sales-2026-27-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-3d00825426",
+    "category": "news",
+    "title": "Maize Rate: मक्याचे भाव ३ हजारांखाली येणार नाहीत? ३५०० रुपयांपर्यंत बाजाराला आधार",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maize-rate-3000-3500-price-forecast-ethanol-demand",
+    "isNew": true
+  },
+  {
+    "id": "news-1f3cc00e20",
+    "category": "news",
+    "title": "Drought In Maharashtra : यंदा दुष्काळामुळे शेतकऱ्यांचं गणित कसं बिघडलं?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-drought-impact-on-farmers-agriculture-economy",
+    "isNew": true
+  },
+  {
+    "id": "news-0e26022749",
+    "category": "news",
+    "title": "Cotton Tur Tomato Rate: कापसाचे दर स्थिर; तुरीच्या दरात वाढ, टोमॅटो आवकेत बदल, मेथीच्या बाजारात चढ-उतार तर पपईला चांगला भाव",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/shaktipeeth-mahamarg-farmers-protest-land-survey-hold-2",
+    "isNew": true
+  },
+  {
+    "id": "news-517e69b82b",
+    "category": "news",
+    "title": "Shaktipeeth Mahamarg : शक्तिपीठ महामार्गाच्या भूसंपादनाला स्थगिती; अधिवेशनानंतर शेतकऱ्यांशी संवाद",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/shaktipeeth-mahamarg-farmers-protest-land-survey-hold",
+    "isNew": true
+  },
+  {
+    "id": "news-aa4748b546",
+    "category": "news",
+    "title": "Weather Update : राज्यात तापमानात वाढ; मराठवाड्यात अंशत: ढगाळ वातावरणाचा अंदाज",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-temperature-rise-marathwada-cloudy-weather",
+    "isNew": true
+  },
+  {
+    "id": "news-ab1a3bc511",
+    "category": "news",
+    "title": "Ear Tagging: चारा छावण्यांसाठी जनावरांचं इअर टॅगिंग अनिवार्य, कसे करावे टॅगिंग?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/animal-ear-tagging-mandatory-fodder-camps-maharashtra",
     "isNew": true
   },
   {
@@ -141,54 +189,6 @@
     "title": "Sugar Factory Weighing: ऊस वजनात पारदर्शकता ठेवणं कारखान्यांची जबाबदारी!",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/sugar-factory-weighing-transparency-sugarcane-farmers",
-    "isNew": true
-  },
-  {
-    "id": "news-ae350950be",
-    "category": "news",
-    "title": "Drought In Maharashtra : हिवाळी अधिवेशनात दुष्काळग्रस्तांच्या पदरात काय पडणार?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-winter-session-farmers",
-    "isNew": true
-  },
-  {
-    "id": "news-8669b18514",
-    "category": "news",
-    "title": "Weather Update : राज्यात तापमानात चढ-उतार",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-temperature-fluctuations-2",
-    "isNew": true
-  },
-  {
-    "id": "news-10498a2c08",
-    "category": "news",
-    "title": "Ratoon Cotton: दुष्काळी परिस्थितीत फरदड कपाशीचे पीक घ्यावे की नाही?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/ratoon-cotton-farming-drought-conditions",
-    "isNew": false
-  },
-  {
-    "id": "news-dff04d7545",
-    "category": "news",
-    "title": "Water Rights for Farmers : शेतकऱ्यांच्या पाणी हक्कासाठी कायद्यात काय तरतूद?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/farmer-water-rights-maharashtra-irrigation-law",
-    "isNew": false
-  },
-  {
-    "id": "news-17e7ce9582",
-    "category": "news",
-    "title": "Maharashtra Water Dispute : पश्चिमेकडचं पाणी मराठवाड्याला मिळणार का?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-water-dispute-western-water-diversion-marathwada",
-    "isNew": false
-  },
-  {
-    "id": "news-97cd873177",
-    "category": "news",
-    "title": "Drought Crisis : प्रशासनाच्या दुर्लक्षामुळे मसलगा धरण कोरडंठाक; धरणात पाण्याऐवजी काटेरी गवत!",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/masalga-dam-water-crisis-latur-drought",
     "isNew": false
   }
 ]
