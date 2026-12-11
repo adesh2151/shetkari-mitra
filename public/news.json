@@ -96,43 +96,83 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-a73de948d7",
+    "id": "news-3da8bdae82",
     "category": "news",
-    "title": "Maharashtra Agriculture Service: कृषी सेवा २०२४ मधील नियुक्त्यांचा निर्णय अहवालानंतर",
+    "title": "Namo Shetkari Yojana: ५८ लाख शेतकऱ्यांना 'नमो' योजनेतून वगळणे अन्यायकारक, किसान सभेकडून राज्यव्यापी आंदोलनाची हाक",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/maharashtra-agriculture-service-2024-258-posts-appointment-inquiry-report-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/namo-shetkari-yojana-58-lakh-farmers-lose-benefits-kisan-sabha-protest-ddb79",
     "isNew": true
   },
   {
-    "id": "news-ca6f1a454b",
+    "id": "news-0fc91bcf7a",
     "category": "news",
-    "title": "Sugar Production: काटामारीतून मिळविलेली साखर  विल्हेवाटीसाठी विविध क्लृप्त्या",
+    "title": "Koyna Dam Water Crisis : ‘कोयने’तील पाणीसाठ्यात चिंताजनक घसरण; वीजनिर्मिती आणि सिंचनावर सावट!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/sugar-mill-weighment-irregularities-sugar-diversion-allegations-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/impact-of-koyna-dam-water-depletion-on-irrigation-and-power-generation-aak11",
     "isNew": true
   },
   {
-    "id": "news-2e0ceee095",
+    "id": "news-6aae2e94fe",
     "category": "news",
-    "title": "Soybean Seed Quality Complaints: चौकशी तटस्थ आणि शास्त्रीय पुराव्यांच्या आधारे व्हावी",
+    "title": "Bhandara Gram Panchayat : ग्रामपंचायतींच्या विकासकामांचा मार्ग मोकळा? तीन आठवड्यांत निर्णय घेण्याचे हायकोर्टाचे राज्य सरकारला आदेश",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/siam-neutral-scientific-inquiry-soybean-seed-quality-complaints-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/high-court-directs-state-government-to-decide-on-gram-panchayat-works-within-three-weeks-aak11",
     "isNew": true
   },
   {
-    "id": "news-a053de28ec",
+    "id": "news-373770d94d",
     "category": "news",
-    "title": "Drought Relief Issue: हिरवी स्वप्ने जळाली, अद्याप मदतीची प्रतीक्षाच",
+    "title": "Paddy Procurement : नागपूर जिल्ह्यात हमीभावाने धान खरेदीला वेग; आतापर्यंत १३.४४ कोटी रुपयांची विक्रमी खरेदी!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/jalna-farmers-kharif-loss-water-scarcity-relief-wait-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/paddy-procurement-worth-rs-1344-crore-completed-in-nagpur-district-under-msp-scheme-aak11",
     "isNew": true
   },
   {
-    "id": "news-f17c06cec5",
+    "id": "news-6fb4f71856",
     "category": "news",
-    "title": "Sugar Production: गंधकमुक्त साखरेसाठी ‘डीएसटीए’चा पुढाकार",
+    "title": "Crop Insurance Scheme: १ रुपयात पीक विम्याचा कंपन्यांना किती फायदा झाला? कृषिमंत्र्यांची विधानसभेत महत्त्वाची माहिती",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/dsta-initiative-sulphur-free-sugar-production-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/crop-insurance-scheme-one-rupee-companies-benefit-dattatray-bharne-ddb79",
+    "isNew": true
+  },
+  {
+    "id": "news-2094c81d10",
+    "category": "news",
+    "title": "Shaktipeeth Highway : मुख्यमंत्री फडणवीस शक्तीपीठबाबतच्या प्रश्नांचे उत्तर का देत नाहीत?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/shaktipeeth-highway-raju-shetti-fadnavis-farmers-questions",
+    "isNew": true
+  },
+  {
+    "id": "news-1859ec977e",
+    "category": "news",
+    "title": "Chana, Urad Rate: हरभऱ्याचा दर टिकून, उडदाच्या बाजारात चढ-उतार, कांदा बाजारात बदल, बीटच्या आवकेत वाढ तर चिकूच्या बाजारात नरमाई",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/chana-urad-onion-beetroot-sapota-market-rates-update",
+    "isNew": true
+  },
+  {
+    "id": "news-72df420457",
+    "category": "news",
+    "title": "Drought Relief: दुष्काळग्रस्त शेतकऱ्यांसाठी सरकारने काय केलं? कृषिमंत्र्यांनी दिलं उत्तर!",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-government-farmers-aid",
+    "isNew": true
+  },
+  {
+    "id": "news-5850ea7268",
+    "category": "news",
+    "title": "Weather Update : किमान आणि कमाल तापमानात वाढ; थंडीची प्रतीक्षा",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-temperature-rise-winter-delay",
+    "isNew": true
+  },
+  {
+    "id": "news-3bc5a1f9cf",
+    "category": "news",
+    "title": "Wheat Weedicide: तणामुळे गहू उत्पादनात ३५ टक्क्यांपर्यंत घट, कसे करावे नियंत्रण?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/wheat-weedicide-weed-control-management",
     "isNew": true
   },
   {
@@ -141,7 +181,7 @@
     "title": "Namo Shetkari : नमो योजनेचा लाभ मिळण्याबाबत सरकारचं विधानसभेत स्पष्ट उत्तर!",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/namo-shetkari-yojana-government-assembly-clarification",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-f3daa783b7",
@@ -149,46 +189,6 @@
     "title": "Kailas Patil : शेतकऱ्यांसाठी आमदार कैलास पाटलांनी सभागृह डोक्यावर घेतलं !",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/kailas-patil-farmers-issues-maharashtra-winter-session-vidhan-sabha",
-    "isNew": false
-  },
-  {
-    "id": "news-facefcfbbe",
-    "category": "news",
-    "title": "Soybean, Orange Rate: सोयाबीनचे दर कायम, ज्वारीच्या बाजारात चढ-उतार, बटाट्याच्या दरात घसरण, शेपूची आवक वाढली तर संत्र्याच्या दरात तेजी",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-orange-jowar-potato-market-rates-today-maharashtra",
-    "isNew": false
-  },
-  {
-    "id": "news-170a953729",
-    "category": "news",
-    "title": "Maharashtra Drought : दुष्काळावर विधानसभेत आमदार आक्रमक; अधिकारी गायब, शेतकऱ्यांचे प्रश्न ऐरणीवर!",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-drought-assembly-farmers-issues-agriculture-officials",
-    "isNew": false
-  },
-  {
-    "id": "news-442a9072e4",
-    "category": "news",
-    "title": "Rain Update : राज्यात उकाडा वाढला; थंडी गायब",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-temperature-rise-winter-chill-fades",
-    "isNew": false
-  },
-  {
-    "id": "news-3f61fed168",
-    "category": "news",
-    "title": "Orange Orchard Package : दुष्काळात संत्रा बागा वाचवण्यासाठी विशेष पॅकेज",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/orange-orchard-special-package-maharashtra-drought",
-    "isNew": false
-  },
-  {
-    "id": "news-c18e2ea8ad",
-    "category": "news",
-    "title": "Onion Micro Irrigation: कांद्याला सिंचनाच्या पाळ्यांचं नियोजन कसं करायचं?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/onion-irrigation-schedule-micro-irrigation",
     "isNew": false
   }
 ]
