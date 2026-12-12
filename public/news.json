@@ -96,43 +96,83 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-97353ebd6b",
+    "id": "news-cd75ca5c66",
     "category": "news",
-    "title": "Agriculture Electricity: कृषिपंपांना मिळणार दररोज आठ तास वीज",
+    "title": "Delimitation Bill: डिलिमिटेशन विधेयकाला राष्ट्रपतींची मंजुरी; आता पुढे काय?",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/ujani-command-area-farmers-eight-hours-electricity-supply-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/president-droupadi-murmu-assent-delimitation-bill-womens-reservation-ddb79",
     "isNew": true
   },
   {
-    "id": "news-cb9693b690",
+    "id": "news-a5e1741965",
     "category": "news",
-    "title": "Sugarcane Price Protest: निम्म्या उसाचे गाळप, अजून पहिली उचल नाही !",
+    "title": "Jamkhed Irrigation : जामखेड तालुक्याला पाणी मिळण्यासाठी जोरदार प्रयत्न; सभापती प्रा. राम शिंदे व जलसंपदा मंत्री विखे पाटील यांची बैठक!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/ahilyanagar-sugarcane-first-payment-3250-pending-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/efforts-for-jamkhed-taluka-water-supply-ram-shinde-vikhe-patil-meeting-aak11",
     "isNew": true
   },
   {
-    "id": "news-0852497555",
+    "id": "news-0687a35345",
     "category": "news",
-    "title": "Human Wildlife Conflict: वन्यजीवांच्या हल्ल्यांनंतर भरपाईसाठी प्रतीक्षाच !",
+    "title": "Nagpur Winter Session 2026 : हिवाळी अधिवेशनामुळे उपराजधानीत अर्थचक्राला गती; १,००० कोटींची उलाढाल होण्याची शक्यता!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/wildlife-attack-compensation-delay-maharashtra-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/nagpur-winter-session-expected-to-generate-1000-crore-turnover-aak11",
     "isNew": true
   },
   {
-    "id": "news-3dced92a8d",
+    "id": "news-fdc69b3429",
     "category": "news",
-    "title": "Namo Shetkari Yojana: कर्जमाफी घेणाऱ्यांना 'नमो महासन्मान'चा लाभ बंद, किसान सभा आक्रमक, संगमनेर प्रांत कार्यालयावर धडकला मोर्चा",
+    "title": "Floriculture : शेतकऱ्यांचे उत्पन्न वाढवण्यासाठी 'फुलशेती' ठरेल गेमचेंजर; पुष्प वाणांवर अधिक संशोधनाची गरज - डॉ. रेड्डी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/namo-shetkari-yojana-loan-waiver-farmers-kisan-sabha-protest-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/need-for-in-depth-research-on-flower-varieties-to-boost-floriculture-dr-reddy-aak11",
     "isNew": true
   },
   {
-    "id": "news-912ea38fc5",
+    "id": "news-5a25e83877",
     "category": "news",
-    "title": "Textile Project Delay: साडेसातशे कोटींचा वस्त्रोद्योग प्रकल्प अद्याप कागदावरच",
+    "title": "Crop Compensation : सांगलीतील चार लाख शेतकरी पीक नुकसानभरपाईच्या प्रतीक्षेत; शासनाची मदत कधी मिळणार?",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/wardha-750-crore-textile-project-delay-karanja-ghadge-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/4-lakh-farmers-in-sangli-still-awaiting-crop-loss-compensation-from-government-aak11",
+    "isNew": true
+  },
+  {
+    "id": "news-6ea35c74a4",
+    "category": "news",
+    "title": "Raju Shetti : ५०० टनांपेक्षा जास्त ऊस पुरवठा करणाऱ्यांची यादी का मागितली? राजू शेट्टींनी सांगितला उद्देश!",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/raju-shetti-500-tonnes-sugarcane-farmer-list-purpose",
+    "isNew": true
+  },
+  {
+    "id": "news-08703d6c7d",
+    "category": "news",
+    "title": "Farmer Issue : राज्यात शेतकऱ्यांच्या आत्महत्या रोखण्यासाठी सरकारचं धोरण काय?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-farmer-suicide-prevention-government-policy",
+    "isNew": true
+  },
+  {
+    "id": "news-c8bf225c7b",
+    "category": "news",
+    "title": "Cotton Wheat Rate: कापसाचे दर वाढले; गव्हाला सुधारित भाव, वांगी तेजीत तर पालक नरमला",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/cotton-wheat-rate-maharashtra-market-prices-brinjal-spinach",
+    "isNew": true
+  },
+  {
+    "id": "news-13935d5d30",
+    "category": "news",
+    "title": "Weather Update : राज्यात उकाड्यात वाढ; थंडी गायब",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-minimum-maximum-temperature-rise",
+    "isNew": true
+  },
+  {
+    "id": "news-55e2b5d6fa",
+    "category": "news",
+    "title": "Jowar Crop Care: कमी पाण्यामुळं ज्वारी पिक वाळतंय? कसे वाचवावे पीक?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/jowar-crop-care-water-stress-management",
     "isNew": true
   },
   {
@@ -141,7 +181,7 @@
     "title": "Raju Shetti : कारखान्यांच्या अडचणींच्या नावाखाली काटामारी कशी चालेल? राजू शेट्टींचा सवाल!",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/raju-shetti-sugarcane-katamari-sugar-mill-weight-fraud",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-564525fe54",
@@ -149,46 +189,6 @@
     "title": "Vidhansabha Live : कृषिमंत्र्यांनी बोगस बियाणे आणि निकृष्ट खत कंपन्यांवर कारवाईचं करण्याचं दिलं आश्वासन",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-assembly-agriculture-minister-action-fake-seeds-substandard-fertilizers",
-    "isNew": true
-  },
-  {
-    "id": "news-ab5caf1616",
-    "category": "news",
-    "title": "Soybean Tur Green Chilli Rate:सोयाबीनच्या दरात चढ-उतार; तुर भावात बदल, हिरवी मिरची महागली, केळीच्या दरात घसरण तर कोथिंबिरीला सुधारित भाव",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-tur-green-chilli-banana-coriander-market-rates",
-    "isNew": true
-  },
-  {
-    "id": "news-aea0651ecf",
-    "category": "news",
-    "title": "HTBT Cotton : एचटीबीटीसाठी केंद्र सरकारला विनंती करण्याची कृषिमंत्र्यांची ग्वाही",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/htbt-cotton-approval-central-government-maharashtra",
-    "isNew": true
-  },
-  {
-    "id": "news-497c8afcb9",
-    "category": "news",
-    "title": "Weather Update : राज्यात किमान आणि कमाल तापमानातील वाढ कायम",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/cyclone-kani-hits-maldives-maharashtra-weather-update",
-    "isNew": true
-  },
-  {
-    "id": "news-434c198bd6",
-    "category": "news",
-    "title": "Cattle Feed Pellet Machine:जनावरांची गोळीपेंड आता घरच्या घरी तयार करा; पाहा मशीनची किंमत आणि फायदे!",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/cattle-feed-pellet-making-machine-price-features",
-    "isNew": true
-  },
-  {
-    "id": "news-6da2a9ee45",
-    "category": "news",
-    "title": "Summer Groundnut: उन्हाळी भुईमुगाची आगाप पेरणी करताना कोणत्या गोष्टी तपासाव्या?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/summer-groundnut-early-sowing-precautions",
-    "isNew": true
+    "isNew": false
   }
 ]
