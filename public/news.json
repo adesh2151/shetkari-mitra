@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-cd75ca5c66",
+    "id": "news-6fd5c29759",
     "category": "news",
-    "title": "Delimitation Bill: डिलिमिटेशन विधेयकाला राष्ट्रपतींची मंजुरी; आता पुढे काय?",
+    "title": "Water Crisis : अहिल्यानगर जिल्ह्यात टॅंकरची संख्या ४०१ वर; दुष्काळाची दाहकता वाढल्याने ग्रामीण भागात पाणीटंचाईचे गंभीर संकट!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/president-droupadi-murmu-assent-delimitation-bill-womens-reservation-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/water-tanker-count-reaches-401-in-ahilyanagar-district-amid-worsening-drought-aak11",
     "isNew": true
   },
   {
-    "id": "news-a5e1741965",
+    "id": "news-0f0d5c1fed",
     "category": "news",
-    "title": "Jamkhed Irrigation : जामखेड तालुक्याला पाणी मिळण्यासाठी जोरदार प्रयत्न; सभापती प्रा. राम शिंदे व जलसंपदा मंत्री विखे पाटील यांची बैठक!",
+    "title": "No Confidence Motion : अविश्वास ठरावाच्या हालचालींना वेग; २३ ला होणार विशेष सभा, पाच संचालकांच्या पत्रामुळे समीकरणे बदलणार!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/efforts-for-jamkhed-taluka-water-supply-ram-shinde-vikhe-patil-meeting-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/cooperative-society-or-apmc-no-confidence-motion-special-meeting-news-aak11",
     "isNew": true
   },
   {
-    "id": "news-0687a35345",
+    "id": "news-41e82b4018",
     "category": "news",
-    "title": "Nagpur Winter Session 2026 : हिवाळी अधिवेशनामुळे उपराजधानीत अर्थचक्राला गती; १,००० कोटींची उलाढाल होण्याची शक्यता!",
+    "title": "Sindhudurg Sugarcane : ऊस हंगामाची लगबग सुरू; सिंधुदुर्ग जिल्ह्यात तोडणी आणि वाहतुकीला गती!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/nagpur-winter-session-expected-to-generate-1000-crore-turnover-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/sugarcane-harvesting-begins-in-sindhudurg-district-big-relief-for-konkan-growers-aak11",
     "isNew": true
   },
   {
-    "id": "news-fdc69b3429",
+    "id": "news-b669bc5206",
     "category": "news",
-    "title": "Floriculture : शेतकऱ्यांचे उत्पन्न वाढवण्यासाठी 'फुलशेती' ठरेल गेमचेंजर; पुष्प वाणांवर अधिक संशोधनाची गरज - डॉ. रेड्डी",
+    "title": "Khandesh Crop Loan Crisis : खानदेशात पीककर्ज वितरण रखडले; बँकांच्या उदासीनतेमुळे रब्बी हंगामात शेतकरी आर्थिक संकटात!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/need-for-in-depth-research-on-flower-varieties-to-boost-floriculture-dr-reddy-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/delayed-crop-loan-disbursement-affects-rabi-cultivation-in-khandesh-region-aak11",
     "isNew": true
   },
   {
-    "id": "news-5a25e83877",
+    "id": "news-b9de2341ba",
     "category": "news",
-    "title": "Crop Compensation : सांगलीतील चार लाख शेतकरी पीक नुकसानभरपाईच्या प्रतीक्षेत; शासनाची मदत कधी मिळणार?",
+    "title": "Chilli Farming Fraud : शेतकऱ्याच्या मेहनतीवर पाणी! मिरचीची बनावट व बदललेली रोपे दिल्याने पीक वाया",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/4-lakh-farmers-in-sangli-still-awaiting-crop-loss-compensation-from-government-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/farmer-alleges-wrong-variety-of-chilli-saplings-supplied-crop-ruined-demands-action-against-seller-aak11",
+    "isNew": true
+  },
+  {
+    "id": "news-f9a7dc74e2",
+    "category": "news",
+    "title": "Drought In Maharashtra : दुष्काळाने परभणीतील गावांचं अर्थकारण कोलमडलं! रोजगारही ठप्प",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-drought-parbhani-rural-economy-employment-crisis",
+    "isNew": true
+  },
+  {
+    "id": "news-287066cf71",
+    "category": "news",
+    "title": "Mosambi Farming Crisis : दुष्काळाचा मोसंबी बागांना मोठा फटका; ९०% बागा उद्ध्वस्त!",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/mosambi-farming-crisis-marathwada-drought-jalna",
+    "isNew": true
+  },
+  {
+    "id": "news-b0ce786fae",
+    "category": "news",
+    "title": "Dharashiv Drought : तलाव कोरडे, जनावरं तहानलेली! निळदुर्गमध्ये दुष्काळाचं भीषण संकट",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/dharashiv-drought-niladurg-farmers-water-crisis-crop-loss",
+    "isNew": true
+  },
+  {
+    "id": "news-ac06e65117",
+    "category": "news",
+    "title": "Animal Diseases: जनावरांना अपचन, पोटफुगी आणि निर्जलीकरण होऊ नये म्हणून काय करावे?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/animal-health-prevent-indigestion-bloating-dehydration",
     "isNew": true
   },
   {
@@ -141,7 +173,7 @@
     "title": "Raju Shetti : ५०० टनांपेक्षा जास्त ऊस पुरवठा करणाऱ्यांची यादी का मागितली? राजू शेट्टींनी सांगितला उद्देश!",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/raju-shetti-500-tonnes-sugarcane-farmer-list-purpose",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-08703d6c7d",
@@ -149,7 +181,7 @@
     "title": "Farmer Issue : राज्यात शेतकऱ्यांच्या आत्महत्या रोखण्यासाठी सरकारचं धोरण काय?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-farmer-suicide-prevention-government-policy",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-c8bf225c7b",
@@ -157,38 +189,6 @@
     "title": "Cotton Wheat Rate: कापसाचे दर वाढले; गव्हाला सुधारित भाव, वांगी तेजीत तर पालक नरमला",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/cotton-wheat-rate-maharashtra-market-prices-brinjal-spinach",
-    "isNew": true
-  },
-  {
-    "id": "news-13935d5d30",
-    "category": "news",
-    "title": "Weather Update : राज्यात उकाड्यात वाढ; थंडी गायब",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-minimum-maximum-temperature-rise",
-    "isNew": true
-  },
-  {
-    "id": "news-55e2b5d6fa",
-    "category": "news",
-    "title": "Jowar Crop Care: कमी पाण्यामुळं ज्वारी पिक वाळतंय? कसे वाचवावे पीक?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/jowar-crop-care-water-stress-management",
-    "isNew": true
-  },
-  {
-    "id": "news-8d5ba9b6a2",
-    "category": "news",
-    "title": "Raju Shetti : कारखान्यांच्या अडचणींच्या नावाखाली काटामारी कशी चालेल? राजू शेट्टींचा सवाल!",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/raju-shetti-sugarcane-katamari-sugar-mill-weight-fraud",
-    "isNew": false
-  },
-  {
-    "id": "news-564525fe54",
-    "category": "news",
-    "title": "Vidhansabha Live : कृषिमंत्र्यांनी बोगस बियाणे आणि निकृष्ट खत कंपन्यांवर कारवाईचं करण्याचं दिलं आश्वासन",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-assembly-agriculture-minister-action-fake-seeds-substandard-fertilizers",
     "isNew": false
   }
 ]
