@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-885c5ec3e6",
+    "id": "news-705c7b0504",
     "category": "news",
-    "title": "Paddy Farmers Bonus: धान उत्पादक शेतकऱ्यांना बोनस देण्याची घोषणा, पण मार्चपर्यंत प्रतीक्षा करावी लागणार",
+    "title": "Ravikant Tupkar Farmer Protest: शेतकरी प्रश्नी नागपुरात हल्लाबोल आंदोलन, तुपकरांसह आंदोलक ताब्यात, पोलिसांची धक्काबुक्की?",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/paddy-farmers-bonus-maharashtra-cm-devendra-fadnavis-announcement-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/ravikant-tupkar-farmer-protest-nagpur-hallabol-ddb79",
     "isNew": true
   },
   {
-    "id": "news-32315a5b02",
+    "id": "news-c2deb96dfb",
     "category": "news",
-    "title": "Mukhyamantri Panchayat Abhiyan : अहिल्यानगरचा डंका: जिल्ह्यातील तब्बल ६७ ग्रामपंचायतींना 'मुख्यमंत्री पंचायत अभियान पुरस्कार' जाहीर!",
+    "title": "Water Conservation : परभणी जिल्ह्यात २५ हजार 'जलतारा' शोषखड्डे निर्मितीला प्रारंभ; भूजल पातळी वाढवण्यासाठी प्रशासनाचे मोठे पाऊल!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/67-gram-panchayats-in-ahilyanagar-win-prestigious-mukhyamantri-panchayat-abhiyan-award-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/water-conservation-initiative-for-farmers-in-parbhani-aak11",
     "isNew": true
   },
   {
-    "id": "news-97634ae18d",
+    "id": "news-93eb0c7fc3",
     "category": "news",
-    "title": "Purna Dam Water Management : पूर्णा धरणात मुबलक साठा, तरीही भूजलाचा उपसा का? शेतकऱ्यांमध्ये संभ्रम",
+    "title": "Bhandardara Centenary Programme: भंडारदरा शताब्दी कार्यक्रमाच्या २५ कोटींच्या निविदेला विरोध; रद्द करण्याची मागणी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/heavy-groundwater-extraction-continues-despite-ample-water-storage-in-purna-dam-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/bhandardara-centenary-25-crore-tender-cancellation-demand-rat16",
     "isNew": true
   },
   {
-    "id": "news-496b27ff18",
+    "id": "news-d74732b8bd",
     "category": "news",
-    "title": "Smart Farming Maharashtra : आता मोबाईलवरच होणार पिकांवरील कीड-रोगांची अचूक ओळख; 'AI-ML' प्रकल्पांतर्गत विशेष प्रशिक्षण!",
+    "title": "Agrowon Podcast: सोयाबीनच्या दरात चढ-उतार, मका आवकेत बदल, आल्याचे दर स्थिर, डाळिंबाच्या दरात चढ-उतार तर मेथीच्या भावात सुधारणा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/mobile-phones-to-detect-crop-pests-and-diseases-special-training-held-under-ai-ml-agriculture-project-aak11",
+    "link": "https://agrowon.esakal.com/market-intelligence/market-bulletin/soybean-maize-ginger-pomegranate-fenugreek-market-rates-maharashtra-rat16",
     "isNew": true
   },
   {
-    "id": "news-6df841ca72",
+    "id": "news-dcec11b575",
     "category": "news",
-    "title": "Arecanut Crop Crisis : रोगाच्या प्रादुर्भावामुळे सुपारी बागायतदार चिंतेत; उत्पादनात मोठी घट होण्याची भीती!",
+    "title": "Maharashtra Rabi Sowing Update: राज्यात रब्बीची पेरणी केवळ ४५ टक्क्यांवर; जमिनीतील ओलावा घटल्याने हंगाम संकटात",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/arecanut-farmers-worried-over-sudden-disease-outbreak-fear-major-drop-in-yield-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/maharashtra-rabi-sowing-45-percent-low-soil-moisture-2026-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-962b3df3ef",
+    "category": "news",
+    "title": "Soybean Maize Rate: सोयाबीनच्या दरात चढ-उतार, मका आवकेत बदल, आल्याचे दर स्थिर",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/soybean-maize-rate-maharashtra-market-prices-today",
+    "isNew": true
+  },
+  {
+    "id": "news-d004ec8daa",
+    "category": "news",
+    "title": "Weather Update : पूर्व विदर्भ आणि उत्तर मध्य महाराष्ट्रात किमान तापमान घट",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-east-vidarbha-north-maharashtra",
+    "isNew": true
+  },
+  {
+    "id": "news-47293558ee",
+    "category": "news",
+    "title": "Fodder Cultivation: चारा उत्पादनात आणि चारा खाऊ घालताना कोणत्या चुका करु नये?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/fodder-cultivation-and-feeding-mistakes",
+    "isNew": true
+  },
+  {
+    "id": "news-59e1441af2",
+    "category": "news",
+    "title": "MSEDCL Compensation: वीज तारांमुळे ऊस जळाल्यास महिनाभरात भरपाई; मृतांच्या कुटुंबीयांना ८ लाख रुपये",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/msedcl-crop-damage-compensation-maharashtra",
     "isNew": true
   },
   {
@@ -141,7 +173,7 @@
     "title": "India US Trade Deal : भारताने अमेरिेकेच्या कोणकोणत्या शेतीमालासाठी बाजारपेठ खुली केली ?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/india-us-trade-deal-american-agricultural-products-market-access",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-ffcda701c9",
@@ -149,7 +181,7 @@
     "title": "Drought Relief : मुख्यमंत्र्यांनी विधानसभेत दुष्काळग्रस्तांसाठी कोणत्या चार घोषणा केल्या?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-four-announcements-farmers",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-b12beebc4f",
@@ -157,38 +189,6 @@
     "title": "Cotton Onion Rate: कापूस-कांदा दरात चढ-उतार; हळदीच्या भावात सुधारणा, कोथिंबिर आवकेत बदल, मोसंबीचे दर समाधानकारक",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/cotton-onion-turmeric-coriander-mosambi-market-rates",
-    "isNew": true
-  },
-  {
-    "id": "news-4b190b412a",
-    "category": "news",
-    "title": "Weather Update : पूर्व विदर्भ आणि उत्तर मध्य महाराष्ट्र गारठला",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-north-central-temperature-drop",
-    "isNew": true
-  },
-  {
-    "id": "news-1159813f35",
-    "category": "news",
-    "title": "Farmer Electricity Bill Waiver : शेतकऱ्यांची ६९ हजार ४५० कोटींची वीजबिल थकबाकी माफ",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-farmers-electricity-bill-waiver-69450-crore",
-    "isNew": true
-  },
-  {
-    "id": "news-5ad809bdb4",
-    "category": "news",
-    "title": "Solar Pump Scheme: सोलर पंप कंपन्यांच्या मनमानीवर मुख्यमंत्री देवेंद्र फडणवीस काय म्हणाले?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-solar-pump-scheme-farmer-electricity-connection",
-    "isNew": true
-  },
-  {
-    "id": "news-307a6a9430",
-    "category": "news",
-    "title": "Sugarcane Farming:थंडीचा उसाच्या वाढीवर परिणाम, काय घ्यावी काळजी?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/sugarcane-farming-winter-crop-management-cold-weather-impact",
-    "isNew": true
+    "isNew": false
   }
 ]
