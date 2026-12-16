@@ -96,43 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-705c7b0504",
+    "id": "news-38d671640e",
     "category": "news",
-    "title": "Ravikant Tupkar Farmer Protest: शेतकरी प्रश्नी नागपुरात हल्लाबोल आंदोलन, तुपकरांसह आंदोलक ताब्यात, पोलिसांची धक्काबुक्की?",
+    "title": "Aaple Sarkar Seva Kendra: शासकीय सेवा आता गावागावांत; सेवा सोसायट्यांना 'आपले सरकार सेवा केंद्रा'चा दर्जा, शासन निर्णय जारी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/ravikant-tupkar-farmer-protest-nagpur-hallabol-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/aaple-sarkar-seva-kendra-pacs-maharashtra-government-approval-ddb79",
     "isNew": true
   },
   {
-    "id": "news-c2deb96dfb",
+    "id": "news-4a693e50c0",
     "category": "news",
-    "title": "Water Conservation : परभणी जिल्ह्यात २५ हजार 'जलतारा' शोषखड्डे निर्मितीला प्रारंभ; भूजल पातळी वाढवण्यासाठी प्रशासनाचे मोठे पाऊल!",
+    "title": "Watermelon Prices : खानदेशात कलिंगडाची आवक घटली; दरात मोठी वाढ होण्याची शक्यता",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/water-conservation-initiative-for-farmers-in-parbhani-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/khandesh-faces-watermelon-shortage-amidst-decline-in-market-arrivals-aak11",
     "isNew": true
   },
   {
-    "id": "news-93eb0c7fc3",
+    "id": "news-91c56dfd2e",
     "category": "news",
-    "title": "Bhandardara Centenary Programme: भंडारदरा शताब्दी कार्यक्रमाच्या २५ कोटींच्या निविदेला विरोध; रद्द करण्याची मागणी",
+    "title": "Veterinary Clinic : पाच महिन्यांपासून ‘श्रेणी १’चा दवाखाना डॉक्टरविना; जनावरांच्या उपचाराअभावी पशुपालक शेतकरी हैराण!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/bhandardara-centenary-25-crore-tender-cancellation-demand-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/grade-1-veterinary-dispensary-without-a-doctor-for-five-months-livestock-farmers-face-severe-hardship-aak11",
     "isNew": true
   },
   {
-    "id": "news-d74732b8bd",
+    "id": "news-9e634f5f41",
     "category": "news",
-    "title": "Agrowon Podcast: सोयाबीनच्या दरात चढ-उतार, मका आवकेत बदल, आल्याचे दर स्थिर, डाळिंबाच्या दरात चढ-उतार तर मेथीच्या भावात सुधारणा",
+    "title": "Farmers Protest : कणे गावातील शेतकऱ्यांचा ठिय्या आंदोलन",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/market-intelligence/market-bulletin/soybean-maize-ginger-pomegranate-fenugreek-market-rates-maharashtra-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/farmers-in-kane-village-stage-sit-in-protest-against-gail-pipeline-project-in-raigad-aak11",
     "isNew": true
   },
   {
-    "id": "news-dcec11b575",
+    "id": "news-4bd273c0b0",
     "category": "news",
-    "title": "Maharashtra Rabi Sowing Update: राज्यात रब्बीची पेरणी केवळ ४५ टक्क्यांवर; जमिनीतील ओलावा घटल्याने हंगाम संकटात",
+    "title": "Water Cup Competition : दुष्काळावर मात करण्यासाठी ग्रामस्थ सरसावले; वॉटर कप स्पर्धेसाठी नेतृत्व बैठकीत ठोस नियोजन",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/maharashtra-rabi-sowing-45-percent-low-soil-moisture-2026-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/rural-leaders-pledge-community-driven-watershed-development-to-beat-drought-aak11",
+    "isNew": true
+  },
+  {
+    "id": "news-788992157f",
+    "category": "news",
+    "title": "Solar Pump Scheme : विधानसभेत सोलर पंपावरून सत्ताधारी आमदारांचे आरोप काय?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/solar-pump-scheme-maharashtra-assembly-questions",
     "isNew": true
   },
   {
@@ -141,7 +149,7 @@
     "title": "Soybean Maize Rate: सोयाबीनच्या दरात चढ-उतार, मका आवकेत बदल, आल्याचे दर स्थिर",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/soybean-maize-rate-maharashtra-market-prices-today",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-d004ec8daa",
@@ -149,7 +157,7 @@
     "title": "Weather Update : पूर्व विदर्भ आणि उत्तर मध्य महाराष्ट्रात किमान तापमान घट",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-east-vidarbha-north-maharashtra",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-47293558ee",
@@ -157,7 +165,7 @@
     "title": "Fodder Cultivation: चारा उत्पादनात आणि चारा खाऊ घालताना कोणत्या चुका करु नये?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/fodder-cultivation-and-feeding-mistakes",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-59e1441af2",
@@ -165,7 +173,7 @@
     "title": "MSEDCL Compensation: वीज तारांमुळे ऊस जळाल्यास महिनाभरात भरपाई; मृतांच्या कुटुंबीयांना ८ लाख रुपये",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/msedcl-crop-damage-compensation-maharashtra",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-751f2e01e9",
@@ -181,14 +189,6 @@
     "title": "Drought Relief : मुख्यमंत्र्यांनी विधानसभेत दुष्काळग्रस्तांसाठी कोणत्या चार घोषणा केल्या?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-four-announcements-farmers",
-    "isNew": false
-  },
-  {
-    "id": "news-b12beebc4f",
-    "category": "news",
-    "title": "Cotton Onion Rate: कापूस-कांदा दरात चढ-उतार; हळदीच्या भावात सुधारणा, कोथिंबिर आवकेत बदल, मोसंबीचे दर समाधानकारक",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/cotton-onion-turmeric-coriander-mosambi-market-rates",
     "isNew": false
   }
 ]
