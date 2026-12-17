@@ -96,43 +96,91 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-0eb15331da",
+    "id": "news-b7636871fe",
     "category": "news",
-    "title": "Banana Papaya Tissue Culture: महाराष्ट्रासह १२ राज्यांत केळी, पपईची टिश्यू कल्चर युनिट्स; गुणवत्तापूर्ण बियाण्यांसाठी केंद्राचे पाऊल",
+    "title": "Drought Relief: दुष्काळाची दरमहा २ हजारांची मदत कोणत्या शेतकऱ्यांना मिळणार? बावनकुळेंचा महत्त्वाचा खुलासा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/banana-papaya-tissue-culture-units-12-states-maharashtra-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/drought-relief-maharashtra-rs-2000-farmers-monthly-assistance-bawankule-ddb79",
     "isNew": true
   },
   {
-    "id": "news-9471f9c80a",
+    "id": "news-882842f4d8",
     "category": "news",
-    "title": "Lemon Farming Success Story: कमी पाणी, कमी खर्चात लिंबू बागेतून साधली समृद्धी",
+    "title": "Parbhani Safflower Sowing: करडईची १ हजार १७८ हेक्टरवर पेरणी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/low-water-low-cost-lemon-farming-solapur-anand-patil-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/parbhani-safflower-sowing-reaches-1178-hectares-82-percent-of-average-area-rabi-2026-27",
     "isNew": true
   },
   {
-    "id": "news-080209b20a",
+    "id": "news-c52e7e696a",
     "category": "news",
-    "title": "Flower Farmer Success Story: सोनचाफ्याने दिली सर्वदूर ओळख",
+    "title": "Vadhavan Port Protest: वाढवण बंदरविरोधात आरपारचा लढा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/sonchafa-farming-uday-velankar-sindhudurg-success-story-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/vadhavan-port-protest-145-day-sit-demanding-project-cancellation-dahanu",
     "isNew": true
   },
   {
-    "id": "news-a7edccf4ef",
+    "id": "news-d21fa67918",
     "category": "news",
-    "title": "Maharashtra Drought Management: दुष्काळाचे कायमस्वरूपी व्यवस्थापन",
+    "title": "Raigad Water Shortage: रायगडमध्ये पाणीटंचाईची आर्थिक झळ, टँकर, बाटलीबंद पाण्याच्या दरात वाढ",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/sampadkiya/maharashtra-permanent-drought-management-authority-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/raigad-water-shortage-alibag-water-jar-refill-prices-increase-by-10-rupees",
     "isNew": true
   },
   {
-    "id": "news-8fd017565e",
+    "id": "news-740cb1c267",
     "category": "news",
-    "title": "India US Trade Deal: सावध, ऐका पुढल्या हाका",
+    "title": "India US Trade Deal: अमेरिका व्यापार करारामुळे भारतीय शेतकरी उद्ध्वस्त होईल, संयुक्त किसान मोर्चाची मोठ्या आंदोलनाची तयारी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/sampadkiya/india-us-trade-deal-next-two-months-crucial-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/india-us-trade-deal-skm-farmers-protest-ddb79",
+    "isNew": true
+  },
+  {
+    "id": "news-5ab89e9a32",
+    "category": "news",
+    "title": "Cotton Rate: कापसाला देशातील आणि आंतरराष्ट्रीय बाजारात काय भाव मिळतोय?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/cotton-rate-today-india-international-market-price",
+    "isNew": true
+  },
+  {
+    "id": "news-a5548be7fb",
+    "category": "news",
+    "title": "Tur, Wheat Rate: तुरीचे दर टिकून, गहू बाजारात चढ-उतार, बटाट्याच्या आवकेत बदल, मोसंबीच्या दरात वाढ तर कारल्याच्या दरात चढ-उतार",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/tur-wheat-potato-mosambi-bitter-gourd-market-rates",
+    "isNew": true
+  },
+  {
+    "id": "news-013e8d1b4a",
+    "category": "news",
+    "title": "Maharashtra Weather : राज्यातील बहुतांशी भागात थंडीत चढ उतार कायम",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-temperature-fluctuations-winter-update",
+    "isNew": true
+  },
+  {
+    "id": "news-bd17e96084",
+    "category": "news",
+    "title": "Drought Relief: दुष्काळाचे २ हजार रुपये कोणत्या शेतकऱ्यांना मिळणार?  बावनकुळेंनी काय सांगितलं?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/drought-relief-2000-farmer-eligibility-bawankule",
+    "isNew": true
+  },
+  {
+    "id": "news-c74770053f",
+    "category": "news",
+    "title": "Drought Relief: दुष्काळाचे २ हजार रुपये आणि नमो योजनेचा हप्ता स्वतंत्र मिळणार? दत्तात्रय भरणेंनी काय सांगितलं?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/drought-relief-2000-namo-shetkari-yojana-installment",
+    "isNew": true
+  },
+  {
+    "id": "news-319cb17d38",
+    "category": "news",
+    "title": "Jowar Pest Control: ज्वारीचे पीक खोडकिडीपासून वाचवण्यासाठी कोणते उपाय करावे?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/jowar-stem-borer-pest-control-measures",
     "isNew": true
   },
   {
@@ -141,54 +189,6 @@
     "title": "Solar Pump Scheme : विधानसभेत सोलर पंपावरून सत्ताधारी आमदारांचे आरोप काय?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/solar-pump-scheme-maharashtra-assembly-questions",
-    "isNew": false
-  },
-  {
-    "id": "news-962b3df3ef",
-    "category": "news",
-    "title": "Soybean Maize Rate: सोयाबीनच्या दरात चढ-उतार, मका आवकेत बदल, आल्याचे दर स्थिर",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-maize-rate-maharashtra-market-prices-today",
-    "isNew": false
-  },
-  {
-    "id": "news-d004ec8daa",
-    "category": "news",
-    "title": "Weather Update : पूर्व विदर्भ आणि उत्तर मध्य महाराष्ट्रात किमान तापमान घट",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-east-vidarbha-north-maharashtra",
-    "isNew": false
-  },
-  {
-    "id": "news-47293558ee",
-    "category": "news",
-    "title": "Fodder Cultivation: चारा उत्पादनात आणि चारा खाऊ घालताना कोणत्या चुका करु नये?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/fodder-cultivation-and-feeding-mistakes",
-    "isNew": false
-  },
-  {
-    "id": "news-59e1441af2",
-    "category": "news",
-    "title": "MSEDCL Compensation: वीज तारांमुळे ऊस जळाल्यास महिनाभरात भरपाई; मृतांच्या कुटुंबीयांना ८ लाख रुपये",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/msedcl-crop-damage-compensation-maharashtra",
-    "isNew": false
-  },
-  {
-    "id": "news-751f2e01e9",
-    "category": "news",
-    "title": "India US Trade Deal : भारताने अमेरिेकेच्या कोणकोणत्या शेतीमालासाठी बाजारपेठ खुली केली ?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/india-us-trade-deal-american-agricultural-products-market-access",
-    "isNew": false
-  },
-  {
-    "id": "news-ffcda701c9",
-    "category": "news",
-    "title": "Drought Relief : मुख्यमंत्र्यांनी विधानसभेत दुष्काळग्रस्तांसाठी कोणत्या चार घोषणा केल्या?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-four-announcements-farmers",
     "isNew": false
   }
 ]
