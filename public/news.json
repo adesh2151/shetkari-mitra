@@ -96,43 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-c16b5c3e40",
+    "id": "news-96fc5c4afc",
     "category": "news",
-    "title": "Wainganga Nalganga River Project: वैनगंगा-नळगंगा नदीजोड प्रकल्पामुळे विदर्भातील १० लाख एकर जमीन सिंचनाखाली येईल- मुख्यमंत्री फडणवीस",
+    "title": "Young Farmer Success Story: पिकांच्या विविधीकरणाला दिली अभ्यासूवृत्तीची जोड",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/wainganga-nalganga-river-linking-project-vidarbha-irrigation-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/crop-diversification-young-farmer-vishal-malunjkar-abhi47",
     "isNew": true
   },
   {
-    "id": "news-a04bb778e3",
+    "id": "news-f961998713",
     "category": "news",
-    "title": "Rabi Sowing: रब्बी पेरणी घटल्याने खबरदारीचे",
+    "title": "Nagpur Winter Session: संसदीय सभ्यतांच्या इमल्यांना हादरे",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/sbi-report-decline-rabi-sowing-precautionary-measures-abhi47",
+    "link": "https://agrowon.esakal.com/sampadkiya/nagpur-winter-session-parliamentary-traditions-decorum-abhi47",
     "isNew": true
   },
   {
-    "id": "news-98e7656fff",
+    "id": "news-546002ec94",
     "category": "news",
-    "title": "Mastitis Risk in Animals: दुष्काळ आणि थंडीत जनावरांना कासदाहाचा धोका, कासदाह कमी करण्यासाठी ५ सोपे उपाय",
+    "title": "Agriculture Water Resources: दुष्काळातील दिवास्वप्न",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/animal-care/animal-diseases/how-to-prevent-mastitis-cows-during-winter-ssp-25",
+    "link": "https://agrowon.esakal.com/sampadkiya/vidarbha-irrigation-capacity-backlog-data-claims-abhi47",
     "isNew": true
   },
   {
-    "id": "news-a35043d8a0",
+    "id": "news-828387ea98",
     "category": "news",
-    "title": "Sugarcane Price Protest: ऊसदराच्या प्रश्नावर आज तीन साखर कारखान्यांवर धडक मोर्चा; स्वाभिमानी शेतकरी संघटनेची घोषणा",
+    "title": "Urban Farming: शहरी शेतीचा प्रसार करण्याची गरज : डॉ. ए. के. सिंह",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/sugarcane-price-protest-three-sugar-factories-swabhimani-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/urban-farming-promotion-microgreens-terrace-farming-abhi47",
     "isNew": true
   },
   {
-    "id": "news-c74caac9c5",
+    "id": "news-615842c06e",
     "category": "news",
-    "title": "Jal Jeevan Mission Funds: जलजीवन मिशनच्या ६६ कामांसाठी ७.२० कोटींचा निधी मंजूर; ८० टक्के कामे पूर्ण योजनांना प्राधान्य",
+    "title": "Crop Insurance Applications: रब्बी पीकविम्यासाठी शेतकऱ्यांचा प्रतिसाद वाढला; ४२ हजारांवर अर्ज",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/jal-jeevan-mission-66-works-7-20-crore-fund-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/pune-rabi-crop-insurance-applications-increase-11-times-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-a6dedfde4a",
+    "category": "news",
+    "title": "Maize Rate: पोल्ट्री उद्योगानंतर इथेनाॅल निर्मिती उद्योगालाही हवाय स्वस्त मका",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maize-rate-poultry-ethanol-industry-cheap-maize-demand",
     "isNew": true
   },
   {
@@ -141,7 +149,7 @@
     "title": "Microfinance Bill 2026: सक्तीच्या कर्जवसुलीला लगाम; विधेयक मंजूर",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-microfinance-forced-loan-recovery-bill-2026",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-d70c0f42e3",
@@ -149,7 +157,7 @@
     "title": "Tomato Market:कापसाचे दर स्थिर, हरभरा भाव टिकून, कांदा दरात नरमाई, टोमॅटोच्या दरात चढ-उतार",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-market-update-cotton-chickpea-onion-tomato-papaya-rates",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-4fc65de9a2",
@@ -157,7 +165,7 @@
     "title": "December Weather : पंजाबमधील आदमपूर येथे १.५ अंश सेल्सिअसची नोंद",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/december-weather-adampur-records-1-5-degree-temperature",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-e2a813d5bf",
@@ -165,7 +173,7 @@
     "title": "Snake Bite Death: सर्पदंशाने मृत्यू झाल्यास शेतकरी कुटुंबाला मदत मिळणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/snake-bite-death-farmer-compensation-maharashtra",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-a66a2b1a93",
@@ -173,7 +181,7 @@
     "title": "Drought Relief: 21% शेतकरी मदतीच्या प्रतीक्षेत",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-farmer-id-ekyc-pending-payment",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-9f84e6ed8c",
@@ -181,14 +189,6 @@
     "title": "Bogus Seeds: बोगस बियाण्यांमुळे शेतकरी उपोषणावर; कृषिमंत्र्यांच्या राजीनाम्याची मागणी",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/bogus-seeds-issue-harish-pimple-demands-agriculture-minister-resignation",
-    "isNew": true
-  },
-  {
-    "id": "news-96dd47e0cd",
-    "category": "news",
-    "title": "Silicon in Crop: रब्बी पिकांमध्ये सिलिकॉनचा वापर कसा करावा?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/silicon-application-in-rabi-crops-benefits-and-methods",
-    "isNew": true
+    "isNew": false
   }
 ]
