@@ -96,43 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-27675c30a6",
+    "id": "news-edeb742e0c",
     "category": "news",
-    "title": "Agrowon Podcast: सोयाबीन दर टिकून, मका बाजारात चढ-उतार, वांगी आवकेत काहिशी वाढ, मेथीच्या भावात बदल तर केळी दरात चढ-उतार",
+    "title": "Aaple Sarkar Seva Kendra : आता गावातील विकास सोसायटीतच मिळणार ३०० हून अधिक शासकीय व डिजिटल सेवा!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/market-intelligence/market-bulletin/maharashtra-soybean-maize-brinjal-fenugreek-banana-market-rates-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/primary-agricultural-credit-societies-to-get-aaple-sarkar-seva-kendra-status-in-maharashtra-aak11",
     "isNew": true
   },
   {
-    "id": "news-6de59da8bc",
+    "id": "news-d091988bbf",
     "category": "news",
-    "title": "Yavatmal Fodder Shortage: यवतमाळ जिल्ह्यात चारा टंचाई; आठ लाख ६० हजार पशुधन संकटात",
+    "title": "Fishermen Protest : पारंपरिक मासेमारी धोक्यात! मनोरी-गोराई समुद्रातील सर्वेक्षण तातडीने बंद करण्याची मच्छीमारांची आक्रमक मागणी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/yavatmal-fodder-shortage-crop-loss-livestock-crisis-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/manori-fishermen-stage-boat-protest-against-bmc-desalination-plant-aak11",
     "isNew": true
   },
   {
-    "id": "news-9262a62d89",
+    "id": "news-7279e0df47",
     "category": "news",
-    "title": "Parbhani Kharif Paisewari: परभणी जिल्ह्याची खरिपाची पिकांची अंतिम पैसेवारी ३४.३१",
+    "title": "Aaple Sarkar Services: गावागावांत मिळणार ‘आपले सरकार’ सेवा; ७१८ सीएससी संस्थांना संधी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/parbhani-kharif-final-paisewari-34-31-833-villages-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/aaple-sarkar-services-villages-718-csc-centres-rat16",
     "isNew": true
   },
   {
-    "id": "news-bbf725be44",
+    "id": "news-9f20ed71f0",
     "category": "news",
-    "title": "River Cleaning Project: सहा नद्यांमधून ५० लाख घनमीटर गाळ काढणार; २५८ किलोमीटर नदीपात्र होणार स्वच्छ!",
+    "title": "Horticulture Research : संशोधनाचा फायदा थेट शेतकऱ्यांपर्यंत पोहोचवा; प्रभारी कुलगुरू डॉ. मनोहर चासकर यांचे कृषी शास्त्रज्ञांना आवाहन!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/six-rivers-50-lakh-cubic-metre-silt-removal-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/fruit-research-station-himayatbagh-chhatrapati-sambhajinagar-news-aak11",
     "isNew": true
   },
   {
-    "id": "news-48fc8607a9",
+    "id": "news-fe5a0bf5ef",
     "category": "news",
-    "title": "Maharashtra Cold Weather: पूर्व विदर्भ आणि उत्तर मध्य महाराष्ट्र गारठला",
+    "title": "Farm Equipment Subsidy: कृषी साहित्य खरेदीसाठी शेतकऱ्यांना ९० टक्के अनुदान",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/weather-news/east-vidarbha-north-maharashtra-cold-weather-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/akola-farmers-90-percent-agriculture-subsidy-2026-27-rat16",
+    "isNew": true
+  },
+  {
+    "id": "news-fb958cb330",
+    "category": "news",
+    "title": "Maize Rate: इथेनॉल उद्योगाची 20 लाख टन मका आयातीची मागणी",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/ethanol-industry-maize-import-demand-maize-rate",
     "isNew": true
   },
   {
@@ -141,7 +149,7 @@
     "title": "Drought Madat : राज्य सरकार २ हजार रुपयांची मदतीसाठी अटी-निकष लावणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-2000-farmer-aid-eligibility-criteria",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-d74ebda3bd",
@@ -149,7 +157,7 @@
     "title": "Banana Market Price:सोयाबीन दर टिकून, मका-केळी बाजारात चढ-उतार, वांगी आवकेत काहिशी वाढ",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/soybean-rate-maize-banana-brinjal-fenugreek-market-update",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-4b190b412a",
@@ -157,7 +165,7 @@
     "title": "Weather Update : पूर्व विदर्भ आणि उत्तर मध्य महाराष्ट्र गारठला",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-lowest-minimum-temperature-update",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-6e7aa670d7",
@@ -165,7 +173,7 @@
     "title": "Mastitis in Animal: थंडी आणि पाणीटंचाईत कासदाहाचा धोका, सुप्त कासदाह कसा ओळखाल?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/mastitis-in-animals-subclinical-mastitis-prevention-tips",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-a6dedfde4a",
@@ -181,14 +189,6 @@
     "title": "Microfinance Bill 2026: सक्तीच्या कर्जवसुलीला लगाम; विधेयक मंजूर",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-microfinance-forced-loan-recovery-bill-2026",
-    "isNew": false
-  },
-  {
-    "id": "news-d70c0f42e3",
-    "category": "news",
-    "title": "Tomato Market:कापसाचे दर स्थिर, हरभरा भाव टिकून, कांदा दरात नरमाई, टोमॅटोच्या दरात चढ-उतार",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-market-update-cotton-chickpea-onion-tomato-papaya-rates",
     "isNew": false
   }
 ]
