@@ -96,43 +96,59 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-bfdd9b2121",
+    "id": "news-9933b83dac",
     "category": "news",
-    "title": "Ber Fruit Pest Management: बोरावरील फळमाशीची कार्पोमिया व्हेसुव्हियाना प्रजाती",
+    "title": "Lemon Farming : अकोल्यात लिंबू - उत्तम कृषी पद्धतीवर उद्या प्रशिक्षण; शेतकऱ्यांना मिळणार उत्पादनवाढीचे धडे!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/carpomyia-vesuviana-fruit-fly-ber-crop-infestation-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/modern-lemon-cultivation-and-pest-management-training-maharashtra-aak11",
     "isNew": true
   },
   {
-    "id": "news-49c9bbb719",
+    "id": "news-447350fc45",
     "category": "news",
-    "title": "Mozzarella Cheese: ‘मोझरेल्ला चीज’ ही इटलीची ओळख",
+    "title": "Nanded Groundwater Level Drops : नांदेडला भूजल पातळीत तब्बल ४.७० मीटरने घट!; लोहा, नांदेड व अर्धापूर तालुक्यांतील स्थिती चिंताजनक",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/italian-mozzarella-cheese-buffalo-milk-pdo-recognition-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/nanded-groundwater-level-drops-by-470-meters-situation-critical-in-loha-nanded-ardhapur-talukas-aak11",
     "isNew": true
   },
   {
-    "id": "news-bf76fb4fff",
+    "id": "news-97ffe6d58f",
     "category": "news",
-    "title": "Water Recycling: पाण्याच्या पुनर्वापरातून फुलणाऱ्या शेतीची दुनिया!",
+    "title": "Farmers Weight Fraud: शेतकऱ्यांची वजनात लूट; बाजार समिती अनभिज्ञ; सावली तालुक्यात व्यापारी-मापारी संगनमताचा आरोप",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/aquaponics-water-recycling-integrated-sustainable-farming-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/sawali-farmers-weight-fraud-traders-weighmen-nexus-rat16",
     "isNew": true
   },
   {
-    "id": "news-b2b4934db1",
+    "id": "news-e360abb6f8",
     "category": "news",
-    "title": "Weekly Weather: थंडीत चढ-उतार शक्य",
+    "title": "Farmers Students Support: शेतकरी कुटुंबांतील विद्यार्थ्यांना दिलासा; केवळ एक रुपयात कोचिंग क्लास",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/weather-news/maharashtra-cold-weather-forecast-rabi-crops-five-days-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/one-rupee-coaching-classes-for-farmers-children-rat16",
     "isNew": true
   },
   {
-    "id": "news-1aea9259fb",
+    "id": "news-0aa64dca6f",
     "category": "news",
-    "title": "Banana Market Update: उत्तरेकडील थंडीचा केळी बाजाराला फटका; मागणीत ७० ते ७५ टक्के घट",
+    "title": "Beed Drought: ५ हजारांची मदत अपुरी; दुष्काळामुळे बीडमधील शेतकऱ्यांचे जगणे कठीण",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/market-intelligence/cold-wave-impact-khandesh-banana-market-demand-decline-abhi47",
+    "link": "https://agrowon.esakal.com/video/beed-drought-farmers-5000-relief-crop-loss",
+    "isNew": true
+  },
+  {
+    "id": "news-245a5f1ea0",
+    "category": "news",
+    "title": "Khillar Khond Price: खिलार खोंडाची ९ लाख १ हजारांना खरेदी; वाजतगाजत बिदाई",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/khillar-khond-price-sangli-9-lakh-1-thousand",
+    "isNew": true
+  },
+  {
+    "id": "news-b4fb86ef2f",
+    "category": "news",
+    "title": "Cotton Picking Machine: ८ तासात ३ ते ४ क्विंटल कापूस वेचणारे ऑटोमॅटिक मशीन कसे काम करते?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/cotton-picking-machine-automatic-cotton-harvesting",
     "isNew": true
   },
   {
@@ -173,22 +189,6 @@
     "title": "Mastitis in Animal: थंडी आणि पाणीटंचाईत कासदाहाचा धोका, सुप्त कासदाह कसा ओळखाल?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/mastitis-in-animals-subclinical-mastitis-prevention-tips",
-    "isNew": false
-  },
-  {
-    "id": "news-a6dedfde4a",
-    "category": "news",
-    "title": "Maize Rate: पोल्ट्री उद्योगानंतर इथेनाॅल निर्मिती उद्योगालाही हवाय स्वस्त मका",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maize-rate-poultry-ethanol-industry-cheap-maize-demand",
-    "isNew": false
-  },
-  {
-    "id": "news-2f61dfdf22",
-    "category": "news",
-    "title": "Microfinance Bill 2026: सक्तीच्या कर्जवसुलीला लगाम; विधेयक मंजूर",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-microfinance-forced-loan-recovery-bill-2026",
     "isNew": false
   }
 ]
