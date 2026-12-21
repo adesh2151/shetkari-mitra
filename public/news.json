@@ -96,35 +96,43 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-9933b83dac",
+    "id": "news-5b676be124",
     "category": "news",
-    "title": "Lemon Farming : अकोल्यात लिंबू - उत्तम कृषी पद्धतीवर उद्या प्रशिक्षण; शेतकऱ्यांना मिळणार उत्पादनवाढीचे धडे!",
+    "title": "Maharashtra Drought Crisis: संभाव्य दुष्काळाच्या संकटात राजकारण बाजूला ठेवा; शेतकऱ्यांच्या पाठीशी उभे राहा : महसूलमंत्री  बावनकुळे",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/modern-lemon-cultivation-and-pest-management-training-maharashtra-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/maharashtra-drought-threat-bawankule-appeals-all-party-unity-farmers-abhi47",
     "isNew": true
   },
   {
-    "id": "news-447350fc45",
+    "id": "news-83b36c76d3",
     "category": "news",
-    "title": "Nanded Groundwater Level Drops : नांदेडला भूजल पातळीत तब्बल ४.७० मीटरने घट!; लोहा, नांदेड व अर्धापूर तालुक्यांतील स्थिती चिंताजनक",
+    "title": "Migratory Birds: उजनी जलाशयावर विदेशी पाहुण्यांची मांदियाळी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/nanded-groundwater-level-drops-by-470-meters-situation-critical-in-loha-nanded-ardhapur-talukas-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/ujani-reservoir-migratory-birds-six-year-record-abhi47",
     "isNew": true
   },
   {
-    "id": "news-97ffe6d58f",
+    "id": "news-8ece76a848",
     "category": "news",
-    "title": "Farmers Weight Fraud: शेतकऱ्यांची वजनात लूट; बाजार समिती अनभिज्ञ; सावली तालुक्यात व्यापारी-मापारी संगनमताचा आरोप",
+    "title": "Global Agricultural Water Crisis: जगातील १७ कोटी हेक्टर शेती जलसंकटाच्या छायेत; जगातील १७ कोटी हेक्टर शेती जलसंकटाच्या छायेत",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/sawali-farmers-weight-fraud-traders-weighmen-nexus-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/global-water-crisis-threatens-170-million-hectares-farmland-rat16",
     "isNew": true
   },
   {
-    "id": "news-e360abb6f8",
+    "id": "news-9acf674dde",
     "category": "news",
-    "title": "Farmers Students Support: शेतकरी कुटुंबांतील विद्यार्थ्यांना दिलासा; केवळ एक रुपयात कोचिंग क्लास",
+    "title": "Climate Change: हवामान बदल, नव्या तंत्रज्ञानामुळे अन्न सुरक्षिततेसमोर नवी आव्हाने : एफएओ",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/one-rupee-coaching-classes-for-farmers-children-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/climate-change-new-technology-food-security-challenges-fao-rat16",
+    "isNew": true
+  },
+  {
+    "id": "news-54d6be8d8f",
+    "category": "news",
+    "title": "Indian Politics: पिछेहाटीनंतर पाच महिन्यांतच डाव परतवला",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/agro-special/india-alliance-political-setback-parliament-winter-session-rat16",
     "isNew": true
   },
   {
@@ -133,7 +141,7 @@
     "title": "Beed Drought: ५ हजारांची मदत अपुरी; दुष्काळामुळे बीडमधील शेतकऱ्यांचे जगणे कठीण",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/beed-drought-farmers-5000-relief-crop-loss",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-245a5f1ea0",
@@ -141,7 +149,7 @@
     "title": "Khillar Khond Price: खिलार खोंडाची ९ लाख १ हजारांना खरेदी; वाजतगाजत बिदाई",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/khillar-khond-price-sangli-9-lakh-1-thousand",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-b4fb86ef2f",
@@ -149,7 +157,7 @@
     "title": "Cotton Picking Machine: ८ तासात ३ ते ४ क्विंटल कापूस वेचणारे ऑटोमॅटिक मशीन कसे काम करते?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/cotton-picking-machine-automatic-cotton-harvesting",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-fb958cb330",
@@ -181,14 +189,6 @@
     "title": "Weather Update : पूर्व विदर्भ आणि उत्तर मध्य महाराष्ट्र गारठला",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-lowest-minimum-temperature-update",
-    "isNew": false
-  },
-  {
-    "id": "news-6e7aa670d7",
-    "category": "news",
-    "title": "Mastitis in Animal: थंडी आणि पाणीटंचाईत कासदाहाचा धोका, सुप्त कासदाह कसा ओळखाल?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/mastitis-in-animals-subclinical-mastitis-prevention-tips",
     "isNew": false
   }
 ]
