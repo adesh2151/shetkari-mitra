@@ -96,43 +96,91 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-5b676be124",
+    "id": "news-d5efc965cf",
     "category": "news",
-    "title": "Maharashtra Drought Crisis: संभाव्य दुष्काळाच्या संकटात राजकारण बाजूला ठेवा; शेतकऱ्यांच्या पाठीशी उभे राहा : महसूलमंत्री  बावनकुळे",
+    "title": "Seed Production: बियाणे उत्पादक शेतकऱ्यांना मिळणार फरकाची रक्कम, ९ कोटी ११ लाख निधी वितरित",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/maharashtra-drought-threat-bawankule-appeals-all-party-unity-farmers-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/seed-production-farmers-price-difference-fund-maharashtra-ddb79",
     "isNew": true
   },
   {
-    "id": "news-83b36c76d3",
+    "id": "news-471bf2bc90",
     "category": "news",
-    "title": "Migratory Birds: उजनी जलाशयावर विदेशी पाहुण्यांची मांदियाळी",
+    "title": "Well Acquisition : पाणीटंचाईवर मात करण्यासाठी प्रशासनाचा मोठा निर्णय; जिल्ह्यात होणार ५५० विहिरींचे अधिग्रहण!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/ujani-reservoir-migratory-birds-six-year-record-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/combating-rural-water-crisis-authorities-move-to-acquire-550-wells-aak11",
     "isNew": true
   },
   {
-    "id": "news-8ece76a848",
+    "id": "news-4c780e2cb1",
     "category": "news",
-    "title": "Global Agricultural Water Crisis: जगातील १७ कोटी हेक्टर शेती जलसंकटाच्या छायेत; जगातील १७ कोटी हेक्टर शेती जलसंकटाच्या छायेत",
+    "title": "Ahilyanagar Pune Railway : अहिल्यानगर - पुणे रेल्वेमार्गाचा मार्ग मोकळा; प्रवाशांचे अनेक वर्षांचे स्वप्न पूर्ण होणार!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/global-water-crisis-threatens-170-million-hectares-farmland-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/ahilyanagarpune-direct-railway-line-gets-green-signal-boosting-regional-connectivity-aak11",
     "isNew": true
   },
   {
-    "id": "news-9acf674dde",
+    "id": "news-873199a232",
     "category": "news",
-    "title": "Climate Change: हवामान बदल, नव्या तंत्रज्ञानामुळे अन्न सुरक्षिततेसमोर नवी आव्हाने : एफएओ",
+    "title": "Onion Blight: कांद्यावर करपा रोगाचा प्रादुर्भाव? ओळखा लक्षणं, करा योग्य नियंत्रण",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/climate-change-new-technology-food-security-challenges-fao-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/how-to-identify-manage-different-types-onion-blight-ssp-25",
     "isNew": true
   },
   {
-    "id": "news-54d6be8d8f",
+    "id": "news-e45f912b79",
     "category": "news",
-    "title": "Indian Politics: पिछेहाटीनंतर पाच महिन्यांतच डाव परतवला",
+    "title": "Dal Mill Training: जळगाव जामोद ‘केव्हीके’मध्ये ‘डाळ मिल’वर कौशल्य प्रशिक्षण",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/india-alliance-political-setback-parliament-winter-session-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/dal-mill-skill-training-jalgaon-jamod-kvk-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-47fda749fe",
+    "category": "news",
+    "title": "Crop Insurance : मंडळाऐवजी प्रत्येक शेतातील नुकसान काढून देणार भरपाई",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/crop-insurance-individual-farm-damage-assessment-compensation",
+    "isNew": true
+  },
+  {
+    "id": "news-df9b167aa5",
+    "category": "news",
+    "title": "Drought Madat : अर्थमंत्री निर्मला सीतारामन यांनी महाराष्ट्रासाठी काय आश्वासन दिलं?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-nirmala-sitharaman-assurance",
+    "isNew": true
+  },
+  {
+    "id": "news-0e6b02d1e2",
+    "category": "news",
+    "title": "Wheat Prices:तुरीचे भाव तेजीत, हळदीच्या बाजारात सुधारणा, गव्हाच्या दरात वाढ, हिरव्या मिरचीच्या भावात चढ-उतार; तर पेरूच्या आवकेत बदल",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-market-update-tur-turmeric-wheat-green-chilli-guava-prices",
+    "isNew": true
+  },
+  {
+    "id": "news-71ce755685",
+    "category": "news",
+    "title": "Weather Update : किमान तापमानात कोणत्या भागात घट झाली?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-minimum-temperature-drop-2",
+    "isNew": true
+  },
+  {
+    "id": "news-99d57dcb59",
+    "category": "news",
+    "title": "Maharashtra Inflation | महागाई आणि दुष्काळावर सुप्रिया सुळेंचा केंद्र सरकारला  सवाल",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-inflation-drought-farmer-relief-package-sugar-prices",
+    "isNew": true
+  },
+  {
+    "id": "news-532cbde32f",
+    "category": "news",
+    "title": "Silage Making: मुरघास कल्चर कोणत्या चारा पिकासाठी गरजेचं?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/silage-making-silage-culture-for-fodder-crops",
     "isNew": true
   },
   {
@@ -141,54 +189,6 @@
     "title": "Beed Drought: ५ हजारांची मदत अपुरी; दुष्काळामुळे बीडमधील शेतकऱ्यांचे जगणे कठीण",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/beed-drought-farmers-5000-relief-crop-loss",
-    "isNew": false
-  },
-  {
-    "id": "news-245a5f1ea0",
-    "category": "news",
-    "title": "Khillar Khond Price: खिलार खोंडाची ९ लाख १ हजारांना खरेदी; वाजतगाजत बिदाई",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/khillar-khond-price-sangli-9-lakh-1-thousand",
-    "isNew": false
-  },
-  {
-    "id": "news-b4fb86ef2f",
-    "category": "news",
-    "title": "Cotton Picking Machine: ८ तासात ३ ते ४ क्विंटल कापूस वेचणारे ऑटोमॅटिक मशीन कसे काम करते?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/cotton-picking-machine-automatic-cotton-harvesting",
-    "isNew": false
-  },
-  {
-    "id": "news-fb958cb330",
-    "category": "news",
-    "title": "Maize Rate: इथेनॉल उद्योगाची 20 लाख टन मका आयातीची मागणी",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/ethanol-industry-maize-import-demand-maize-rate",
-    "isNew": false
-  },
-  {
-    "id": "news-18c3ea991f",
-    "category": "news",
-    "title": "Drought Madat : राज्य सरकार २ हजार रुपयांची मदतीसाठी अटी-निकष लावणार?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-2000-farmer-aid-eligibility-criteria",
-    "isNew": false
-  },
-  {
-    "id": "news-d74ebda3bd",
-    "category": "news",
-    "title": "Banana Market Price:सोयाबीन दर टिकून, मका-केळी बाजारात चढ-उतार, वांगी आवकेत काहिशी वाढ",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-rate-maize-banana-brinjal-fenugreek-market-update",
-    "isNew": false
-  },
-  {
-    "id": "news-4b190b412a",
-    "category": "news",
-    "title": "Weather Update : पूर्व विदर्भ आणि उत्तर मध्य महाराष्ट्र गारठला",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-lowest-minimum-temperature-update",
     "isNew": false
   }
 ]
