@@ -96,43 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-d5efc965cf",
+    "id": "news-522f000571",
     "category": "news",
-    "title": "Seed Production: बियाणे उत्पादक शेतकऱ्यांना मिळणार फरकाची रक्कम, ९ कोटी ११ लाख निधी वितरित",
+    "title": "Dairy Farming: संघर्ष, जिद्द अन् चिकाटीने उभारला कोट्यवधींचा दुग्धव्यवसाय",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/seed-production-farmers-price-difference-fund-maharashtra-ddb79",
+    "link": "https://agrowon.esakal.com/yashogatha/dairy-farming-success-story-struggle-determination-rat16",
     "isNew": true
   },
   {
-    "id": "news-471bf2bc90",
+    "id": "news-d321e94497",
     "category": "news",
-    "title": "Well Acquisition : पाणीटंचाईवर मात करण्यासाठी प्रशासनाचा मोठा निर्णय; जिल्ह्यात होणार ५५० विहिरींचे अधिग्रहण!",
+    "title": "Dairy Farming: दुग्ध व्यवसायाच्या जोरावर मिळवले आर्थिक स्थैर्य",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/combating-rural-water-crisis-authorities-move-to-acquire-550-wells-aak11",
+    "link": "https://agrowon.esakal.com/yashogatha/dairy-farming-financial-stability-success-rat16",
     "isNew": true
   },
   {
-    "id": "news-4c780e2cb1",
+    "id": "news-e0d708bebe",
     "category": "news",
-    "title": "Ahilyanagar Pune Railway : अहिल्यानगर - पुणे रेल्वेमार्गाचा मार्ग मोकळा; प्रवाशांचे अनेक वर्षांचे स्वप्न पूर्ण होणार!",
+    "title": "India Trade Agreement: करारांचे पीक जोमदार",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/ahilyanagarpune-direct-railway-line-gets-green-signal-boosting-regional-connectivity-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/india-us-europe-canada-trade-deals-impact-on-indian-agriculture-rat16",
     "isNew": true
   },
   {
-    "id": "news-873199a232",
+    "id": "news-41e47c003b",
     "category": "news",
-    "title": "Onion Blight: कांद्यावर करपा रोगाचा प्रादुर्भाव? ओळखा लक्षणं, करा योग्य नियंत्रण",
+    "title": "Konkan Hapus: संवेदनशील हापूस",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/how-to-identify-manage-different-types-onion-blight-ssp-25",
+    "link": "https://agrowon.esakal.com/sampadkiya/konkan-agriculture-research-direction-climate-change-rat16",
     "isNew": true
   },
   {
-    "id": "news-e45f912b79",
+    "id": "news-72ca7cf4cc",
     "category": "news",
-    "title": "Dal Mill Training: जळगाव जामोद ‘केव्हीके’मध्ये ‘डाळ मिल’वर कौशल्य प्रशिक्षण",
+    "title": "Advali Dam Protest: प्रस्तावित धरणाविरोधात अडवलीत सभा; भोर-राजगड तालुक्यातील नेत्यांसह चार ते पाच हजार ग्रामस्थांची उपस्थिती",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/dal-mill-skill-training-jalgaon-jamod-kvk-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/advali-villagers-protest-against-proposed-dam-bhor-rajgad-rat16",
+    "isNew": true
+  },
+  {
+    "id": "news-56537272c2",
+    "category": "news",
+    "title": "Hydroponic Fodder: हायड्रोपोनिक चाऱ्याचे घरच्या घरी उत्पादन घेण्याची संपूर्ण माहिती",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/hydroponic-fodder-production-at-home",
     "isNew": true
   },
   {
@@ -141,7 +149,7 @@
     "title": "Crop Insurance : मंडळाऐवजी प्रत्येक शेतातील नुकसान काढून देणार भरपाई",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/crop-insurance-individual-farm-damage-assessment-compensation",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-df9b167aa5",
@@ -149,7 +157,7 @@
     "title": "Drought Madat : अर्थमंत्री निर्मला सीतारामन यांनी महाराष्ट्रासाठी काय आश्वासन दिलं?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-nirmala-sitharaman-assurance",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-0e6b02d1e2",
@@ -157,7 +165,7 @@
     "title": "Wheat Prices:तुरीचे भाव तेजीत, हळदीच्या बाजारात सुधारणा, गव्हाच्या दरात वाढ, हिरव्या मिरचीच्या भावात चढ-उतार; तर पेरूच्या आवकेत बदल",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-market-update-tur-turmeric-wheat-green-chilli-guava-prices",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-71ce755685",
@@ -165,7 +173,7 @@
     "title": "Weather Update : किमान तापमानात कोणत्या भागात घट झाली?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-minimum-temperature-drop-2",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-99d57dcb59",
@@ -173,7 +181,7 @@
     "title": "Maharashtra Inflation | महागाई आणि दुष्काळावर सुप्रिया सुळेंचा केंद्र सरकारला  सवाल",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-inflation-drought-farmer-relief-package-sugar-prices",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-532cbde32f",
@@ -181,14 +189,6 @@
     "title": "Silage Making: मुरघास कल्चर कोणत्या चारा पिकासाठी गरजेचं?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/silage-making-silage-culture-for-fodder-crops",
-    "isNew": true
-  },
-  {
-    "id": "news-0aa64dca6f",
-    "category": "news",
-    "title": "Beed Drought: ५ हजारांची मदत अपुरी; दुष्काळामुळे बीडमधील शेतकऱ्यांचे जगणे कठीण",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/beed-drought-farmers-5000-relief-crop-loss",
     "isNew": false
   }
 ]
