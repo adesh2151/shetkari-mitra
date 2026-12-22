@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-522f000571",
+    "id": "news-ffc74e9da3",
     "category": "news",
-    "title": "Dairy Farming: संघर्ष, जिद्द अन् चिकाटीने उभारला कोट्यवधींचा दुग्धव्यवसाय",
+    "title": "Food Grain Production: धान्य उत्पादनात भारताने सर्व विक्रम मोडले, शिवराज सिंह चौहान यांचा लोकसभेत दावा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/dairy-farming-success-story-struggle-determination-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/food-grain-production-india-record-shivraj-singh-chouhan-ddb79",
     "isNew": true
   },
   {
-    "id": "news-d321e94497",
+    "id": "news-ffe9b2e894",
     "category": "news",
-    "title": "Dairy Farming: दुग्ध व्यवसायाच्या जोरावर मिळवले आर्थिक स्थैर्य",
+    "title": "Banana Crop Disease: केळी पिकाला करपा रोगाचा विळखा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/dairy-farming-financial-stability-success-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/yellow-sigatoka-disease-banana-crop-jalgaon-dhule-abhi47",
     "isNew": true
   },
   {
-    "id": "news-e0d708bebe",
+    "id": "news-ec5e719a00",
     "category": "news",
-    "title": "India Trade Agreement: करारांचे पीक जोमदार",
+    "title": "Fodder Production Campaign: दुष्काळात पशुधनाला चारा उपलब्ध करून देण्यासाठी गाळपेर क्षेत्रात मोहीम",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/india-us-europe-canada-trade-deals-impact-on-indian-agriculture-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/fodder-production-campaign-silted-land-akola-abhi47",
     "isNew": true
   },
   {
-    "id": "news-41e47c003b",
+    "id": "news-3fc0902628",
     "category": "news",
-    "title": "Konkan Hapus: संवेदनशील हापूस",
+    "title": "Livestock Shelter Management: वाढत्या थंडीत पशुधनाचे निवारा व्यवस्थापन",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/sampadkiya/konkan-agriculture-research-direction-climate-change-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/winter-livestock-shelter-and-feeding-management-abhi47",
     "isNew": true
   },
   {
-    "id": "news-72ca7cf4cc",
+    "id": "news-f3128e00fa",
     "category": "news",
-    "title": "Advali Dam Protest: प्रस्तावित धरणाविरोधात अडवलीत सभा; भोर-राजगड तालुक्यातील नेत्यांसह चार ते पाच हजार ग्रामस्थांची उपस्थिती",
+    "title": "Organic Farming: सुकळी येथे १७ एकरांवर गोकृपा अमृतम शेतीचा प्रयोग",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/advali-villagers-protest-against-proposed-dam-bhor-rajgad-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/gokrupa-amrutam-farming-experiment-sukli-akola-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-7d81599d10",
+    "category": "news",
+    "title": "Crop Insurance: सॅटेलाइटने मोजणार पीक नुकसान; ७२ तासांत भरपाई?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/crop-insurance-satellite-crop-damage-assessment-72-hours",
+    "isNew": true
+  },
+  {
+    "id": "news-c2efc8b7ee",
+    "category": "news",
+    "title": "US- India Deal : भारत-अमेरिका व्यापार कराराला शेतकरी संघटना समर्थन का देत नाहीत?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/us-india-trade-deal-farmers-opposition",
+    "isNew": true
+  },
+  {
+    "id": "news-0ef5770c08",
+    "category": "news",
+    "title": "Weather Update : अंशत: ढगाळ हवामानामुळे राज्यात थंडी कमी; उकाडा वाढला",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-vidarbha-central-maharashtra-temperature-drop",
+    "isNew": true
+  },
+  {
+    "id": "news-44542ce62c",
+    "category": "news",
+    "title": "Laser Land Leveler: शेत जमीन सपाट करणारे ऑटोमॅटिक यंत्र",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/automatic-laser-land-leveler-machine-working-technology",
     "isNew": true
   },
   {
@@ -141,7 +173,7 @@
     "title": "Hydroponic Fodder: हायड्रोपोनिक चाऱ्याचे घरच्या घरी उत्पादन घेण्याची संपूर्ण माहिती",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/hydroponic-fodder-production-at-home",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-47fda749fe",
@@ -157,38 +189,6 @@
     "title": "Drought Madat : अर्थमंत्री निर्मला सीतारामन यांनी महाराष्ट्रासाठी काय आश्वासन दिलं?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-nirmala-sitharaman-assurance",
-    "isNew": false
-  },
-  {
-    "id": "news-0e6b02d1e2",
-    "category": "news",
-    "title": "Wheat Prices:तुरीचे भाव तेजीत, हळदीच्या बाजारात सुधारणा, गव्हाच्या दरात वाढ, हिरव्या मिरचीच्या भावात चढ-उतार; तर पेरूच्या आवकेत बदल",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-market-update-tur-turmeric-wheat-green-chilli-guava-prices",
-    "isNew": false
-  },
-  {
-    "id": "news-71ce755685",
-    "category": "news",
-    "title": "Weather Update : किमान तापमानात कोणत्या भागात घट झाली?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-minimum-temperature-drop-2",
-    "isNew": false
-  },
-  {
-    "id": "news-99d57dcb59",
-    "category": "news",
-    "title": "Maharashtra Inflation | महागाई आणि दुष्काळावर सुप्रिया सुळेंचा केंद्र सरकारला  सवाल",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-inflation-drought-farmer-relief-package-sugar-prices",
-    "isNew": false
-  },
-  {
-    "id": "news-532cbde32f",
-    "category": "news",
-    "title": "Silage Making: मुरघास कल्चर कोणत्या चारा पिकासाठी गरजेचं?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/silage-making-silage-culture-for-fodder-crops",
     "isNew": false
   }
 ]
