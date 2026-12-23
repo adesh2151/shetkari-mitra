@@ -96,43 +96,43 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-ffc74e9da3",
+    "id": "news-bcdf7a1ca3",
     "category": "news",
-    "title": "Food Grain Production: धान्य उत्पादनात भारताने सर्व विक्रम मोडले, शिवराज सिंह चौहान यांचा लोकसभेत दावा",
+    "title": "Buffalo Bile: म्हशीच्या पित्तापासून ‘बाईल कॉन्सन्ट्रेट’",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/food-grain-production-india-record-shivraj-singh-chouhan-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/buffalo-bile-concentrate-technology-mumbai-veterinary-college-abhi47",
     "isNew": true
   },
   {
-    "id": "news-ffe9b2e894",
+    "id": "news-e0cdc1637a",
     "category": "news",
-    "title": "Banana Crop Disease: केळी पिकाला करपा रोगाचा विळखा",
+    "title": "Poultry Farming: पशुपालन, कोंबडीपालन अन् खतनिर्मितीचे मॉडेल",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/yellow-sigatoka-disease-banana-crop-jalgaon-dhule-abhi47",
+    "link": "https://agrowon.esakal.com/yashogatha/integrated-farming-model-livestock-poultry-manure-production-rat16",
     "isNew": true
   },
   {
-    "id": "news-ec5e719a00",
+    "id": "news-32f2b1fca3",
     "category": "news",
-    "title": "Fodder Production Campaign: दुष्काळात पशुधनाला चारा उपलब्ध करून देण्यासाठी गाळपेर क्षेत्रात मोहीम",
+    "title": "Farm Machinery: आधुनिक यंत्राद्वारे करा पीक अवशेषांचे व्यवस्थापन",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/fodder-production-campaign-silted-land-akola-abhi47",
+    "link": "https://agrowon.esakal.com/techno-wan/modern-agricultural-machinery-for-crop-residue-management-rat16",
     "isNew": true
   },
   {
-    "id": "news-3fc0902628",
+    "id": "news-bad8af9750",
     "category": "news",
-    "title": "Livestock Shelter Management: वाढत्या थंडीत पशुधनाचे निवारा व्यवस्थापन",
+    "title": "National Farmers Day: शेतकरी समृद्धीचा मार्ग केला मोकळा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/winter-livestock-shelter-and-feeding-management-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/chaudhary-charan-singh-contribution-to-indian-farmers-kisan-diwas-rat16",
     "isNew": true
   },
   {
-    "id": "news-f3128e00fa",
+    "id": "news-95134ca26f",
     "category": "news",
-    "title": "Organic Farming: सुकळी येथे १७ एकरांवर गोकृपा अमृतम शेतीचा प्रयोग",
+    "title": "Tribal Women Harassment Case: लढा हक्क संरक्षणाचा!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/gokrupa-amrutam-farming-experiment-sukli-akola-abhi47",
+    "link": "https://agrowon.esakal.com/sampadkiya/balaghat-tribal-women-punished-over-firewood-collection-rat16",
     "isNew": true
   },
   {
@@ -141,7 +141,7 @@
     "title": "Crop Insurance: सॅटेलाइटने मोजणार पीक नुकसान; ७२ तासांत भरपाई?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/crop-insurance-satellite-crop-damage-assessment-72-hours",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-c2efc8b7ee",
@@ -149,7 +149,7 @@
     "title": "US- India Deal : भारत-अमेरिका व्यापार कराराला शेतकरी संघटना समर्थन का देत नाहीत?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/us-india-trade-deal-farmers-opposition",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-0ef5770c08",
@@ -157,7 +157,7 @@
     "title": "Weather Update : अंशत: ढगाळ हवामानामुळे राज्यात थंडी कमी; उकाडा वाढला",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-vidarbha-central-maharashtra-temperature-drop",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-44542ce62c",
@@ -165,7 +165,7 @@
     "title": "Laser Land Leveler: शेत जमीन सपाट करणारे ऑटोमॅटिक यंत्र",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/automatic-laser-land-leveler-machine-working-technology",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-56537272c2",
