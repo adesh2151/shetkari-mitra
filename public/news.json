@@ -96,43 +96,67 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-bcdf7a1ca3",
+    "id": "news-ffbf142e67",
     "category": "news",
-    "title": "Buffalo Bile: म्हशीच्या पित्तापासून ‘बाईल कॉन्सन्ट्रेट’",
+    "title": "Farm Loan Waiver: शेतकऱ्यांना ५० हजार प्रोत्साहन अनुदान मार्चनंतर देऊ, नुकसानभरपाई सुधारित दरानुसार मिळणार- मुख्यमंत्री फडणवीस",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/buffalo-bile-concentrate-technology-mumbai-veterinary-college-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/farm-loan-waiver-scheme-50000-farmer-incentive-grant-after-march-fadnavis-ddb79",
     "isNew": true
   },
   {
-    "id": "news-e0cdc1637a",
+    "id": "news-126b37f4a1",
     "category": "news",
-    "title": "Poultry Farming: पशुपालन, कोंबडीपालन अन् खतनिर्मितीचे मॉडेल",
+    "title": "Water Conservation : सोनापुरात जलक्रांतीची नांदी: जलसंधारणाच्या कामासाठी फरांदे उतरले थेट मैदानात",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/integrated-farming-model-livestock-poultry-manure-production-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/groundwater-recharge-and-watershed-development-news-in-maharashtra-aak11",
     "isNew": true
   },
   {
-    "id": "news-32f2b1fca3",
+    "id": "news-d0cc07b9c7",
     "category": "news",
-    "title": "Farm Machinery: आधुनिक यंत्राद्वारे करा पीक अवशेषांचे व्यवस्थापन",
+    "title": "Aaple Sarkar Seva Kendra : सहकारी संस्थांना सुरू करता येणार ‘आपले सरकार सेवा केंद्र’; शासनाचा महत्त्वपूर्ण निर्णय",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/techno-wan/modern-agricultural-machinery-for-crop-residue-management-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/cooperative-societies-allowed-to-run-aaple-sarkar-seva-kendra-in-maharashtra-aak11",
     "isNew": true
   },
   {
-    "id": "news-bad8af9750",
+    "id": "news-3930736d42",
     "category": "news",
-    "title": "National Farmers Day: शेतकरी समृद्धीचा मार्ग केला मोकळा",
+    "title": "Save Livestock : गाईंच्या मृत्यूचे कारण शोधून तातडीने प्रतिबंधात्मक उपाययोजना करा; पशुपालकांची मागणी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/chaudhary-charan-singh-contribution-to-indian-farmers-kisan-diwas-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/investigate-cause-of-sudden-cow-deaths-and-take-preventive-measures-aak11",
     "isNew": true
   },
   {
-    "id": "news-95134ca26f",
+    "id": "news-11b0ea757b",
     "category": "news",
-    "title": "Tribal Women Harassment Case: लढा हक्क संरक्षणाचा!",
+    "title": "Fodder Shortage Tips: चारा टंचाईवर मात करण्यासाठी वापरा ६ पर्याय",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/sampadkiya/balaghat-tribal-women-punished-over-firewood-collection-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/6-fodder-management-options-overcome-fodder-shortage-during-drought-ssp-25",
+    "isNew": true
+  },
+  {
+    "id": "news-8b32e67632",
+    "category": "news",
+    "title": "Drought Madat : दुष्काळग्रस्त शेतकऱ्यांना केंद्र सरकारकडून कधी मदत मिळणार?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-central-government-farmer-aid",
+    "isNew": true
+  },
+  {
+    "id": "news-3d1d81d1ed",
+    "category": "news",
+    "title": "Weather Update : राज्यात किमान तापमानात वाढ; थंडी कमी होण्याची शक्यता",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-intensity-decrease",
+    "isNew": true
+  },
+  {
+    "id": "news-2dda332c30",
+    "category": "news",
+    "title": "Wheat Yellowing: पाणी टंचाईच्या काळात गव्हाचे उत्पादन कसे टिकवावे?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/wheat-yellowing-crop-management-water-shortage",
     "isNew": true
   },
   {
@@ -160,35 +184,11 @@
     "isNew": false
   },
   {
-    "id": "news-44542ce62c",
+    "id": "news-c4f8e6ce68",
     "category": "news",
-    "title": "Laser Land Leveler: शेत जमीन सपाट करणारे ऑटोमॅटिक यंत्र",
+    "title": "Agrowon Podcast: सोयाबीनच्या दरात चढ-उतार; वांग्याच्या भावात सुधारणा, फ्लॉवर बाजारात चढ-उतार, मटार आवकेत बदल तर मोसंबीच्या दरातही चढ-उतार",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/automatic-laser-land-leveler-machine-working-technology",
-    "isNew": false
-  },
-  {
-    "id": "news-56537272c2",
-    "category": "news",
-    "title": "Hydroponic Fodder: हायड्रोपोनिक चाऱ्याचे घरच्या घरी उत्पादन घेण्याची संपूर्ण माहिती",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/hydroponic-fodder-production-at-home",
-    "isNew": false
-  },
-  {
-    "id": "news-47fda749fe",
-    "category": "news",
-    "title": "Crop Insurance : मंडळाऐवजी प्रत्येक शेतातील नुकसान काढून देणार भरपाई",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/crop-insurance-individual-farm-damage-assessment-compensation",
-    "isNew": false
-  },
-  {
-    "id": "news-df9b167aa5",
-    "category": "news",
-    "title": "Drought Madat : अर्थमंत्री निर्मला सीतारामन यांनी महाराष्ट्रासाठी काय आश्वासन दिलं?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-nirmala-sitharaman-assurance",
-    "isNew": false
+    "link": "https://agrowon.esakal.com/market-intelligence/market-bulletin/soybean-brinjal-cauliflower-peas-mosambi-market-rates-rat16",
+    "isNew": true
   }
 ]
