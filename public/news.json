@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-0b7b1aa3b8",
+    "id": "news-54bfca6f92",
     "category": "news",
-    "title": "Water Conservation: जलसंधारण, भूजल पुनर्भरण गरजेचे",
+    "title": "VB-G RAM G: आता १७५ दिवसांच्या रोजगाराची हमी; महाराष्ट्रासह ५ दुष्काळग्रस्त राज्यांतील ग्रामीण कुटुंबांसाठी केंद्राचा निर्णय",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/maharashtra-groundwater-recharge-water-conservation-reuse-manisha-palande",
+    "link": "https://agrowon.esakal.com/agro-special/vb-g-ram-g-centre-approves-50-additional-days-rural-employment-ddb79",
     "isNew": true
   },
   {
-    "id": "news-22ef6488a2",
+    "id": "news-76e374d5d7",
     "category": "news",
-    "title": "Banana Farming: शेतीतून खुलले समृद्धीचे घड",
+    "title": "Nashik Farmers Protest : शेतकरी प्रश्नांवर नाशिकमध्ये एल्गार! मागण्या मान्य न झाल्यास तीव्र आंदोलनाचा इशारा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/satara-farmer-banana-farming-40-tonnes-yield-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/farmers-stage-sit-in-protest-in-nashik-over-pending-agricultural-issues-and-crop-prices-aak11",
     "isNew": true
   },
   {
-    "id": "news-e6a7743366",
+    "id": "news-b042a4e1a1",
     "category": "news",
-    "title": "Rural Women Empowerment: बचत गटातून जीवनात ‘चैतन्य’",
+    "title": "Tree Conservation :  झाडे जगवण्याच्या कामात सहकार्य करा, अडथळे नकोत; सयाजी शिंदेंची प्रशासनाला स्पष्ट सूचना",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/chaitanya-institution-8000-rural-women-empowerment-shg-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/sayaji-shinde-slams-administrative-hurdles-in-tree-plantation-and-conservation-drives-aak11",
     "isNew": true
   },
   {
-    "id": "news-d437ded2a8",
+    "id": "news-4fc4e41a60",
     "category": "news",
-    "title": "Indian Reformers: आता पेटवू सारे रान...",
+    "title": "Karjat Court : प्रा. राम शिंदे यांच्या पाठपुराव्याला मोठे यश; कर्जत न्यायालयाच्या प्रत्यक्ष कामकाजाला मिळणार गती",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/sane-guruji-farmers-struggle-social-reform-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/ram-shindes-follow-up-yields-results-karjat-court-set-to-begin-actual-functioning-soon-aak11",
     "isNew": true
   },
   {
-    "id": "news-9ae93244eb",
+    "id": "news-363b6ac1e7",
     "category": "news",
-    "title": "Agricultural University Issues: मागणी मार्गी लावा",
+    "title": "Nilwande Dam Water : नीळवंडे धरण व कालवे पूर्ण, संगमनेरला मिळाले हक्काचे पाणी; आता योग्य पाणी वितरण गरजेचे: बाळासाहेब थोरात",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/sampadkiya/maharashtra-agricultural-universities-funding-staff-shortage-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/nilwande-dam-and-canals-completed-balasaheb-thorat-statement-aak11",
+    "isNew": true
+  },
+  {
+    "id": "news-5aad808524",
+    "category": "news",
+    "title": "Cliamte Change : राज्यात तीव्र हवामान घटकांनी शेतकऱ्यांचं किती नुकसान केलं?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/climate-change-impact-maharashtra-agriculture-crop-damage",
+    "isNew": true
+  },
+  {
+    "id": "news-9bbf0a7044",
+    "category": "news",
+    "title": "Tur, Tomato Rate: तुरीच्या दरात चढ-उतार, गव्हाच्या बाजारात बदल , आल्याच्या आवकेत चढ-उतार, टोमॅटोच्या बाजारात चढ-उतार तर पपईच्या दरात दबाव",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/tur-tomato-wheat-ginger-papaya-market-rates",
+    "isNew": true
+  },
+  {
+    "id": "news-e0952a429d",
+    "category": "news",
+    "title": "Weather Update : राज्यात तापमानात चढ- उतार शक्य; गारठा कोणत्या भागात?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-lowest-minimum-temperature",
+    "isNew": true
+  },
+  {
+    "id": "news-f7e7e308bc",
+    "category": "news",
+    "title": "Onion Diseases: कांद्यावरील काळा, तपकिरी आणि जांभळ्या करप्याची लक्षणे काय?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/onion-diseases-black-brown-purple-blotch-symptoms",
     "isNew": true
   },
   {
@@ -157,38 +189,6 @@
     "title": "Wheat Yellowing: पाणी टंचाईच्या काळात गव्हाचे उत्पादन कसे टिकवावे?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/wheat-yellowing-crop-management-water-shortage",
-    "isNew": false
-  },
-  {
-    "id": "news-7d81599d10",
-    "category": "news",
-    "title": "Crop Insurance: सॅटेलाइटने मोजणार पीक नुकसान; ७२ तासांत भरपाई?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/crop-insurance-satellite-crop-damage-assessment-72-hours",
-    "isNew": false
-  },
-  {
-    "id": "news-c2efc8b7ee",
-    "category": "news",
-    "title": "US- India Deal : भारत-अमेरिका व्यापार कराराला शेतकरी संघटना समर्थन का देत नाहीत?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/us-india-trade-deal-farmers-opposition",
-    "isNew": false
-  },
-  {
-    "id": "news-0ef5770c08",
-    "category": "news",
-    "title": "Weather Update : अंशत: ढगाळ हवामानामुळे राज्यात थंडी कमी; उकाडा वाढला",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-vidarbha-central-maharashtra-temperature-drop",
-    "isNew": false
-  },
-  {
-    "id": "news-c4f8e6ce68",
-    "category": "news",
-    "title": "Agrowon Podcast: सोयाबीनच्या दरात चढ-उतार; वांग्याच्या भावात सुधारणा, फ्लॉवर बाजारात चढ-उतार, मटार आवकेत बदल तर मोसंबीच्या दरातही चढ-उतार",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/market-intelligence/market-bulletin/soybean-brinjal-cauliflower-peas-mosambi-market-rates-rat16",
     "isNew": false
   }
 ]
