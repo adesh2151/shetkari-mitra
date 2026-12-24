@@ -96,43 +96,43 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-ffbf142e67",
+    "id": "news-0b7b1aa3b8",
     "category": "news",
-    "title": "Farm Loan Waiver: शेतकऱ्यांना ५० हजार प्रोत्साहन अनुदान मार्चनंतर देऊ, नुकसानभरपाई सुधारित दरानुसार मिळणार- मुख्यमंत्री फडणवीस",
+    "title": "Water Conservation: जलसंधारण, भूजल पुनर्भरण गरजेचे",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/farm-loan-waiver-scheme-50000-farmer-incentive-grant-after-march-fadnavis-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/maharashtra-groundwater-recharge-water-conservation-reuse-manisha-palande",
     "isNew": true
   },
   {
-    "id": "news-126b37f4a1",
+    "id": "news-22ef6488a2",
     "category": "news",
-    "title": "Water Conservation : सोनापुरात जलक्रांतीची नांदी: जलसंधारणाच्या कामासाठी फरांदे उतरले थेट मैदानात",
+    "title": "Banana Farming: शेतीतून खुलले समृद्धीचे घड",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/groundwater-recharge-and-watershed-development-news-in-maharashtra-aak11",
+    "link": "https://agrowon.esakal.com/yashogatha/satara-farmer-banana-farming-40-tonnes-yield-rat16",
     "isNew": true
   },
   {
-    "id": "news-d0cc07b9c7",
+    "id": "news-e6a7743366",
     "category": "news",
-    "title": "Aaple Sarkar Seva Kendra : सहकारी संस्थांना सुरू करता येणार ‘आपले सरकार सेवा केंद्र’; शासनाचा महत्त्वपूर्ण निर्णय",
+    "title": "Rural Women Empowerment: बचत गटातून जीवनात ‘चैतन्य’",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/cooperative-societies-allowed-to-run-aaple-sarkar-seva-kendra-in-maharashtra-aak11",
+    "link": "https://agrowon.esakal.com/yashogatha/chaitanya-institution-8000-rural-women-empowerment-shg-rat16",
     "isNew": true
   },
   {
-    "id": "news-3930736d42",
+    "id": "news-d437ded2a8",
     "category": "news",
-    "title": "Save Livestock : गाईंच्या मृत्यूचे कारण शोधून तातडीने प्रतिबंधात्मक उपाययोजना करा; पशुपालकांची मागणी",
+    "title": "Indian Reformers: आता पेटवू सारे रान...",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/investigate-cause-of-sudden-cow-deaths-and-take-preventive-measures-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/sane-guruji-farmers-struggle-social-reform-rat16",
     "isNew": true
   },
   {
-    "id": "news-11b0ea757b",
+    "id": "news-9ae93244eb",
     "category": "news",
-    "title": "Fodder Shortage Tips: चारा टंचाईवर मात करण्यासाठी वापरा ६ पर्याय",
+    "title": "Agricultural University Issues: मागणी मार्गी लावा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/6-fodder-management-options-overcome-fodder-shortage-during-drought-ssp-25",
+    "link": "https://agrowon.esakal.com/sampadkiya/maharashtra-agricultural-universities-funding-staff-shortage-rat16",
     "isNew": true
   },
   {
@@ -141,7 +141,7 @@
     "title": "Drought Madat : दुष्काळग्रस्त शेतकऱ्यांना केंद्र सरकारकडून कधी मदत मिळणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-central-government-farmer-aid",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-3d1d81d1ed",
@@ -149,7 +149,7 @@
     "title": "Weather Update : राज्यात किमान तापमानात वाढ; थंडी कमी होण्याची शक्यता",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-intensity-decrease",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-2dda332c30",
@@ -157,7 +157,7 @@
     "title": "Wheat Yellowing: पाणी टंचाईच्या काळात गव्हाचे उत्पादन कसे टिकवावे?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/wheat-yellowing-crop-management-water-shortage",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-7d81599d10",
@@ -189,6 +189,6 @@
     "title": "Agrowon Podcast: सोयाबीनच्या दरात चढ-उतार; वांग्याच्या भावात सुधारणा, फ्लॉवर बाजारात चढ-उतार, मटार आवकेत बदल तर मोसंबीच्या दरातही चढ-उतार",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/market-intelligence/market-bulletin/soybean-brinjal-cauliflower-peas-mosambi-market-rates-rat16",
-    "isNew": true
+    "isNew": false
   }
 ]
