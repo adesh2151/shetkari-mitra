@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-d13d6a84e3",
+    "id": "news-8fce4f3501",
     "category": "news",
-    "title": "Digital Crop Survey: रब्बी हंगामातील पीक नोंदणी २८ डिसेंबरपासून; मोबाईल ॲपद्वारे होणार डिजिटल नोंद",
+    "title": "Unauthorized Water Lifting: कालव्यावरील अनधिकृत उपसा पंपांचा वीजपुरवठा २० तास बंद",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/digital-crop-survey-rabi-season-maharashtra-starts-december-28-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/jayakwadi-canal-unauthorized-water-lifting-power-cut-parbhani-abhi47",
     "isNew": true
   },
   {
-    "id": "news-56a0b28527",
+    "id": "news-adbcecc04f",
     "category": "news",
-    "title": "Beed District Bandh: मनोज जरांगे यांच्या उपोषणाला पाठिंबा; बीड जिल्ह्यात कडकडीत बंद",
+    "title": "Farmers Protest: विविध मागण्यांसाठी शेतकरी संघटनेचे जिल्हाधिकारी कार्यालयासमोर आंदोलन",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/beed-district-bandh-support-manoj-jarange-protest-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/nanded-farmers-sit-in-protest-pending-demands-abhi47",
     "isNew": true
   },
   {
-    "id": "news-345a361b76",
+    "id": "news-dbeddebb23",
     "category": "news",
-    "title": "Banana Market Update: खानदेशात केळीचे दर स्थिर; शेतकऱ्यांना १२०० रुपयांपर्यंत भाव",
+    "title": "Crop Cutting Experiments: दहा पिकांच्या पीक कापणी प्रयोगांना वेग; १७१ प्रयोग प्रलंबित",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/market-intelligence/khandesh-banana-prices-stable-farmers-rates-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/1253-crop-cutting-experiments-completed-abhi47",
     "isNew": true
   },
   {
-    "id": "news-9ab4d4d5c0",
+    "id": "news-08a1c782c9",
     "category": "news",
-    "title": "Farmer Innovation: पाण्याच्या कार्यक्षम वापरातून वाढोण्याची समृद्धीकडे वाटचाल",
+    "title": "Silk Cocoon Quality: रेशीम कोष उत्पादनाचे तंत्र जाणून घेण्यासाठी मध्य प्रदेशातील शेतकरी देवगावात",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/wadhona-village-efficient-water-use-agriculture-prosperity-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/madhya-pradesh-farmers-visit-devgaon-sericulture-study-abhi47",
     "isNew": true
   },
   {
-    "id": "news-91a0d93882",
+    "id": "news-ecb496cc2c",
     "category": "news",
-    "title": "Global Warming: तापमानवाढ : गरज वेळीच सावध होण्याची",
+    "title": "Straw Chopper: पीक अवशेषांचे आच्छादन करण्यासाठी वापरा स्ट्रॉ चॉपर आणि मल्चर",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/sampadkiya/global-warming-el-nino-la-nina-drought-heavy-rainfall-india-nepal-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/straw-chopper-mulcher-crop-residue-management-soil-mulching-ssp-25",
+    "isNew": true
+  },
+  {
+    "id": "news-9df445b5c9",
+    "category": "news",
+    "title": "Pik Vima Bharpai: सोयाबीनची विमा भरपाई कधीपर्यंत निश्चित होणार?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/soybean-pik-vima-bharpai-compensation-finalization-date",
+    "isNew": true
+  },
+  {
+    "id": "news-2c41db5d9b",
+    "category": "news",
+    "title": "Drought In 2027 : एल निनोचा प्रभाव २०२७ मध्ये हवामानावर कसा राहणार?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/el-nino-impact-india-weather-drought-2027",
+    "isNew": true
+  },
+  {
+    "id": "news-a14622cf38",
+    "category": "news",
+    "title": "Maize Chiku Rate: मका बाजारात चढ-उतार; चिकूच्या भावात तेजी, कोबी दरात सुधारणा, मेथीची आवक घटली तर लिंबू दरात बदल",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maize-chikoo-vegetable-market-rates-maharashtra",
+    "isNew": true
+  },
+  {
+    "id": "news-8a4837ffae",
+    "category": "news",
+    "title": "Marathwada Rain: खानदेशसह मध्य महाराष्ट्र आणि कोकणातही ढगाळ हवामान",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/marathwada-rain-cloudy-weather-khandesh-konkan-maharashtra",
     "isNew": true
   },
   {
@@ -141,7 +173,7 @@
     "title": "Jeevamrut Preparation Method:घरच्या घरी जीवामृत कसे तयार करावे?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/how-to-prepare-jeevamrut-at-home",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-5aad808524",
@@ -157,38 +189,6 @@
     "title": "Tur, Tomato Rate: तुरीच्या दरात चढ-उतार, गव्हाच्या बाजारात बदल , आल्याच्या आवकेत चढ-उतार, टोमॅटोच्या बाजारात चढ-उतार तर पपईच्या दरात दबाव",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/tur-tomato-wheat-ginger-papaya-market-rates",
-    "isNew": false
-  },
-  {
-    "id": "news-e0952a429d",
-    "category": "news",
-    "title": "Weather Update : राज्यात तापमानात चढ- उतार शक्य; गारठा कोणत्या भागात?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-lowest-minimum-temperature",
-    "isNew": false
-  },
-  {
-    "id": "news-f7e7e308bc",
-    "category": "news",
-    "title": "Onion Diseases: कांद्यावरील काळा, तपकिरी आणि जांभळ्या करप्याची लक्षणे काय?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/onion-diseases-black-brown-purple-blotch-symptoms",
-    "isNew": false
-  },
-  {
-    "id": "news-8b32e67632",
-    "category": "news",
-    "title": "Drought Madat : दुष्काळग्रस्त शेतकऱ्यांना केंद्र सरकारकडून कधी मदत मिळणार?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-central-government-farmer-aid",
-    "isNew": false
-  },
-  {
-    "id": "news-3d1d81d1ed",
-    "category": "news",
-    "title": "Weather Update : राज्यात किमान तापमानात वाढ; थंडी कमी होण्याची शक्यता",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-cold-intensity-decrease",
     "isNew": false
   }
 ]
