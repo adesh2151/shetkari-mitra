@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-2ea964aeca",
+    "id": "news-8d085b340f",
     "category": "news",
-    "title": "Drought Relief Plan: दुष्काळमुक्तीसाठी १०८ गावांचा कृती आराखडा; पालकमंत्री पंकजा मुंडे यांची माहिती",
+    "title": "Karnataka Drought: १५ पत्रे पाठवली; दुष्काळ निवारणासाठी केंद्राकडून कर्नाटकला मदत नाही, मुख्यमंत्री डी. के. शिवकुमारांचा आरोप",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/pankaja-munde-108-villages-drought-free-action-plan-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/karnataka-drought-relief-centre-aid-dk-shivakumar-congress-protest-ddb79",
     "isNew": true
   },
   {
-    "id": "news-1d7e1bb592",
+    "id": "news-f9d7c9460f",
     "category": "news",
-    "title": "Agriculture Success Story: वडिलांपासून मिळाला पाचट न जाळण्याचा वसा",
+    "title": "Takari Lift Irrigation : दुष्काळी पट्ट्याला संजीवनी! ताकारी योजनेतून ४० दिवसांत १ टीएमसी पाण्याचा उपसा पूर्ण",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/kolhapur-farmer-37-years-sugarcane-trash-management-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/takari-lift-irrigation-scheme-pumps-1-tmc-water-in-40-days-in-sangli-aak11",
     "isNew": true
   },
   {
-    "id": "news-3074a025c9",
+    "id": "news-9291c6dd41",
     "category": "news",
-    "title": "Vegetable Farming: संकटे झेलत फुलवली शेती",
+    "title": "Wheat Sowing Update : गहू लागवडीचा टक्का वाढला; १९ हजार हेक्टर क्षेत्रावर गव्हाची पेरणी पूर्ण!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/beed-farmer-vegetable-flower-farming-success-story-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/latest-rabi-season-wheat-cultivation-and-sowing-progress-report-in-maharashtra-aak11",
     "isNew": true
   },
   {
-    "id": "news-7298a572dd",
+    "id": "news-6f8496ccdb",
     "category": "news",
-    "title": "Banking Security Alert: सायबर सुरक्षेची जबाबदारी कोणाची?",
+    "title": "Akot Farmers Protest : प्रलंबित मागण्यांसाठी अकोटमध्ये शेतकरी संघटनेचा एल्गार; प्रशासनाविरोधात जोरदार घोषणाबाजी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/bank-of-maharashtra-cyber-attack-banking-security-concerns-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/shetkari-sanghatana-stages-dharna-protest-in-akot-over-pending-farmers-demands-aak11",
     "isNew": true
   },
   {
-    "id": "news-2d7efa88fd",
+    "id": "news-2914dcd6f8",
     "category": "news",
-    "title": "Maharashtra Coopeation Department: सारासार विचाराने व्हावा निर्णय",
+    "title": "Sugar Production Update : साखर कारखान्यांची दमदार कामगिरी! पाच जिल्ह्यांत ५१.२९ लाख क्विंटल साखरेची निर्मिती",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/sampadkiya/maharashtra-cooperation-department-four-divisions-ias-officers-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/5129-lakh-quintal-sugar-production-recorded-across-five-districts-in-maharashtra-aak11",
+    "isNew": true
+  },
+  {
+    "id": "news-cfdcdc2d40",
+    "category": "news",
+    "title": "Drought Relief: महाराष्ट्राच्या दुष्काळासाठी ३०,२२१ कोटींची मागणी; केंद्राकडून मदत कधी मिळणार?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-district-wise-farmer-data-ndrf-aid",
+    "isNew": true
+  },
+  {
+    "id": "news-c1d8bcd2cb",
+    "category": "news",
+    "title": "Soybean Cotton Rate: सोयाबीनच्या दरात वाढ; कापसाच्या भावात सुधारणा, काकडीच्या दरात चढ-उतार, कोथिंबिरीचे दर घसरले तर केळीच्या दरात सुधारणा",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/soybean-cotton-rate-cucumber-coriander-banana-market-update",
+    "isNew": true
+  },
+  {
+    "id": "news-62a95e9c1d",
+    "category": "news",
+    "title": "Marathawada Rain: राज्यात ढगाळ हवामान किती दिवस राहणार ?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-cloudy-skies-marathwada-rain-forecast",
+    "isNew": true
+  },
+  {
+    "id": "news-a9846f287c",
+    "category": "news",
+    "title": "Tomato Whitefly: टोमॅटोवरची पांढरी माशी लवकर आटोक्यात का येत नाही?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/tomato-whitefly-control-why-difficult-to-control",
     "isNew": true
   },
   {
@@ -157,38 +189,6 @@
     "title": "Maize Chiku Rate: मका बाजारात चढ-उतार; चिकूच्या भावात तेजी, कोबी दरात सुधारणा, मेथीची आवक घटली तर लिंबू दरात बदल",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maize-chikoo-vegetable-market-rates-maharashtra",
-    "isNew": false
-  },
-  {
-    "id": "news-8a4837ffae",
-    "category": "news",
-    "title": "Marathwada Rain: खानदेशसह मध्य महाराष्ट्र आणि कोकणातही ढगाळ हवामान",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/marathwada-rain-cloudy-weather-khandesh-konkan-maharashtra",
-    "isNew": false
-  },
-  {
-    "id": "news-4f0d6a1184",
-    "category": "news",
-    "title": "Jeevamrut Preparation Method:घरच्या घरी जीवामृत कसे तयार करावे?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/how-to-prepare-jeevamrut-at-home",
-    "isNew": false
-  },
-  {
-    "id": "news-5aad808524",
-    "category": "news",
-    "title": "Cliamte Change : राज्यात तीव्र हवामान घटकांनी शेतकऱ्यांचं किती नुकसान केलं?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/climate-change-impact-maharashtra-agriculture-crop-damage",
-    "isNew": false
-  },
-  {
-    "id": "news-9bbf0a7044",
-    "category": "news",
-    "title": "Tur, Tomato Rate: तुरीच्या दरात चढ-उतार, गव्हाच्या बाजारात बदल , आल्याच्या आवकेत चढ-उतार, टोमॅटोच्या बाजारात चढ-उतार तर पपईच्या दरात दबाव",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/tur-tomato-wheat-ginger-papaya-market-rates",
     "isNew": false
   }
 ]
