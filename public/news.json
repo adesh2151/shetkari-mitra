@@ -96,43 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-8d085b340f",
+    "id": "news-8833650cb1",
     "category": "news",
-    "title": "Karnataka Drought: १५ पत्रे पाठवली; दुष्काळ निवारणासाठी केंद्राकडून कर्नाटकला मदत नाही, मुख्यमंत्री डी. के. शिवकुमारांचा आरोप",
+    "title": "Sakal-Agrowon Agri Expo 2026: ‘एआय ॲग्री ईव्ही’ बहुउद्देशीय स्मार्ट वाहन वेधते लक्ष",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/karnataka-drought-relief-centre-aid-dk-shivakumar-congress-protest-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/ai-agri-ev-multipurpose-smart-vehicle-agri-exhibition-abhi47",
     "isNew": true
   },
   {
-    "id": "news-f9d7c9460f",
+    "id": "news-766331d040",
     "category": "news",
-    "title": "Takari Lift Irrigation : दुष्काळी पट्ट्याला संजीवनी! ताकारी योजनेतून ४० दिवसांत १ टीएमसी पाण्याचा उपसा पूर्ण",
+    "title": "Farmers Demand: नीरा नदीत तातडीने दोन टीएमसी पाणी सोडण्याची शेतकऱ्यांची मागणी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/takari-lift-irrigation-scheme-pumps-1-tmc-water-in-40-days-in-sangli-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/nira-river-two-tmc-water-release-farmers-demand-abhi47",
     "isNew": true
   },
   {
-    "id": "news-9291c6dd41",
+    "id": "news-f02536d705",
     "category": "news",
-    "title": "Wheat Sowing Update : गहू लागवडीचा टक्का वाढला; १९ हजार हेक्टर क्षेत्रावर गव्हाची पेरणी पूर्ण!",
+    "title": "Kul Milk Union: ‘अमूल’ करणार कुल दूध संघाकडून दररोज तीन लाख लिटर दूध खरेदी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/latest-rabi-season-wheat-cultivation-and-sowing-progress-report-in-maharashtra-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/amul-kul-milk-union-three-lakh-litres-daily-procurement-abhi47",
     "isNew": true
   },
   {
-    "id": "news-6f8496ccdb",
+    "id": "news-f13d0999ea",
     "category": "news",
-    "title": "Akot Farmers Protest : प्रलंबित मागण्यांसाठी अकोटमध्ये शेतकरी संघटनेचा एल्गार; प्रशासनाविरोधात जोरदार घोषणाबाजी",
+    "title": "Cattle Purchase Deals: गाई-म्हशी खरेदी-विक्री व्यवहारात सहा शेतकऱ्यांची १८ लाखांची फसवणूक",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/shetkari-sanghatana-stages-dharna-protest-in-akot-over-pending-farmers-demands-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/shirur-cattle-trading-fraud-farmers-cheated-18-lakh-abhi47",
     "isNew": true
   },
   {
-    "id": "news-2914dcd6f8",
+    "id": "news-ea4aa14356",
     "category": "news",
-    "title": "Sugar Production Update : साखर कारखान्यांची दमदार कामगिरी! पाच जिल्ह्यांत ५१.२९ लाख क्विंटल साखरेची निर्मिती",
+    "title": "Farmers Rights: शेतकऱ्यांवर जमीन विकण्यासाठी दबाव टाकता येणार नाही; उच्च न्यायालयाचे स्पष्ट निर्देश",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/5129-lakh-quintal-sugar-production-recorded-across-five-districts-in-maharashtra-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/farmers-land-sale-pressure-allahabad-high-court-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-918ca56759",
+    "category": "news",
+    "title": "Monsoon 2027 : पुढचा पावसाळा चांगला असेल का ? एल निनो कधीपर्यंत राहणार?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/monsoon-2027-forecast-el-nino-india",
     "isNew": true
   },
   {
@@ -141,7 +149,7 @@
     "title": "Drought Relief: महाराष्ट्राच्या दुष्काळासाठी ३०,२२१ कोटींची मागणी; केंद्राकडून मदत कधी मिळणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-district-wise-farmer-data-ndrf-aid",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-c1d8bcd2cb",
@@ -149,7 +157,7 @@
     "title": "Soybean Cotton Rate: सोयाबीनच्या दरात वाढ; कापसाच्या भावात सुधारणा, काकडीच्या दरात चढ-उतार, कोथिंबिरीचे दर घसरले तर केळीच्या दरात सुधारणा",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/soybean-cotton-rate-cucumber-coriander-banana-market-update",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-62a95e9c1d",
@@ -157,7 +165,7 @@
     "title": "Marathawada Rain: राज्यात ढगाळ हवामान किती दिवस राहणार ?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-cloudy-skies-marathwada-rain-forecast",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-a9846f287c",
@@ -165,7 +173,7 @@
     "title": "Tomato Whitefly: टोमॅटोवरची पांढरी माशी लवकर आटोक्यात का येत नाही?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/tomato-whitefly-control-why-difficult-to-control",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-9df445b5c9",
@@ -181,14 +189,6 @@
     "title": "Drought In 2027 : एल निनोचा प्रभाव २०२७ मध्ये हवामानावर कसा राहणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/el-nino-impact-india-weather-drought-2027",
-    "isNew": false
-  },
-  {
-    "id": "news-a14622cf38",
-    "category": "news",
-    "title": "Maize Chiku Rate: मका बाजारात चढ-उतार; चिकूच्या भावात तेजी, कोबी दरात सुधारणा, मेथीची आवक घटली तर लिंबू दरात बदल",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maize-chikoo-vegetable-market-rates-maharashtra",
     "isNew": false
   }
 ]
