@@ -96,35 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-aa082c5792",
+    "id": "news-fa26a0cf4d",
     "category": "news",
-    "title": "Horticulture Farmer: फलोत्पादक शेतकऱ्यांना राज्याबाहेरील कृषी अभ्यास दौऱ्याची संधी",
+    "title": "Soybean Sowing: परभणी कृषी विद्यापीठात उन्हाळी सोयाबीन बीजोत्पादन पेरणीला सुरुवात",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/out-of-state-study-tour-opportunity-for-horticulture-farmers-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/parbhani-summer-soybean-seed-production-sowing-abhi47",
     "isNew": true
   },
   {
-    "id": "news-a92a80acce",
+    "id": "news-2f92388424",
     "category": "news",
-    "title": "Leopard Attack: बिबट्याच्या हल्ल्यात शेतकरी जखमी; कुटुंबीयांनी तत्काळ धाव घेतल्याने वाचले प्राण",
+    "title": "Water Storage Update: लघू प्रकल्पात ७ टक्के, मध्यममध्ये ५ टक्के पाणीसाठा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/leopard-attack-farmer-injured-family-rescue-ravalji-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/parbhani-irrigation-projects-water-storage-7-percent-abhi47",
     "isNew": true
   },
   {
-    "id": "news-c0bee6b667",
+    "id": "news-180c9e0198",
     "category": "news",
-    "title": "Farm Pond Scheme: अहिल्यानगर जिल्ह्यात शेततळ्यांचे ३० हजार अर्ज मंजूर; शेतकऱ्यांना दिलासा",
+    "title": "Agriculture Research: कृषी संशोधनाचा प्रत्यक्ष शेतीत अवलंब वाढणे आवश्यक : आमदार रणधीर सावरकर",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/ahilyanagar-district-30000-farm-pond-applications-approved-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/agricultural-research-adoption-farmers-net-income-randhir-savarkar-abhi47",
     "isNew": true
   },
   {
-    "id": "news-fa598d9cf6",
+    "id": "news-281a35b8de",
     "category": "news",
-    "title": "Microfinance Loan Recovery Oppose: मायक्रो फायनान्सच्या कर्जवसुलीला विरोध; बच्चू कडूंनी शेतकऱ्याच्या घराचे कुलूप तोडले",
+    "title": "Cotton Soybean Rate: नव्या वर्षातील कापूस, सोयाबीनची चाल",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/bachchu-kadu-breaks-farmers-house-lock-microfinance-loan-recovery-mendhe-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/bjp-five-state-assembly-elections-power-retention-rat16-2",
+    "isNew": true
+  },
+  {
+    "id": "news-f0e493fcc2",
+    "category": "news",
+    "title": "Indian Politics: उत्तर प्रदेश ठरवेल राजकारणाची दिशा",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/agro-special/bjp-five-state-assembly-elections-power-retention-rat16",
+    "isNew": true
+  },
+  {
+    "id": "news-1658b4f124",
+    "category": "news",
+    "title": "Sugarcane Silage: उसाच्या वाड्यापासून मुरघास बनवताना काय काळजी घ्यावी?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/sugarcane-silage-making-from-sugarcane-tops",
     "isNew": true
   },
   {
@@ -133,7 +149,7 @@
     "title": "Groundwater Management: महाराष्ट्रातील २६५ तालुके वॉटर स्ट्रेसमध्ये; भूजल व्यवस्थापन कसं करावं?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/groundwater-management-maharashtra-water-stress-talukas",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-6c0199ff26",
@@ -141,7 +157,7 @@
     "title": "Wild Animal Protection:वन्यप्राण्यांना दूर ठेवणारे स्मार्ट कुंपण माणसांसाठी धोकादायक आहे का?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/smart-electric-fencing-wild-animal-protection-safety",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-a2f2287447",
@@ -149,7 +165,7 @@
     "title": "Smart Irrigation System: मोबाईलवरून २४ व्हॉल्व्हचं ऑटोमेशन; लाईट गेली तरी सिंचन पूर्ण होणार!",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/smart-irrigation-system-cloud-based-automation-24-valves",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-969c49035f",
@@ -157,7 +173,7 @@
     "title": "Tur Harvesting: तुरीची मळणी करण्यापूर्वी दाण्यांतील ओलावा किती असावा?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/tur-harvesting-grain-moisture-thresher-rpm",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-918ca56759",
@@ -173,22 +189,6 @@
     "title": "Drought Relief: महाराष्ट्राच्या दुष्काळासाठी ३०,२२१ कोटींची मागणी; केंद्राकडून मदत कधी मिळणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-district-wise-farmer-data-ndrf-aid",
-    "isNew": false
-  },
-  {
-    "id": "news-c1d8bcd2cb",
-    "category": "news",
-    "title": "Soybean Cotton Rate: सोयाबीनच्या दरात वाढ; कापसाच्या भावात सुधारणा, काकडीच्या दरात चढ-उतार, कोथिंबिरीचे दर घसरले तर केळीच्या दरात सुधारणा",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-cotton-rate-cucumber-coriander-banana-market-update",
-    "isNew": false
-  },
-  {
-    "id": "news-62a95e9c1d",
-    "category": "news",
-    "title": "Marathawada Rain: राज्यात ढगाळ हवामान किती दिवस राहणार ?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-cloudy-skies-marathwada-rain-forecast",
     "isNew": false
   }
 ]
