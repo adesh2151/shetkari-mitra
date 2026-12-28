@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-fa26a0cf4d",
+    "id": "news-c1c6bf8787",
     "category": "news",
-    "title": "Soybean Sowing: परभणी कृषी विद्यापीठात उन्हाळी सोयाबीन बीजोत्पादन पेरणीला सुरुवात",
+    "title": "Farmers Struggles : शेतकऱ्यांच्या व्यथांना साहित्याचा शब्दस्पर्श; साहित्य संमेलनात बळीराजाच्या संघर्षाचे वास्तवदर्शी चित्रण",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/parbhani-summer-soybean-seed-production-sowing-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/farmers-struggles-and-rural-life-depicted-in-marathi-literature-event-aak11",
     "isNew": true
   },
   {
-    "id": "news-2f92388424",
+    "id": "news-cc0810710d",
     "category": "news",
-    "title": "Water Storage Update: लघू प्रकल्पात ७ टक्के, मध्यममध्ये ५ टक्के पाणीसाठा",
+    "title": "Nar-Par Project Protest : नार-पार नदीजोड प्रकल्पावरून नाशिकचे वातावरण तापले; माकप किसान सभेने मांडल्या शेतकऱ्यांच्या व्यथा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/parbhani-irrigation-projects-water-storage-7-percent-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/nashik-kisan-sabha-opposes-nar-par-river-linking-project-rat16",
     "isNew": true
   },
   {
-    "id": "news-180c9e0198",
+    "id": "news-51573e0751",
     "category": "news",
-    "title": "Agriculture Research: कृषी संशोधनाचा प्रत्यक्ष शेतीत अवलंब वाढणे आवश्यक : आमदार रणधीर सावरकर",
+    "title": "Mula Dam : मुळा धरणातील गाळ काढणार; ३४१.४६ कोटींची निविदा प्रसिद्ध झाल्याने शेतकऱ्यांना मोठा दिलासा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/agricultural-research-adoption-farmers-net-income-randhir-savarkar-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/maharashtra-irrigation-department-tender-for-mula-dam-desilting-aak11",
     "isNew": true
   },
   {
-    "id": "news-281a35b8de",
+    "id": "news-e121538d27",
     "category": "news",
-    "title": "Cotton Soybean Rate: नव्या वर्षातील कापूस, सोयाबीनची चाल",
+    "title": "Rahul Gandhi: ‘हर-हर पैशा’ला ‘हर-हर महादेव’ हरवेल; आदिवासींच्या मुद्द्यावरून राहुल गांधी आक्रमक, लोकसभेत गदारोळ",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/bjp-five-state-assembly-elections-power-retention-rat16-2",
+    "link": "https://agrowon.esakal.com/agro-special/rahul-gandhi-tribal-rights-lok-sabha-debate-ddb79",
     "isNew": true
   },
   {
-    "id": "news-f0e493fcc2",
+    "id": "news-316200b67b",
     "category": "news",
-    "title": "Indian Politics: उत्तर प्रदेश ठरवेल राजकारणाची दिशा",
+    "title": "Rabi Crops : मका, हरभऱ्यात अळींचा प्रकोप वाढला; बदलत्या हवामानामुळे रब्बी पिके संकटात",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/bjp-five-state-assembly-elections-power-retention-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/pest-outbreak-in-rabi-maize-and-chana-due-to-cloudy-weather-in-maharashtra-aak11",
+    "isNew": true
+  },
+  {
+    "id": "news-cb81505699",
+    "category": "news",
+    "title": "Maharashtra Weather: 2 जानेवारीनंतर ढगाळ हवामान निवळणार; जानेवारीच्या दुसऱ्या आठवड्यात थंडी वाढणार?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-january-2027-cloudy-weather-cold-forecast",
+    "isNew": true
+  },
+  {
+    "id": "news-9a05ac62dc",
+    "category": "news",
+    "title": "Climate Change: देशात ९२% दिवस हवामान आपत्ती; पीक नुकसानात महाराष्ट्राचा ६७% वाटा!",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/climate-change-india-extreme-weather-crop-damage-maharashtra",
+    "isNew": true
+  },
+  {
+    "id": "news-56bf6c1187",
+    "category": "news",
+    "title": "Chana Onion Rate: हरभरा आणि चिकू दरात चढ-उतार; लसणाच्या भावात बदल, कांद्याची आवक वाढली, पालकाचे दर स्थिर",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/chana-onion-chickoo-garlic-market-rates-maharashtra",
+    "isNew": true
+  },
+  {
+    "id": "news-7ff526461e",
+    "category": "news",
+    "title": "Marathwada Rain: राज्याच्या अनेक भागात ढगाळ हवामानाची शक्यता",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-marathwada-cloudy-weather-rain-forecast",
     "isNew": true
   },
   {
@@ -141,7 +173,7 @@
     "title": "Sugarcane Silage: उसाच्या वाड्यापासून मुरघास बनवताना काय काळजी घ्यावी?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/sugarcane-silage-making-from-sugarcane-tops",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-7380cc6bed",
@@ -157,38 +189,6 @@
     "title": "Wild Animal Protection:वन्यप्राण्यांना दूर ठेवणारे स्मार्ट कुंपण माणसांसाठी धोकादायक आहे का?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/smart-electric-fencing-wild-animal-protection-safety",
-    "isNew": false
-  },
-  {
-    "id": "news-a2f2287447",
-    "category": "news",
-    "title": "Smart Irrigation System: मोबाईलवरून २४ व्हॉल्व्हचं ऑटोमेशन; लाईट गेली तरी सिंचन पूर्ण होणार!",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/smart-irrigation-system-cloud-based-automation-24-valves",
-    "isNew": false
-  },
-  {
-    "id": "news-969c49035f",
-    "category": "news",
-    "title": "Tur Harvesting: तुरीची मळणी करण्यापूर्वी दाण्यांतील ओलावा किती असावा?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/tur-harvesting-grain-moisture-thresher-rpm",
-    "isNew": false
-  },
-  {
-    "id": "news-918ca56759",
-    "category": "news",
-    "title": "Monsoon 2027 : पुढचा पावसाळा चांगला असेल का ? एल निनो कधीपर्यंत राहणार?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/monsoon-2027-forecast-el-nino-india",
-    "isNew": false
-  },
-  {
-    "id": "news-cfdcdc2d40",
-    "category": "news",
-    "title": "Drought Relief: महाराष्ट्राच्या दुष्काळासाठी ३०,२२१ कोटींची मागणी; केंद्राकडून मदत कधी मिळणार?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-district-wise-farmer-data-ndrf-aid",
     "isNew": false
   }
 ]
