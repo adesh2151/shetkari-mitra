@@ -96,43 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-c1c6bf8787",
+    "id": "news-3a4f2e9169",
     "category": "news",
-    "title": "Farmers Struggles : शेतकऱ्यांच्या व्यथांना साहित्याचा शब्दस्पर्श; साहित्य संमेलनात बळीराजाच्या संघर्षाचे वास्तवदर्शी चित्रण",
+    "title": "Drought Prevention Works: सांगली जिल्ह्यात दुष्काळ प्रतिबंधक २ हजार ८४ कामे सुरू; १,६२८ जलतारा निर्मितीचा समावेश",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/farmers-struggles-and-rural-life-depicted-in-marathi-literature-event-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/sangli-drought-prevention-2084-works-1628-jal-tara-vb-g-ram-g-rat16",
     "isNew": true
   },
   {
-    "id": "news-cc0810710d",
+    "id": "news-a9f4303ea1",
     "category": "news",
-    "title": "Nar-Par Project Protest : नार-पार नदीजोड प्रकल्पावरून नाशिकचे वातावरण तापले; माकप किसान सभेने मांडल्या शेतकऱ्यांच्या व्यथा",
+    "title": "Crop Loan Distribution: पीककर्ज वितरणात राष्ट्रीयीकृत बँका मागे; खानदेशातील स्थिती; जिल्हा बँका आघाडीवर, शेतकरी प्रतीक्षेत",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/nashik-kisan-sabha-opposes-nar-par-river-linking-project-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/crop-loan-distribution-nationalised-banks-khandesh-farmers-rat16",
     "isNew": true
   },
   {
-    "id": "news-51573e0751",
+    "id": "news-158379a956",
     "category": "news",
-    "title": "Mula Dam : मुळा धरणातील गाळ काढणार; ३४१.४६ कोटींची निविदा प्रसिद्ध झाल्याने शेतकऱ्यांना मोठा दिलासा",
+    "title": "Rabi Crop Insurance: रब्बीतील १.८२ लाख हेक्टर पिकांना विमा; परभणी, हिंगोली जिल्ह्यांतील स्थिती २ लाख ४२ हजार अर्ज",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/maharashtra-irrigation-department-tender-for-mula-dam-desilting-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/rabi-crop-insurance-182-lakh-hectares-parbhani-hingoli-242-lakh-applications-rat16",
     "isNew": true
   },
   {
-    "id": "news-e121538d27",
+    "id": "news-28a28c45fd",
     "category": "news",
-    "title": "Rahul Gandhi: ‘हर-हर पैशा’ला ‘हर-हर महादेव’ हरवेल; आदिवासींच्या मुद्द्यावरून राहुल गांधी आक्रमक, लोकसभेत गदारोळ",
+    "title": "Dairy Business: नियोजनबद्ध दुग्ध व्यवसायातून साधली प्रगती",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/rahul-gandhi-tribal-rights-lok-sabha-debate-ddb79",
+    "link": "https://agrowon.esakal.com/yashogatha/sachin-patil-dairy-farming-success-story-sindhudurg-rat16",
     "isNew": true
   },
   {
-    "id": "news-316200b67b",
+    "id": "news-7b725e0fa7",
     "category": "news",
-    "title": "Rabi Crops : मका, हरभऱ्यात अळींचा प्रकोप वाढला; बदलत्या हवामानामुळे रब्बी पिके संकटात",
+    "title": "Inspirational Farmer Story: दिव्यांगावर मात करत प्रक्रिया उद्योगाची उभारणी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/pest-outbreak-in-rabi-maize-and-chana-due-to-cloudy-weather-in-maharashtra-aak11",
+    "link": "https://agrowon.esakal.com/yashogatha/ravindra-raut-farmer-success-story-artificial-hands-nagpur-rat16",
+    "isNew": true
+  },
+  {
+    "id": "news-f599db3e33",
+    "category": "news",
+    "title": "Rabi Intercultivation: यावर्षी शेतीत शून्य मशागतीला प्राधान्य का द्यावे?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/zero-tillage-rabi-farming-benefits-maharashtra",
     "isNew": true
   },
   {
@@ -141,7 +149,7 @@
     "title": "Maharashtra Weather: 2 जानेवारीनंतर ढगाळ हवामान निवळणार; जानेवारीच्या दुसऱ्या आठवड्यात थंडी वाढणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-january-2027-cloudy-weather-cold-forecast",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-9a05ac62dc",
@@ -149,7 +157,7 @@
     "title": "Climate Change: देशात ९२% दिवस हवामान आपत्ती; पीक नुकसानात महाराष्ट्राचा ६७% वाटा!",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/climate-change-india-extreme-weather-crop-damage-maharashtra",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-56bf6c1187",
@@ -157,7 +165,7 @@
     "title": "Chana Onion Rate: हरभरा आणि चिकू दरात चढ-उतार; लसणाच्या भावात बदल, कांद्याची आवक वाढली, पालकाचे दर स्थिर",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/chana-onion-chickoo-garlic-market-rates-maharashtra",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-7ff526461e",
@@ -165,7 +173,7 @@
     "title": "Marathwada Rain: राज्याच्या अनेक भागात ढगाळ हवामानाची शक्यता",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-marathwada-cloudy-weather-rain-forecast",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-1658b4f124",
@@ -181,14 +189,6 @@
     "title": "Groundwater Management: महाराष्ट्रातील २६५ तालुके वॉटर स्ट्रेसमध्ये; भूजल व्यवस्थापन कसं करावं?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/groundwater-management-maharashtra-water-stress-talukas",
-    "isNew": false
-  },
-  {
-    "id": "news-6c0199ff26",
-    "category": "news",
-    "title": "Wild Animal Protection:वन्यप्राण्यांना दूर ठेवणारे स्मार्ट कुंपण माणसांसाठी धोकादायक आहे का?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/smart-electric-fencing-wild-animal-protection-safety",
     "isNew": false
   }
 ]
