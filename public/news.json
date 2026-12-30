@@ -96,35 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-80d5f5beb9",
+    "id": "news-d9ebca3f51",
     "category": "news",
-    "title": "Soybean Sowing : उन्हाळी सोयाबीनच्या लागवडीकडे शेतकऱ्यांचा कल; मात्र बियाणे उपलब्ध नसल्याने पेरणी रखडण्याची भीती!",
+    "title": "Shetkari Mitra Recruitment: ‘शेतकरी मित्र’ होण्याची संधी; निवडीसाठी ऑनलाइन पोर्टल सुरु, पात्रता काय?",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/farmers-gear-up-for-summer-soybean-sowing-face-hurdles-due-to-seed-shortage-in-market-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/shetkari-mitra-recruitment-maharashtra-agriculture-online-application-eligibility-ddb79",
     "isNew": true
   },
   {
-    "id": "news-6fb25ba8c2",
+    "id": "news-8b36c27984",
     "category": "news",
-    "title": "Water Cup : लोकसहभागातून गावे जलसमृद्ध करा; जिल्हाधिकारी डॉ. प्रवीणकुमार देवरे यांचे प्रशासनाला व नागरिकांना आवाहन!",
+    "title": "Modern Milk Packaging: दूध अन् दुग्धजन्य पदार्थांसाठी पॅकेजिंग",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/buldhana-collector-dr-praveenkumar-deore-water-conservation-meeting-news-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/milk-and-dairy-products-packaging-rat16",
     "isNew": true
   },
   {
-    "id": "news-05ae5d9409",
+    "id": "news-1da264ad88",
     "category": "news",
-    "title": "Jaggery Units : आर्थिक चणचणीमुळे गुऱ्हाळघरावरील उधारीच्या व्यवहाराला लागला ब्रेक; आता फक्त रोख व्यवहार!",
+    "title": "Milk Production Technology: ‘भरड धान्ये- सोया मिल्क’ आरोग्यदायी पेयाची निर्मिती",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/jaggery-units-put-a-brake-on-credit-transactions-shift-strictly-to-cash-payments-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/millet-soy-milk-production-technology-project-abhi47",
     "isNew": true
   },
   {
-    "id": "news-a3601f0a25",
+    "id": "news-bde4f583ea",
     "category": "news",
-    "title": "Onion Cultivation : पाणीटंचाई आणि कोसळत्या बाजारभावामुळे कांदा लागवडीत ६५ टक्क्यांची मोठी घट!",
+    "title": "Plastic Degradation: जिवाणूंच्या प्लॅस्टिक पचविण्यात ‘पॅक-मॅन’ एन्झाइम महत्त्वाचे",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/onion-cultivation-drops-by-65-in-district-amid-water-scarcity-and-falling-market-rates-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/pac-man-enzyme-bacteria-plastic-degradation-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-1c8199c293",
+    "category": "news",
+    "title": "Water Resources Conservation: आधी जलस्रोत जगवूया...",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/agro-special/protect-natural-water-resources-and-water-cycle-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-aff808a0f8",
+    "category": "news",
+    "title": "Chana Pod Borer: घाटेअळीचा प्रादुर्भाव रोखण्यासाठी कोणते उपाय योजावे?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/chana-pod-borer-control-chickpea-crop-management",
     "isNew": true
   },
   {
@@ -133,7 +149,7 @@
     "title": "Maharashtra Weather : १५ जानेवारीपर्यंत थंडी कायम राहणार? जानेवारीअखेर तापमानात वाढ होणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-january-cold-temperature-rise-forecast",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-124ae05c3d",
@@ -141,7 +157,7 @@
     "title": "Drought Madat : राज्याचे महसूल मंत्री चंद्रशेखर बावनकुळे यांनी २ हजारांच्या \nमदती बाबत काय संकेत दिले?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-2000-monthly-aid-bawankule",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-49946b3216",
@@ -149,7 +165,7 @@
     "title": "Tur Cotton Price: तुरीच्या आवकेत घट, कापूस दरात चढ-उतार; डाळिंब आवक घटली, फ्लॉवरच्या दरात सुधारणा तर मेथीच्या भावात चढ-उतार",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/tur-cotton-pomegranate-vegetable-market-rates-maharashtra",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-3bf1a90097",
@@ -157,7 +173,7 @@
     "title": "Weather Update : अंशत: ढगाळ हवामानामुळे थंडी गायब; पाच दिवसांचा अंदाज काय?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-five-day-forecast-temperature-rise",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-f599db3e33",
@@ -173,22 +189,6 @@
     "title": "Maharashtra Weather: 2 जानेवारीनंतर ढगाळ हवामान निवळणार; जानेवारीच्या दुसऱ्या आठवड्यात थंडी वाढणार?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-weather-january-2027-cloudy-weather-cold-forecast",
-    "isNew": false
-  },
-  {
-    "id": "news-9a05ac62dc",
-    "category": "news",
-    "title": "Climate Change: देशात ९२% दिवस हवामान आपत्ती; पीक नुकसानात महाराष्ट्राचा ६७% वाटा!",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/climate-change-india-extreme-weather-crop-damage-maharashtra",
-    "isNew": false
-  },
-  {
-    "id": "news-56bf6c1187",
-    "category": "news",
-    "title": "Chana Onion Rate: हरभरा आणि चिकू दरात चढ-उतार; लसणाच्या भावात बदल, कांद्याची आवक वाढली, पालकाचे दर स्थिर",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/chana-onion-chickoo-garlic-market-rates-maharashtra",
     "isNew": false
   }
 ]
