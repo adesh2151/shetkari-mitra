@@ -96,43 +96,67 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-6c64452277",
+    "id": "news-c0a867ce02",
     "category": "news",
-    "title": "Sugarcane Price Hike: उत्तराखंडमध्ये ऊस दरात प्रतिक्विंटल ५० रुपयांपर्यंत वाढ, नवा दर उत्तर प्रदेशपेक्षा अधिक",
+    "title": "Shaktipeeth Highway: शक्तिपीठ महामार्गाच्या मोजणीसाठी पुन्हा हालचाली? राजू शेट्टींचा तीव्र आंदोलनाचा इशारा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/sugarcane-price-hike-uttarakhand-government-decision-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/shaktipeeth-highway-survey-raju-shetti-protest-ddb79",
     "isNew": true
   },
   {
-    "id": "news-24375e4363",
+    "id": "news-b6016ea56a",
     "category": "news",
-    "title": "Berry Crop Farming: बदलत्या फलोत्पादनात बेरी पिकांना संधी",
+    "title": "Sirpur Dam: सिरपूरबांधचे पाणी उद्योगाला की शेतीला?",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/modern-berry-crop-farming-opportunities-in-baramati",
+    "link": "https://agrowon.esakal.com/agro-special/gondia-sirpur-dam-water-allocation-dispute-farmers-industrial-use",
     "isNew": true
   },
   {
-    "id": "news-b840959425",
+    "id": "news-7cd789815b",
     "category": "news",
-    "title": "Agri Graduates: पारंपरिक शेतीसोबतच अन्नप्रक्रियेत उतरण्याची गरज; कृषी पदवीधरांना तज्ज्ञांचा मोलाचा सल्ला",
+    "title": "Vidarbha Irrigation Issue: सिंचनाचे आकडे फुगले, विदर्भ मात्र तहानलेलाच; ८४ टक्के सिंचनयोग्य जमीन कोरडी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/agro-processing-business-ideas-for-young-agriculture-entrepreneurs-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/vidarbha-irrigation-backlog-84-percent-irrigable-land-remains-dry",
     "isNew": true
   },
   {
-    "id": "news-43019cf488",
+    "id": "news-51c4a8d7ba",
     "category": "news",
-    "title": "Sugarcane Crushing : राज्यात ऊस गाळप हंगाम तेजीत: पाच जिल्ह्यांत १६ सहकारी आणि १० खासगी कारखान्यांकडून ६७.७२ लाख टन गाळप",
+    "title": "Drought Relief: वनपट्टाधारक शेतकऱ्यांना दुष्काळी मदत वितरणाचा मार्ग मोकळा, शासन निर्णय जारी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/cooperative-and-private-sugar-factories-participation-in-crushing-season-aak11",
+    "link": "https://agrowon.esakal.com/agro-special/drought-relief-maharashtra-forest-rights-farmers-ddb79",
     "isNew": true
   },
   {
-    "id": "news-c9842cdf27",
+    "id": "news-7745d5e61a",
     "category": "news",
-    "title": "Farmer Success Story: अल्पभूधारक कुटुंब झाले भाजीपाला शेतीतून सक्षम",
+    "title": "Nira Deodhar Project: नीरा-देवधरचे पाणी सांगोल्याला मिळणार",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/small-farmer-success-through-year-round-vegetable-farming-parbhani-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/nira-deoghar-project-one-tmc-water-allocation-pipeline-sangola-farmers-irrigation",
+    "isNew": true
+  },
+  {
+    "id": "news-f583a109b0",
+    "category": "news",
+    "title": "Soybean Rate: सोयाबीनचे गणित आयातीमुळे बिघडेल का ?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/soybean-rate-india-import-impact-on-domestic-prices",
+    "isNew": true
+  },
+  {
+    "id": "news-2dc6d49834",
+    "category": "news",
+    "title": "Drought Relief : दुष्काळबाधितांसाठी केंद्र सरकारनं किती मदत मंजूर केली?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-central-government-aid",
+    "isNew": true
+  },
+  {
+    "id": "news-d8ef997f75",
+    "category": "news",
+    "title": "Weather Update : राज्यात किमान आणि कमाल तापमानात चढ-उतार शक्य",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-highest-temperature-weather-update",
     "isNew": true
   },
   {
@@ -141,7 +165,7 @@
     "title": "Animal Tree Fodder: जनावरांना झाडपाला देताना काय काळजी घ्यावी?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/animal-tree-fodder-feeding-precautions",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-9ffeb52d68",
@@ -165,30 +189,6 @@
     "title": "Soybean Maize Onion Price: सोयाबीन आणि मक्याच्या दरात चढ-उतार; कांदा, काकडीच्या आवकेत बदल, तर पेरूच्या दरातही चढ-उतार",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/soybean-maize-onion-cucumber-guava-market-rates",
-    "isNew": false
-  },
-  {
-    "id": "news-b3829295ae",
-    "category": "news",
-    "title": "Weather Update : राज्यात उन्हाचा चटका वाढला, थंडी झाली गायब",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-temperature-above-30-degrees",
-    "isNew": false
-  },
-  {
-    "id": "news-aff808a0f8",
-    "category": "news",
-    "title": "Chana Pod Borer: घाटेअळीचा प्रादुर्भाव रोखण्यासाठी कोणते उपाय योजावे?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/chana-pod-borer-control-chickpea-crop-management",
-    "isNew": false
-  },
-  {
-    "id": "news-1637367053",
-    "category": "news",
-    "title": "Maharashtra Weather : १५ जानेवारीपर्यंत थंडी कायम राहणार? जानेवारीअखेर तापमानात वाढ होणार?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-january-cold-temperature-rise-forecast",
     "isNew": false
   }
 ]
