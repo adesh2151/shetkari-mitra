@@ -96,43 +96,51 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-c0a867ce02",
+    "id": "news-374e0ee9e7",
     "category": "news",
-    "title": "Shaktipeeth Highway: शक्तिपीठ महामार्गाच्या मोजणीसाठी पुन्हा हालचाली? राजू शेट्टींचा तीव्र आंदोलनाचा इशारा",
+    "title": "Sugar Production: देशातील साखर उत्पादनात १९ टक्के वाढ; महाराष्ट्रात सर्वाधिक, उत्तर प्रदेश पिछाडीवर",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/shaktipeeth-highway-survey-raju-shetti-protest-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/sugar-production-india-increases-19-percent-maharashtra-leads-ddb79",
     "isNew": true
   },
   {
-    "id": "news-b6016ea56a",
+    "id": "news-bdf58f8b88",
     "category": "news",
-    "title": "Sirpur Dam: सिरपूरबांधचे पाणी उद्योगाला की शेतीला?",
+    "title": "Rural Life Story: रामराम मंडळी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/gondia-sirpur-dam-water-allocation-dispute-farmers-industrial-use",
+    "link": "https://agrowon.esakal.com/agro-special/ordinary-people-stories-marathi-rural-life-rat16",
     "isNew": true
   },
   {
-    "id": "news-7cd789815b",
+    "id": "news-4e72461650",
     "category": "news",
-    "title": "Vidarbha Irrigation Issue: सिंचनाचे आकडे फुगले, विदर्भ मात्र तहानलेलाच; ८४ टक्के सिंचनयोग्य जमीन कोरडी",
+    "title": "Blueberry Farming: पेटंटेड ब्लूबेरी वाणांच्या उत्पादनाचा जाखोरीत यशस्वी प्रयोग",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/vidarbha-irrigation-backlog-84-percent-irrigable-land-remains-dry",
+    "link": "https://agrowon.esakal.com/agro-special/patented-blueberry-varieties-cultivation-jakhori-nashik-abhi47",
     "isNew": true
   },
   {
-    "id": "news-51c4a8d7ba",
+    "id": "news-829cd6fc4e",
     "category": "news",
-    "title": "Drought Relief: वनपट्टाधारक शेतकऱ्यांना दुष्काळी मदत वितरणाचा मार्ग मोकळा, शासन निर्णय जारी",
+    "title": "Business Agro Tourism: कासुर्डीत ‘बिझनेस ॲग्रो टुरिझम’",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/drought-relief-maharashtra-forest-rights-farmers-ddb79",
+    "link": "https://agrowon.esakal.com/yashogatha/business-agro-tourism-project-kasurdi-daund-pune-abhi47",
     "isNew": true
   },
   {
-    "id": "news-7745d5e61a",
+    "id": "news-1c89d352b4",
     "category": "news",
-    "title": "Nira Deodhar Project: नीरा-देवधरचे पाणी सांगोल्याला मिळणार",
+    "title": "Cotton Import Duty: कापूस बाजाराचे भवितव्य काय? शुल्कमुक्त आयातीला ६ महिन्यांची मुदतवाढ",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/nira-deoghar-project-one-tmc-water-allocation-pipeline-sangola-farmers-irrigation",
+    "link": "https://agrowon.esakal.com/market-intelligence/cotton-market-outlook-duty-free-import-extension-rat16",
+    "isNew": true
+  },
+  {
+    "id": "news-2c8b6fe34f",
+    "category": "news",
+    "title": "Wheat Crop Protection: गव्हाचे उत्पादन टिकवण्यासाठी कीडरोगांचे नियंत्रण कसे करावे?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/wheat-crop-protection-disease-pest-management",
     "isNew": true
   },
   {
@@ -141,7 +149,7 @@
     "title": "Soybean Rate: सोयाबीनचे गणित आयातीमुळे बिघडेल का ?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/soybean-rate-india-import-impact-on-domestic-prices",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-2dc6d49834",
@@ -149,7 +157,7 @@
     "title": "Drought Relief : दुष्काळबाधितांसाठी केंद्र सरकारनं किती मदत मंजूर केली?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-central-government-aid",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-d8ef997f75",
@@ -157,7 +165,7 @@
     "title": "Weather Update : राज्यात किमान आणि कमाल तापमानात चढ-उतार शक्य",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-highest-temperature-weather-update",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-799263668b",
@@ -181,14 +189,6 @@
     "title": "Double Income Farmer : देशातील शेतकऱ्यांचं उत्पन्न १० वर्षांत खरंच दुप्पट झालं का?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/double-farmers-income-india-reality-10-years",
-    "isNew": false
-  },
-  {
-    "id": "news-3fe713b970",
-    "category": "news",
-    "title": "Soybean Maize Onion Price: सोयाबीन आणि मक्याच्या दरात चढ-उतार; कांदा, काकडीच्या आवकेत बदल, तर पेरूच्या दरातही चढ-उतार",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-maize-onion-cucumber-guava-market-rates",
     "isNew": false
   }
 ]
