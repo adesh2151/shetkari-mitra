@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-374e0ee9e7",
+    "id": "news-ee8d531823",
     "category": "news",
-    "title": "Sugar Production: देशातील साखर उत्पादनात १९ टक्के वाढ; महाराष्ट्रात सर्वाधिक, उत्तर प्रदेश पिछाडीवर",
+    "title": "Karnataka Drought Relief: दुष्काळी मदतीत केंद्राचा कर्नाटकवर अन्याय, डी. के. शिवकुमारांचा आरोप, कायदेशीर लढाईचा इशारा",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/sugar-production-india-increases-19-percent-maharashtra-leads-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/karnataka-drought-relief-centre-injustice-legal-fight-cm-d-k-shivakumar-ddb79",
     "isNew": true
   },
   {
-    "id": "news-bdf58f8b88",
+    "id": "news-2366670215",
     "category": "news",
-    "title": "Rural Life Story: रामराम मंडळी",
+    "title": "Drought Management: एकीमुळे फळबागांना जलसंजीवनी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/ordinary-people-stories-marathi-rural-life-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/community-farm-pond-saves-17-acre-orchards-rat16",
     "isNew": true
   },
   {
-    "id": "news-4e72461650",
+    "id": "news-d83b6980b9",
     "category": "news",
-    "title": "Blueberry Farming: पेटंटेड ब्लूबेरी वाणांच्या उत्पादनाचा जाखोरीत यशस्वी प्रयोग",
+    "title": "Flower Farming: संशोधनातून मिळतेय फुलशेतीला नवी दिशा; ‘डीएफआर’कडून विविध फुलांचे २५ वाण विकसित",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/patented-blueberry-varieties-cultivation-jakhori-nashik-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/dfr-develops-25-new-flower-varieties-floriculture-research-rat16",
     "isNew": true
   },
   {
-    "id": "news-829cd6fc4e",
+    "id": "news-a5df001ed3",
     "category": "news",
-    "title": "Business Agro Tourism: कासुर्डीत ‘बिझनेस ॲग्रो टुरिझम’",
+    "title": "Garlic Leaf Blight: लसणावरील करप्याने उत्पादनात घट; कोणते वापराल औषध?",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/yashogatha/business-agro-tourism-project-kasurdi-daund-pune-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/garlic-brown-leaf-blight-symptoms-causes-management-ssp-25",
     "isNew": true
   },
   {
-    "id": "news-1c89d352b4",
+    "id": "news-5ea7fd3652",
     "category": "news",
-    "title": "Cotton Import Duty: कापूस बाजाराचे भवितव्य काय? शुल्कमुक्त आयातीला ६ महिन्यांची मुदतवाढ",
+    "title": "Trichocard Technology: डाळिंबावरील फळ पोखरणाऱ्या अळीवर ‘ट्रायकोकार्ड’चा नैसर्गिक उतारा ; डाळिंब संशोधन केंद्राकडून तंत्रज्ञान विकसित",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/market-intelligence/cotton-market-outlook-duty-free-import-extension-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/trichocard-technology-pomegranate-fruit-borer-management-abhi47",
+    "isNew": true
+  },
+  {
+    "id": "news-49f7634d7a",
+    "category": "news",
+    "title": "Cotton Rate: सरकारने शुल्कमुक्त कापूस आयातीला मुदतवाढ दिल्याचा काय परिणाम होणार?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/cotton-rate-duty-free-import-extension-impact-farmers-june-2027",
+    "isNew": true
+  },
+  {
+    "id": "news-768a85424f",
+    "category": "news",
+    "title": "Weather Forecast 2027: जानेवारी ते मार्चमध्ये थंडी कमी तर पावसाची शक्यता !",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/weather-forecast-2027-maharashtra-january-to-march",
+    "isNew": true
+  },
+  {
+    "id": "news-27b49a86f8",
+    "category": "news",
+    "title": "Onion Turmeric Tomato Price: कांद्याच्या दरात चढ-उतार; हळदीचे दर स्थिर, टोमॅटोच्या दरात बदल, मेथीच्या आवकेत घट, तर केळी दर कायम",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/onion-turmeric-tomato-banana-market-price-update",
+    "isNew": true
+  },
+  {
+    "id": "news-d8ba899007",
+    "category": "news",
+    "title": "Weather Update : राज्यातून थंडी गायब; उन्हाचा चटका आणि उकाड्यात वाढ",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-winter-disappears-temperature-rise",
     "isNew": true
   },
   {
@@ -141,7 +173,7 @@
     "title": "Wheat Crop Protection: गव्हाचे उत्पादन टिकवण्यासाठी कीडरोगांचे नियंत्रण कसे करावे?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/wheat-crop-protection-disease-pest-management",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-f583a109b0",
@@ -157,38 +189,6 @@
     "title": "Drought Relief : दुष्काळबाधितांसाठी केंद्र सरकारनं किती मदत मंजूर केली?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/maharashtra-drought-relief-central-government-aid",
-    "isNew": false
-  },
-  {
-    "id": "news-d8ef997f75",
-    "category": "news",
-    "title": "Weather Update : राज्यात किमान आणि कमाल तापमानात चढ-उतार शक्य",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-highest-temperature-weather-update",
-    "isNew": false
-  },
-  {
-    "id": "news-799263668b",
-    "category": "news",
-    "title": "Animal Tree Fodder: जनावरांना झाडपाला देताना काय काळजी घ्यावी?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/animal-tree-fodder-feeding-precautions",
-    "isNew": false
-  },
-  {
-    "id": "news-9ffeb52d68",
-    "category": "news",
-    "title": "Cotton Rate: आंतरराष्ट्रीय बाजारात कापूस भाव कमी होण्याची कारणे काय?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/international-cotton-price-decline-reasons-global-market",
-    "isNew": false
-  },
-  {
-    "id": "news-59df34ddfb",
-    "category": "news",
-    "title": "Double Income Farmer : देशातील शेतकऱ्यांचं उत्पन्न १० वर्षांत खरंच दुप्पट झालं का?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/double-farmers-income-india-reality-10-years",
     "isNew": false
   }
 ]
