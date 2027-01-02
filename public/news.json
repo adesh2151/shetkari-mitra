@@ -96,43 +96,75 @@
     "link": "https://uat-mahakrishi.mahaitgov.in/mahila-shetkari-service"
   },
   {
-    "id": "news-5d18dc2062",
+    "id": "news-59228f28f6",
     "category": "news",
-    "title": "NA Land: 'एनए' जमिनींवर शेती करता येणार, सरकारचा महत्त्वाचा निर्णय, अटी काय आहेत?",
+    "title": "Nanduri Water Theft : नांदुरी तलावातील पाणीचोरीला प्रशासनाचा चाप; १५ मोटारी व पाइप जप्त, रात्रीच्या गस्तीसाठी १० युवकांची नियुक्ती!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/na-land-farming-maharashtra-rules-ddb79",
+    "link": "https://agrowon.esakal.com/agro-special/nanduri-gram-panchayat-hires-guards-to-prevent-water-theft-aak11",
     "isNew": true
   },
   {
-    "id": "news-c68c9c4f1b",
+    "id": "news-ca2d5e0351",
     "category": "news",
-    "title": "Family Relationships: बबनदादा",
+    "title": "AI Farming : ‘एआय’च्या मदतीने ऊस उत्पादकता वाढविणार; पाणी व खतांची बचत होऊन मिळणार एकरी विक्रमी उत्पादन!",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/marathi-village-family-comedy-daji-dialogue-rat16",
+    "link": "https://agrowon.esakal.com/agro-special/ai-technology-increases-sugarcane-productivity-in-maharashtra-aak11",
     "isNew": true
   },
   {
-    "id": "news-b55cc51dfe",
+    "id": "news-ef187d1d40",
     "category": "news",
-    "title": "Exam Fee Waiver: दुष्काळग्रस्त भागातील विद्यार्थ्यांकडून शुल्क न आकरण्याच्या सूचना",
+    "title": "Baliraja Yojana : बळीराजा योजनेच्या कामात बोगसगिरीचा आरोप; दोषी कंत्राटदारांवर कारवाई करण्याची प्रशासनाकडे मागणी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/drought-affected-students-exam-fee-reimbursement-sppu-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/mukhyamantri-baliraja-shet-panand-raste-yojana-corruption-allegations-aak11",
     "isNew": true
   },
   {
-    "id": "news-a7f4fd9647",
+    "id": "news-af4f67a024",
     "category": "news",
-    "title": "Annasaheb Shinde Award: डॉ. विजय बोराडे यांना डॉ. अण्णासाहेब शिंदे स्मृती पुरस्कार जाहीर",
+    "title": "Rabi Sowing : परतीचा पाऊस नसल्याने रब्बी पेरणीचा वेग मंदावला; हंगाम अंतिम टप्प्यात असताना कृषी विभागाचा अहवाल समोर",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/dr-vijay-borade-annasaheb-shinde-smruti-award-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/wheat-and-gram-sowing-acreage-in-marathwada-and-vidarbha-aak11",
     "isNew": true
   },
   {
-    "id": "news-3b02054d25",
+    "id": "news-fd319e6964",
     "category": "news",
-    "title": "Women Entrepreneurship: तागाच्या धाग्यांपासून मूल्यवर्धित उत्पादनांना चालना",
+    "title": "Farm Loan Waiver: शेतकऱ्यांना ५० हजारांपर्यंत प्रोत्साहनपर लाभ, १० जानेवारीपासून कर्जखात्यांची तपासणी, फेब्रुवारीमध्ये यादी",
     "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/agro-special/value-added-jute-products-women-self-help-groups-abhi47",
+    "link": "https://agrowon.esakal.com/agro-special/farm-loan-waiver-farmer-incentive-scheme-maharashtra-ddb79",
+    "isNew": true
+  },
+  {
+    "id": "news-fe3fde8f5d",
+    "category": "news",
+    "title": "Maize Crop: मका भावाचे गणित नविन वर्षात कसे राहणार?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maize-crop-price-outlook-2027-india-market-demand",
+    "isNew": true
+  },
+  {
+    "id": "news-e45f57c48b",
+    "category": "news",
+    "title": "Drought In India : केंद्र सरकार आणि दक्षिणेतील राज्यांमध्ये दुष्काळावरून काय घडू लागलंय?",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/drought-in-india-centre-southern-states-drought-crisis",
+    "isNew": true
+  },
+  {
+    "id": "news-9d0d4fd186",
+    "category": "news",
+    "title": "Soybean Wheat Rate: सोयाबीनच्या दरात चढ-उतार; गहू दर कायम, वांगी आवकेत बदल, शेपूच्या दरात बदल तर मोसंबीच्या भावात चढ-उतार",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/soybean-wheat-vegetable-fruit-market-rates-maharashtra",
+    "isNew": true
+  },
+  {
+    "id": "news-90a810ff56",
+    "category": "news",
+    "title": "Weather Update : राज्यात किमान आणि कमाल तापमानातील वाढ कायम राहण्याची शक्यता",
+    "source": "अ‍ॅग्रोवन",
+    "link": "https://agrowon.esakal.com/video/maharashtra-weather-temperature-rise-january-2027",
     "isNew": true
   },
   {
@@ -141,7 +173,7 @@
     "title": "Onion Thrips: कांद्यावरील फुलकिड्यांचे नियंत्रण कसे करावे?",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/onion-thrips-control-management-methods",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "news-49f7634d7a",
@@ -157,38 +189,6 @@
     "title": "Weather Forecast 2027: जानेवारी ते मार्चमध्ये थंडी कमी तर पावसाची शक्यता !",
     "source": "अ‍ॅग्रोवन",
     "link": "https://agrowon.esakal.com/video/weather-forecast-2027-maharashtra-january-to-march",
-    "isNew": false
-  },
-  {
-    "id": "news-27b49a86f8",
-    "category": "news",
-    "title": "Onion Turmeric Tomato Price: कांद्याच्या दरात चढ-उतार; हळदीचे दर स्थिर, टोमॅटोच्या दरात बदल, मेथीच्या आवकेत घट, तर केळी दर कायम",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/onion-turmeric-tomato-banana-market-price-update",
-    "isNew": false
-  },
-  {
-    "id": "news-d8ba899007",
-    "category": "news",
-    "title": "Weather Update : राज्यातून थंडी गायब; उन्हाचा चटका आणि उकाड्यात वाढ",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/maharashtra-weather-update-winter-disappears-temperature-rise",
-    "isNew": false
-  },
-  {
-    "id": "news-2c8b6fe34f",
-    "category": "news",
-    "title": "Wheat Crop Protection: गव्हाचे उत्पादन टिकवण्यासाठी कीडरोगांचे नियंत्रण कसे करावे?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/wheat-crop-protection-disease-pest-management",
-    "isNew": false
-  },
-  {
-    "id": "news-f583a109b0",
-    "category": "news",
-    "title": "Soybean Rate: सोयाबीनचे गणित आयातीमुळे बिघडेल का ?",
-    "source": "अ‍ॅग्रोवन",
-    "link": "https://agrowon.esakal.com/video/soybean-rate-india-import-impact-on-domestic-prices",
     "isNew": false
   }
 ]
